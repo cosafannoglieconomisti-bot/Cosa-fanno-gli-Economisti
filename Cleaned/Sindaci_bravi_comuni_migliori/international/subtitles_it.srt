@@ -1,0 +1,891 @@
+1
+00:00:00,000 --> 00:00:02,770
+Quante volte, guardando alla storia o magari
+
+2
+00:00:02,820 --> 00:00:05,210
+semplicemente al nostro comune, ci siamo chiesti:
+
+3
+00:00:05,260 --> 00:00:08,130
+ma un leader eccezionale può davvero sistemare da
+
+4
+00:00:08,180 --> 00:00:10,460
+solo un sistema che fa acqua da tutte le parti?
+
+5
+00:00:10,600 --> 00:00:14,090
+È un po' il grande mistero della politica, sia locale che nazionale.
+
+6
+00:00:14,140 --> 00:00:17,130
+Quanto conta davvero l'abilità della singola persona al comando
+
+7
+00:00:17,180 --> 00:00:21,100
+rispetto all'ambiente, a volte disastroso, in cui si trova a operare?
+
+8
+00:00:21,260 --> 00:00:23,510
+Per decenni, scienziati politici ed economisti
+
+9
+00:00:23,560 --> 00:00:25,900
+si sono accapigliati su questo enigma.
+
+10
+00:00:26,160 --> 00:00:28,610
+Ebbene, in questa analisi ci addentriamo in una
+
+11
+00:00:28,660 --> 00:00:31,550
+affascinante ricerca economica condotta da Maria Carreri,
+
+12
+00:00:31,600 --> 00:00:33,590
+che ha deciso di cercare risposte direttamente
+
+13
+00:00:33,640 --> 00:00:35,920
+sul campo studiando i sindaci italiani.
+
+14
+00:00:36,360 --> 00:00:38,750
+Quindi scopriamo se, e soprattutto dove,
+
+15
+00:00:38,800 --> 00:00:41,200
+chi amministra fa davvero la differenza.
+
+16
+00:00:41,280 --> 00:00:43,740
+Sindaci bravi, comuni migliori? Iniziamo.
+
+17
+00:00:44,320 --> 00:00:45,880
+Conta chi ci governa?
+
+18
+00:00:45,980 --> 00:00:47,860
+L'impatto dei leader politici.
+
+19
+00:00:48,300 --> 00:00:50,510
+È un dibattito aperto da secoli, letteralmente.
+
+20
+00:00:50,560 --> 00:00:53,930
+Basti pensare a James Madison, alla fine del Settecento,
+
+21
+00:00:53,980 --> 00:00:55,670
+che sosteneva che lo scopo principale
+
+22
+00:00:55,720 --> 00:00:57,650
+di ogni Costituzione fosse proprio quello
+
+23
+00:00:57,700 --> 00:01:00,020
+di consegnare il potere a leader saggi.
+
+24
+00:01:00,540 --> 00:01:04,070
+Eppure, per quanto sembri incredibile, oggi misuriamo raramente
+
+25
+00:01:04,120 --> 00:01:07,140
+la reale competenza di chi siede sulle poltrone che contano.
+
+26
+00:01:07,440 --> 00:01:09,630
+Il dibattito pubblico si accende sui partiti,
+
+27
+00:01:09,680 --> 00:01:12,630
+sulle ideologie, magari sulle simpatie personali.
+
+28
+00:01:12,680 --> 00:01:15,110
+Ma l'impatto oggettivo, quello pratico
+
+29
+00:01:15,160 --> 00:01:17,630
+delle capacità gestionali di un politico,
+
+30
+00:01:17,680 --> 00:01:20,420
+rimane quasi sempre un territorio del tutto inesplorato.
+
+31
+00:01:20,740 --> 00:01:22,470
+Quindi, la vera domanda da cui parte
+
+32
+00:01:22,520 --> 00:01:24,660
+questo studio è esattamente questa.
+
+33
+00:01:24,720 --> 00:01:28,400
+Possono i buoni politici compensare le cattive istituzioni?
+
+34
+00:01:28,660 --> 00:01:30,450
+In parole povere, se mettiamo un leader
+
+35
+00:01:30,500 --> 00:01:32,670
+locale abilissimo in un territorio pieno
+
+36
+00:01:32,720 --> 00:01:34,910
+di regole non scritte che non funzionano,
+
+37
+00:01:34,960 --> 00:01:36,550
+riuscirà a fare la differenza?
+
+38
+00:01:36,600 --> 00:01:38,650
+Oppure le sue capacità finiranno per schiantarsi
+
+39
+00:01:38,700 --> 00:01:41,240
+contro il muro di gomma di un sistema disfunzionale?
+
+40
+00:01:41,640 --> 00:01:44,350
+È un quesito fondamentale, perché può ribaltare
+
+41
+00:01:44,400 --> 00:01:47,370
+completamente il modo in cui diamo peso al nostro voto.
+
+42
+00:01:47,420 --> 00:01:50,950
+Ma qui sorge un problema pratico. E passiamo a misurare la
+
+43
+00:01:51,000 --> 00:01:54,720
+competenza dei sindaci, ovvero valutare le capacità amministrative.
+
+44
+00:01:55,080 --> 00:01:56,810
+Come facciamo ad avere dei dati oggettivi
+
+45
+00:01:56,860 --> 00:01:59,220
+su quanto sia bravo un politico?
+
+46
+00:01:59,480 --> 00:02:02,610
+In passato gli studiosi si affidavano a metriche un po' deboli,
+
+47
+00:02:02,660 --> 00:02:04,200
+come il livello di istruzione.
+
+48
+00:02:04,420 --> 00:02:08,190
+Però, ammettiamolo, avere una laurea brillante non significa affatto
+
+49
+00:02:08,240 --> 00:02:09,870
+saper guidare quella macchina complessa
+
+50
+00:02:09,920 --> 00:02:12,000
+che è un'amministrazione comunale.
+
+51
+00:02:12,120 --> 00:02:13,390
+Per superare questo limite,
+
+52
+00:02:13,440 --> 00:02:15,910
+la ricerca ha fatto un salto di qualità enorme,
+
+53
+00:02:15,960 --> 00:02:17,550
+introducendo un sondaggio rigoroso,
+
+54
+00:02:17,600 --> 00:02:20,720
+creato proprio per valutare le vere capacità manageriali.
+
+55
+00:02:22,160 --> 00:02:23,930
+E per raccogliere questi dati sono
+
+56
+00:02:23,980 --> 00:02:26,050
+stati intervistati niente meno che 306
+
+57
+00:02:26,100 --> 00:02:28,030
+sindaci italiani, tutti alla guida
+
+58
+00:02:28,080 --> 00:02:30,230
+di comuni di medie e piccole dimensioni.
+
+59
+00:02:30,280 --> 00:02:32,500
+Ma non è stato il solito sondaggio politico.
+
+60
+00:02:32,600 --> 00:02:36,110
+È stata utilizzata una tecnica a doppio cieco, pensata originariamente
+
+61
+00:02:36,160 --> 00:02:39,950
+per misurare le pratiche manageriali nelle grandi multinazionali.
+
+62
+00:02:40,000 --> 00:02:42,510
+Questa tecnica è stata presa e adattata per la prima
+
+63
+00:02:42,560 --> 00:02:44,990
+volta in assoluto al mondo della politica locale.
+
+64
+00:02:45,040 --> 00:02:48,510
+Un'operazione mastodontica per guardare finalmente dietro le
+
+65
+00:02:48,560 --> 00:02:51,940
+quinte della cosa pubblica con gli occhi dell'economia aziendale.
+
+66
+00:02:52,360 --> 00:02:55,670
+I sindaci, insomma, non sono stati giudicati per le loro opinioni,
+
+67
+00:02:55,720 --> 00:02:58,850
+ma su quattro pilastri gestionali molto chiari.
+
+68
+00:02:58,900 --> 00:03:01,110
+Primo: saper fissare obiettivi precisi
+
+69
+00:03:01,160 --> 00:03:03,350
+e tradurli in traguardi concreti.
+
+70
+00:03:03,400 --> 00:03:05,650
+Secondo: monitorare i risultati,
+
+71
+00:03:05,700 --> 00:03:08,840
+basandosi strettamente sui dati, non sulle sensazioni.
+
+72
+00:03:09,280 --> 00:03:12,290
+Terzo: conoscere a fondo le operazioni quotidiane,
+
+73
+00:03:12,340 --> 00:03:14,630
+come destreggiarsi tra i labirinti degli appalti pubblici.
+
+74
+00:03:14,680 --> 00:03:17,490
+E quarto: la capacità di incentivare
+
+75
+00:03:17,540 --> 00:03:19,380
+e motivare il personale del comune.
+
+76
+00:03:19,860 --> 00:03:23,580
+Insomma, l'ABC della buona gestione applicato ai nostri municipi.
+
+77
+00:03:24,180 --> 00:03:25,550
+E i risultati?
+
+78
+00:03:25,600 --> 00:03:27,930
+Hanno fatto emergere una disparità enorme
+
+79
+00:03:27,980 --> 00:03:30,250
+nelle capacità amministrative dei sindaci.
+
+80
+00:03:30,300 --> 00:03:32,410
+Ma la cosa davvero sorprendente è che questa
+
+81
+00:03:32,460 --> 00:03:35,030
+differenza non segue affatto la mappa geografica.
+
+82
+00:03:35,080 --> 00:03:37,660
+Che si vada al Nord, al Centro o al Sud,
+
+83
+00:03:37,720 --> 00:03:39,170
+troviamo amministratori capaci
+
+84
+00:03:39,220 --> 00:03:42,850
+e amministratori disastrosi distribuiti in modo praticamente identico.
+
+85
+00:03:42,900 --> 00:03:46,650
+L'eccellenza gestionale e la mediocrità più totale esistono
+
+86
+00:03:46,700 --> 00:03:50,300
+letteralmente ovunque, nelle stesse identiche proporzioni.
+
+87
+00:03:50,440 --> 00:03:53,920
+Il ruolo delle istituzioni: perché l'ambiente conta, e come!
+
+88
+00:03:53,980 --> 00:03:56,590
+I sindaci competenti saranno anche sparsi ovunque,
+
+89
+00:03:56,640 --> 00:03:59,550
+ma l'ambiente in cui lavorano è tutta un'altra storia.
+
+90
+00:03:59,600 --> 00:04:02,070
+Le regole formali in Italia sono uguali per tutti.
+
+91
+00:04:02,120 --> 00:04:05,360
+Stesse leggi, stessi poteri, stessi vincoli di bilancio.
+
+92
+00:04:05,500 --> 00:04:08,250
+Tuttavia, sono le regole informali a variare
+
+93
+00:04:08,300 --> 00:04:11,770
+drasticamente da una città all'altra, creando ambienti lavorativi che possono
+
+94
+00:04:11,820 --> 00:04:14,990
+essere stimolanti, oppure in molti casi un vero
+
+95
+00:04:15,040 --> 00:04:18,000
+e proprio percorso a ostacoli per chi cerca di governare.
+
+96
+00:04:18,400 --> 00:04:22,310
+Ma per capire bene cosa sono queste istituzioni informali:
+
+97
+00:04:22,360 --> 00:04:25,480
+parliamo di quelle dinamiche invisibili ma potentissime.
+
+98
+00:04:25,680 --> 00:04:29,080
+Il capitale sociale, le abitudini della burocrazia locale,
+
+99
+00:04:29,200 --> 00:04:30,470
+il livello di fiducia reciproca
+
+100
+00:04:30,520 --> 00:04:32,910
+tra i cittadini, fino ad arrivare a sfide immense
+
+101
+00:04:32,960 --> 00:04:35,420
+come la presenza della criminalità organizzata.
+
+102
+00:04:35,680 --> 00:04:37,870
+Quando queste regole non scritte sono deboli,
+
+103
+00:04:37,920 --> 00:04:41,830
+o addirittura inquinate, creano montagne insormontabili.
+
+104
+00:04:41,880 --> 00:04:43,190
+Pensiamo a quanto sia difficile aprire
+
+105
+00:04:43,240 --> 00:04:45,290
+un cantiere dove ci sono infiltrazioni,
+
+106
+00:04:45,340 --> 00:04:47,530
+o lanciare la raccolta differenziata in un posto
+
+107
+00:04:47,580 --> 00:04:50,100
+dove manca del tutto il senso civico di base.
+
+108
+00:04:50,720 --> 00:04:52,570
+Nello studio, per cercare di misurare questa
+
+109
+00:04:52,620 --> 00:04:54,610
+rete invisibile di regole non scritte,
+
+110
+00:04:54,660 --> 00:04:57,560
+si è preso in esame il noto divario storico tra Nord e Sud.
+
+111
+00:04:57,900 --> 00:04:59,810
+Per quantificarlo, senza lasciare spazio alle
+
+112
+00:04:59,860 --> 00:05:01,690
+interpretazioni, sono state usate metriche
+
+113
+00:05:01,740 --> 00:05:04,110
+molto tangibili, come il tasso di donazioni
+
+114
+00:05:04,160 --> 00:05:06,150
+di sangue o le vendite di quotidiani.
+
+115
+00:05:06,200 --> 00:05:09,610
+Sembrano dati slegati, ma in realtà sono indicatori
+
+116
+00:05:09,660 --> 00:05:13,420
+fantastici del capitale sociale e civico di una comunità.
+
+117
+00:05:13,580 --> 00:05:16,710
+E i numeri, purtroppo, confermano che queste istituzioni informali
+
+118
+00:05:16,760 --> 00:05:19,540
+tendono a essere misurabilmente più deboli nel Meridione.
+
+119
+00:05:20,220 --> 00:05:23,120
+Ma andiamo al sodo e guardiamo i risultati sui bilanci.
+
+120
+00:05:23,340 --> 00:05:25,520
+Dobbiamo seguire i soldi.
+
+121
+00:05:25,620 --> 00:05:29,070
+Per capire se questi sindaci bravi cambiano davvero la realtà,
+
+122
+00:05:29,120 --> 00:05:31,480
+non c'è niente di meglio che spulciare la contabilità.
+
+123
+00:05:31,940 --> 00:05:34,710
+Forse non tutti lo sanno, ma le amministrazioni comunali gestiscono
+
+124
+00:05:34,760 --> 00:05:38,040
+all'incirca un decimo di tutta la spesa pubblica italiana.
+
+125
+00:05:38,100 --> 00:05:41,990
+Chi siede sulla sedia del sindaco ha un potere immenso sul bilancio.
+
+126
+00:05:42,040 --> 00:05:45,290
+Può scegliere se rattoppare qualche buca, ripagare vecchi debiti
+
+127
+00:05:45,340 --> 00:05:49,060
+o lanciare opere pubbliche capaci di cambiare il volto di una città.
+
+128
+00:05:49,640 --> 00:05:51,970
+La gestione dell'avanzo di bilancio.
+
+129
+00:05:52,020 --> 00:05:55,550
+Circa l'85% dei sindaci riesce a chiudere in attivo.
+
+130
+00:05:55,600 --> 00:05:58,560
+Sentendo «attivo», viene naturale pensare: ottimo lavoro.
+
+131
+00:05:58,900 --> 00:06:01,370
+Ma attenzione: nella pubblica amministrazione avere
+
+132
+00:06:01,420 --> 00:06:03,810
+un avanzo troppo grosso è un segnale di allarme.
+
+133
+00:06:03,860 --> 00:06:07,470
+Significa lasciare congelate risorse vitali che dovevano essere spese
+
+134
+00:06:07,520 --> 00:06:10,840
+per i cittadini e che magari si perderanno l'anno successivo.
+
+135
+00:06:10,980 --> 00:06:13,070
+Insomma, accumulare soldi senza spenderli
+
+136
+00:06:13,120 --> 00:06:16,080
+non è virtù, è incapacità di pianificare.
+
+137
+00:06:16,360 --> 00:06:18,850
+Ovviamente viene da chiedersi: ma come si fa a essere
+
+138
+00:06:18,900 --> 00:06:21,290
+scientificamente sicuri che il bilancio in salute
+
+139
+00:06:21,340 --> 00:06:24,630
+sia merito del sindaco capace e non di una semplice fortuna,
+
+140
+00:06:24,680 --> 00:06:27,110
+magari per aver ereditato un comune già ricco?
+
+141
+00:06:27,160 --> 00:06:29,590
+Qui l'economia tira fuori l'artiglieria pesante,
+
+142
+00:06:29,640 --> 00:06:31,490
+usando l'approccio delle doppie differenze.
+
+143
+00:06:31,540 --> 00:06:34,590
+In pratica, si confrontano i bilanci dei comuni
+
+144
+00:06:34,640 --> 00:06:37,860
+prima e dopo le elezioni, misurando lo scarto.
+
+145
+00:06:37,980 --> 00:06:41,090
+E questo sistema ha dimostrato senza ombra di dubbio che le città
+
+146
+00:06:41,140 --> 00:06:43,150
+che hanno eletto sindaci super competenti
+
+147
+00:06:43,200 --> 00:06:45,260
+non partivano affatto avvantaggiate.
+
+148
+00:06:45,480 --> 00:06:47,510
+La vera svolta è arrivata solo dopo che il
+
+149
+00:06:47,560 --> 00:06:49,480
+nuovo sindaco si è seduto alla scrivania.
+
+150
+00:06:49,960 --> 00:06:52,120
+E quindi passiamo alla parte più interessante.
+
+151
+00:06:52,440 --> 00:06:54,390
+Investimenti e servizi migliori.
+
+152
+00:06:54,440 --> 00:06:56,220
+Cosa cambia davvero per i cittadini?
+
+153
+00:06:56,380 --> 00:06:57,650
+La scoperta è lampante:
+
+154
+00:06:57,700 --> 00:07:00,210
+i sindaci con alte doti manageriali gestiscono
+
+155
+00:07:00,260 --> 00:07:02,490
+il denaro pubblico in un altro campionato.
+
+156
+00:07:02,540 --> 00:07:04,610
+Chiudono la forbice tra entrate e uscite senza
+
+157
+00:07:04,660 --> 00:07:06,980
+accumulare quegli inutili avanzi di bilancio.
+
+158
+00:07:07,140 --> 00:07:09,400
+Ma soprattutto sanno spendere bene.
+
+159
+00:07:09,520 --> 00:07:11,470
+Non bruciano fondi in piccole spese correnti
+
+160
+00:07:11,520 --> 00:07:14,140
+o bonus a pioggia per cercare consensi facili.
+
+161
+00:07:14,200 --> 00:07:16,430
+Li indirizzano in modo strategico verso investimenti
+
+162
+00:07:16,480 --> 00:07:19,040
+a lungo termine che fanno respirare la comunità.
+
+163
+00:07:19,540 --> 00:07:21,250
+I dati mostrano che i sindaci più
+
+164
+00:07:21,300 --> 00:07:23,230
+preparati riescono ad aumentare la spesa
+
+165
+00:07:23,280 --> 00:07:25,410
+in conto capitale di circa 66 euro
+
+166
+00:07:25,460 --> 00:07:27,310
+all'anno per ogni singolo cittadino.
+
+167
+00:07:27,360 --> 00:07:29,930
+Sanno destreggiarsi, lottare contro una
+
+168
+00:07:29,980 --> 00:07:31,950
+burocrazia che spesso è paralizzante per far
+
+169
+00:07:32,000 --> 00:07:33,930
+partire cantieri, rimettere in sesto
+
+170
+00:07:33,980 --> 00:07:36,570
+l'edilizia scolastica e asfaltare le strade.
+
+171
+00:07:36,620 --> 00:07:39,090
+Hanno la visione di dove vogliono portare la città,
+
+172
+00:07:39,140 --> 00:07:40,090
+ma soprattutto hanno la competenza
+
+173
+00:07:40,140 --> 00:07:41,790
+puramente operativa per far muovere
+
+174
+00:07:41,840 --> 00:07:43,920
+gli ingranaggi e arrivarci.
+
+175
+00:07:44,520 --> 00:07:47,180
+Questo è il vero profumo dell'efficienza.
+
+176
+00:07:47,480 --> 00:07:49,490
+Aumentano gli investimenti complessi,
+
+177
+00:07:49,540 --> 00:07:51,230
+saldano puntualmente i debiti storici
+
+178
+00:07:51,280 --> 00:07:55,040
+che il comune si trascina da anni e innalzano la qualità dei servizi.
+
+179
+00:07:55,210 --> 00:07:57,520
+E c'è un dettaglio che fa la differenza.
+
+180
+00:07:57,620 --> 00:07:59,650
+Riescono a ottenere tutto questo senza
+
+181
+00:07:59,700 --> 00:08:02,440
+aumentare le tasse locali di un solo centesimo.
+
+182
+00:08:02,720 --> 00:08:05,150
+È la dimostrazione scientifica che la competenza
+
+183
+00:08:05,200 --> 00:08:07,730
+manageriale pura non è un concetto astratto,
+
+184
+00:08:07,780 --> 00:08:11,080
+ma un generatore impressionante di valore pubblico tangibile.
+
+185
+00:08:11,740 --> 00:08:15,720
+Ma attenzione, perché arriviamo a «leader bravi, istituzioni deboli»:
+
+186
+00:08:15,960 --> 00:08:18,420
+il grande colpo di scena di tutta la ricerca.
+
+187
+00:08:18,680 --> 00:08:20,290
+Finora sembra tutto fantastico, giusto?
+
+188
+00:08:20,340 --> 00:08:23,730
+Eppure i dati rivelano che questi benefici straordinari
+
+189
+00:08:23,780 --> 00:08:26,180
+non si realizzano dappertutto allo stesso modo.
+
+190
+00:08:26,740 --> 00:08:28,690
+L'impatto reale di un sindaco fenomenale va
+
+191
+00:08:28,740 --> 00:08:30,690
+letteralmente a sbattere contro il contesto
+
+192
+00:08:30,740 --> 00:08:32,270
+sociale in cui si trova a operare,
+
+193
+00:08:32,320 --> 00:08:35,160
+e il risultato di questo scontro è controintuitivo.
+
+194
+00:08:35,960 --> 00:08:38,250
+Nelle aree in cui il capitale sociale è fortissimo
+
+195
+00:08:38,300 --> 00:08:40,580
+e le istituzioni informali sono già solide,
+
+196
+00:08:40,760 --> 00:08:42,770
+la genialità del singolo sindaco cambia
+
+197
+00:08:42,820 --> 00:08:44,930
+in realtà molto poco le carte in tavola.
+
+198
+00:08:44,980 --> 00:08:46,510
+La macchina amministrativa è talmente
+
+199
+00:08:46,560 --> 00:08:48,580
+ben oliata che va avanti quasi da sola.
+
+200
+00:08:48,730 --> 00:08:51,310
+Ma spostiamoci nelle aree con istituzioni deboli,
+
+201
+00:08:51,360 --> 00:08:54,580
+dove manca il senso civico e la burocrazia è impantanata.
+
+202
+00:08:54,860 --> 00:08:56,490
+Lì un sindaco con alte capacità
+
+203
+00:08:56,540 --> 00:08:59,220
+manageriali fa una differenza spaventosa.
+
+204
+00:08:59,280 --> 00:09:01,930
+Diventa letteralmente il motore vitale dell'intera città,
+
+205
+00:09:01,980 --> 00:09:04,360
+l'unica vera ancora di salvezza.
+
+206
+00:09:04,420 --> 00:09:07,320
+Politici e istituzioni agiscono come sostituti.
+
+207
+00:09:07,520 --> 00:09:10,730
+Un leader capace e geniale è assolutamente fondamentale
+
+208
+00:09:10,780 --> 00:09:13,770
+proprio lì dove il sistema attorno a lui sta crollando.
+
+209
+00:09:13,820 --> 00:09:16,290
+Quando il campo di gioco è ostile e le regole non scritte
+
+210
+00:09:16,340 --> 00:09:19,090
+remano contro, è la competenza della singola persona
+
+211
+00:09:19,140 --> 00:09:21,490
+al comando a tenere in piedi la baracca e a migliorare
+
+212
+00:09:21,540 --> 00:09:24,910
+in modo decisivo e visibile la vita dei cittadini.
+
+213
+00:09:24,960 --> 00:09:26,850
+Tutta questa analisi ci lascia con un dubbio
+
+214
+00:09:26,900 --> 00:09:29,860
+che capovolge il modo in cui guardiamo la politica.
+
+215
+00:09:29,940 --> 00:09:32,290
+Se un ottimo amministratore è capace di risanare
+
+216
+00:09:32,340 --> 00:09:34,830
+le casse e i servizi di un comune proprio partendo
+
+217
+00:09:34,880 --> 00:09:37,260
+dalle situazioni più disperate e ostili,
+
+218
+00:09:37,380 --> 00:09:40,790
+ci concentriamo forse troppo sul sistema e sulle alleanze,
+
+219
+00:09:40,840 --> 00:09:43,810
+trascurando il valore puro e semplice di chi andiamo a eleggere?
+
+220
+00:09:43,860 --> 00:09:46,290
+Forse, alla fine della fiera, le capacità
+
+221
+00:09:46,340 --> 00:09:48,090
+gestionali nude e crude di chi tiene
+
+222
+00:09:48,140 --> 00:09:50,350
+in mano il timone contano infinitamente
+
+223
+00:09:50,400 --> 00:09:52,600
+di più di quanto abbiamo mai voluto ammettere.

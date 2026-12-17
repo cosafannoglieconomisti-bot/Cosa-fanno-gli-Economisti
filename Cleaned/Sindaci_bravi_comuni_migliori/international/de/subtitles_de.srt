@@ -1,0 +1,891 @@
+1
+00:00:00,000 --> 00:00:02,770
+Wie oft haben wir uns, beim Blick auf die Geschichte oder
+
+2
+00:00:02,820 --> 00:00:05,210
+einfach auf unsere eigene Gemeinde, gefragt:
+
+3
+00:00:05,260 --> 00:00:08,130
+Kann eine außergewöhnliche Führungskraft wirklich
+
+4
+00:00:08,180 --> 00:00:10,460
+allein ein System reparieren, das an allen Ecken leckt?
+
+5
+00:00:10,600 --> 00:00:14,090
+Das ist gewissermaßen das große Rätsel der Politik, lokal wie national.
+
+6
+00:00:14,140 --> 00:00:17,130
+Wie viel zählt wirklich das Können der einzelnen Person an der Spitze
+
+7
+00:00:17,180 --> 00:00:21,100
+im Vergleich zum Umfeld, manchmal katastrophal, in dem sie arbeiten muss?
+
+8
+00:00:21,260 --> 00:00:23,510
+Jahrzehntelang haben Politikwissenschaftler und Ökonomen
+
+9
+00:00:23,560 --> 00:00:25,900
+über dieses Rätsel gestritten.
+
+10
+00:00:26,160 --> 00:00:28,610
+Nun, in dieser Analyse tauchen wir in eine
+
+11
+00:00:28,660 --> 00:00:31,550
+faszinierende ökonomische Studie von Maria Carreri ein,
+
+12
+00:00:31,600 --> 00:00:33,590
+die beschlossen hat, Antworten direkt
+
+13
+00:00:33,640 --> 00:00:35,920
+vor Ort zu suchen, indem sie italienische Bürgermeister untersuchte.
+
+14
+00:00:36,360 --> 00:00:38,750
+Finden wir also heraus, ob und vor allem wo
+
+15
+00:00:38,800 --> 00:00:41,200
+die Regierenden wirklich einen Unterschied machen.
+
+16
+00:00:41,280 --> 00:00:43,740
+Gute Bürgermeister, bessere Gemeinden? Fangen wir an.
+
+17
+00:00:44,320 --> 00:00:45,880
+Ist es wichtig, wer uns regiert?
+
+18
+00:00:45,980 --> 00:00:47,860
+Der Einfluss politischer Führungskräfte.
+
+19
+00:00:48,300 --> 00:00:50,510
+Diese Debatte läuft seit Jahrhunderten, buchstäblich.
+
+20
+00:00:50,560 --> 00:00:53,930
+Denken wir nur an James Madison Ende des 18. Jahrhunderts,
+
+21
+00:00:53,980 --> 00:00:55,670
+der meinte, der Hauptzweck
+
+22
+00:00:55,720 --> 00:00:57,650
+jeder Verfassung sei es gerade,
+
+23
+00:00:57,700 --> 00:01:00,020
+die Macht weisen Führern anzuvertrauen.
+
+24
+00:01:00,540 --> 00:01:04,070
+Und doch, so unglaublich es scheint, messen wir heute selten
+
+25
+00:01:04,120 --> 00:01:07,140
+die echte Kompetenz derer, die auf den wichtigen Posten sitzen.
+
+26
+00:01:07,440 --> 00:01:09,630
+Die öffentliche Debatte entzündet sich an Parteien,
+
+27
+00:01:09,680 --> 00:01:12,630
+Ideologien, vielleicht an persönlichen Sympathien.
+
+28
+00:01:12,680 --> 00:01:15,110
+Aber der objektive, praktische Einfluss
+
+29
+00:01:15,160 --> 00:01:17,630
+der Managementfähigkeiten eines Politikers
+
+30
+00:01:17,680 --> 00:01:20,420
+bleibt fast immer völlig unerforschtes Terrain.
+
+31
+00:01:20,740 --> 00:01:22,470
+Die eigentliche Frage, von der
+
+32
+00:01:22,520 --> 00:01:24,660
+diese Studie ausgeht, lautet also genau so.
+
+33
+00:01:24,720 --> 00:01:28,400
+Können gute Politiker schlechte Institutionen ausgleichen?
+
+34
+00:01:28,660 --> 00:01:30,450
+Einfach gesagt: Wenn wir eine sehr fähige lokale
+
+35
+00:01:30,500 --> 00:01:32,670
+Führungskraft in ein Gebiet voller
+
+36
+00:01:32,720 --> 00:01:34,910
+ungeschriebener Regeln setzen, die nicht funktionieren,
+
+37
+00:01:34,960 --> 00:01:36,550
+wird sie etwas bewirken können?
+
+38
+00:01:36,600 --> 00:01:38,650
+Oder werden ihre Fähigkeiten am Ende
+
+39
+00:01:38,700 --> 00:01:41,240
+an der Gummiwand eines dysfunktionalen Systems zerschellen?
+
+40
+00:01:41,640 --> 00:01:44,350
+Eine grundlegende Frage, denn sie kann
+
+41
+00:01:44,400 --> 00:01:47,370
+das Gewicht, das wir unserer Stimme geben, völlig umkehren.
+
+42
+00:01:47,420 --> 00:01:50,950
+Doch hier stellt sich ein praktisches Problem. Kommen wir zur Messung der
+
+43
+00:01:51,000 --> 00:01:54,720
+Kompetenz der Bürgermeister, also zur Bewertung ihrer Verwaltungsfähigkeiten.
+
+44
+00:01:55,080 --> 00:01:56,810
+Wie bekommen wir objektive Daten
+
+45
+00:01:56,860 --> 00:01:59,220
+darüber, wie gut ein Politiker ist?
+
+46
+00:01:59,480 --> 00:02:02,610
+Früher stützten sich Forscher auf eher schwache Kennzahlen,
+
+47
+00:02:02,660 --> 00:02:04,200
+etwa den Bildungsgrad.
+
+48
+00:02:04,420 --> 00:02:08,190
+Aber geben wir es zu: Ein glänzender Abschluss heißt noch lange nicht,
+
+49
+00:02:08,240 --> 00:02:09,870
+dass man diese komplexe Maschine steuern kann,
+
+50
+00:02:09,920 --> 00:02:12,000
+die eine Gemeindeverwaltung ist.
+
+51
+00:02:12,120 --> 00:02:13,390
+Um diese Grenze zu überwinden,
+
+52
+00:02:13,440 --> 00:02:15,910
+machte die Forschung einen enormen Qualitätssprung
+
+53
+00:02:15,960 --> 00:02:17,550
+und führte eine strenge Befragung ein,
+
+54
+00:02:17,600 --> 00:02:20,720
+die eigens zur Bewertung echter Managementfähigkeiten entwickelt wurde.
+
+55
+00:02:22,160 --> 00:02:23,930
+Und um diese Daten zu sammeln,
+
+56
+00:02:23,980 --> 00:02:26,050
+wurden nicht weniger als 306
+
+57
+00:02:26,100 --> 00:02:28,030
+italienische Bürgermeister befragt, alle an der Spitze
+
+58
+00:02:28,080 --> 00:02:30,230
+mittlerer und kleiner Gemeinden.
+
+59
+00:02:30,280 --> 00:02:32,500
+Aber es war keine gewöhnliche politische Umfrage.
+
+60
+00:02:32,600 --> 00:02:36,110
+Man nutzte eine Doppelblind-Technik, ursprünglich entwickelt,
+
+61
+00:02:36,160 --> 00:02:39,950
+um Managementpraktiken in großen multinationalen Konzernen zu messen.
+
+62
+00:02:40,000 --> 00:02:42,510
+Diese Technik wurde zum allerersten Mal
+
+63
+00:02:42,560 --> 00:02:44,990
+übernommen und an die Lokalpolitik angepasst.
+
+64
+00:02:45,040 --> 00:02:48,510
+Ein gewaltiges Unterfangen, um endlich hinter die
+
+65
+00:02:48,560 --> 00:02:51,940
+Kulissen der öffentlichen Hand zu blicken, mit den Augen der Betriebswirtschaft.
+
+66
+00:02:52,360 --> 00:02:55,670
+Die Bürgermeister wurden also nicht nach ihren Meinungen beurteilt,
+
+67
+00:02:55,720 --> 00:02:58,850
+sondern nach vier sehr klaren Managementsäulen.
+
+68
+00:02:58,900 --> 00:03:01,110
+Erstens: präzise Ziele setzen
+
+69
+00:03:01,160 --> 00:03:03,350
+und sie in konkrete Etappen übersetzen.
+
+70
+00:03:03,400 --> 00:03:05,650
+Zweitens: Ergebnisse überwachen,
+
+71
+00:03:05,700 --> 00:03:08,840
+streng auf Grundlage von Daten, nicht von Bauchgefühl.
+
+72
+00:03:09,280 --> 00:03:12,290
+Drittens: die täglichen Abläufe genau kennen,
+
+73
+00:03:12,340 --> 00:03:14,630
+etwa sich im Labyrinth der öffentlichen Vergabe zurechtfinden.
+
+74
+00:03:14,680 --> 00:03:17,490
+Und viertens: die Fähigkeit, das Personal
+
+75
+00:03:17,540 --> 00:03:19,380
+der Gemeinde zu fördern und zu motivieren.
+
+76
+00:03:19,860 --> 00:03:23,580
+Kurz: das Einmaleins guten Managements, angewandt auf unsere Rathäuser.
+
+77
+00:03:24,180 --> 00:03:25,550
+Und die Ergebnisse?
+
+78
+00:03:25,600 --> 00:03:27,930
+Sie zeigten eine enorme Ungleichheit
+
+79
+00:03:27,980 --> 00:03:30,250
+in den Verwaltungsfähigkeiten der Bürgermeister.
+
+80
+00:03:30,300 --> 00:03:32,410
+Wirklich überraschend ist aber, dass dieser
+
+81
+00:03:32,460 --> 00:03:35,030
+Unterschied überhaupt nicht der geografischen Karte folgt.
+
+82
+00:03:35,080 --> 00:03:37,660
+Ob im Norden, in der Mitte oder im Süden,
+
+83
+00:03:37,720 --> 00:03:39,170
+wir finden fähige
+
+84
+00:03:39,220 --> 00:03:42,850
+und katastrophale Verwalter, praktisch identisch verteilt.
+
+85
+00:03:42,900 --> 00:03:46,650
+Exzellentes Management und völlige Mittelmäßigkeit gibt es
+
+86
+00:03:46,700 --> 00:03:50,300
+buchstäblich überall, in genau denselben Anteilen.
+
+87
+00:03:50,440 --> 00:03:53,920
+Die Rolle der Institutionen: Warum das Umfeld zählt, und wie!
+
+88
+00:03:53,980 --> 00:03:56,590
+Kompetente Bürgermeister mögen überall verteilt sein,
+
+89
+00:03:56,640 --> 00:03:59,550
+aber das Umfeld, in dem sie arbeiten, ist eine ganz andere Geschichte.
+
+90
+00:03:59,600 --> 00:04:02,070
+Die formalen Regeln sind in Italien für alle gleich.
+
+91
+00:04:02,120 --> 00:04:05,360
+Gleiche Gesetze, gleiche Befugnisse, gleiche Haushaltsvorgaben.
+
+92
+00:04:05,500 --> 00:04:08,250
+Doch es sind die informellen Regeln, die sich
+
+93
+00:04:08,300 --> 00:04:11,770
+von Stadt zu Stadt drastisch unterscheiden und Arbeitsumfelder schaffen, die
+
+94
+00:04:11,820 --> 00:04:14,990
+anregend sein können oder in vielen Fällen ein echter
+
+95
+00:04:15,040 --> 00:04:18,000
+Hindernislauf für alle, die zu regieren versuchen.
+
+96
+00:04:18,400 --> 00:04:22,310
+Um aber genau zu verstehen, was diese informellen Institutionen sind:
+
+97
+00:04:22,360 --> 00:04:25,480
+Wir sprechen von unsichtbaren, aber sehr mächtigen Dynamiken.
+
+98
+00:04:25,680 --> 00:04:29,080
+Das Sozialkapital, die Gewohnheiten der lokalen Bürokratie,
+
+99
+00:04:29,200 --> 00:04:30,470
+das Maß an gegenseitigem Vertrauen
+
+100
+00:04:30,520 --> 00:04:32,910
+unter den Bürgern, bis hin zu riesigen Herausforderungen
+
+101
+00:04:32,960 --> 00:04:35,420
+wie der Präsenz organisierter Kriminalität.
+
+102
+00:04:35,680 --> 00:04:37,870
+Wenn diese ungeschriebenen Regeln schwach
+
+103
+00:04:37,920 --> 00:04:41,830
+oder gar verseucht sind, entstehen unüberwindbare Berge.
+
+104
+00:04:41,880 --> 00:04:43,190
+Man denke daran, wie schwer es ist,
+
+105
+00:04:43,240 --> 00:04:45,290
+eine Baustelle zu eröffnen, wo es Unterwanderung gibt,
+
+106
+00:04:45,340 --> 00:04:47,530
+oder Mülltrennung einzuführen an einem Ort,
+
+107
+00:04:47,580 --> 00:04:50,100
+an dem grundlegender Bürgersinn völlig fehlt.
+
+108
+00:04:50,720 --> 00:04:52,570
+Um dieses unsichtbare Netz ungeschriebener
+
+109
+00:04:52,620 --> 00:04:54,610
+Regeln zu messen, untersuchte die Studie
+
+110
+00:04:54,660 --> 00:04:57,560
+das bekannte historische Gefälle zwischen Nord und Süd.
+
+111
+00:04:57,900 --> 00:04:59,810
+Um es ohne Raum für
+
+112
+00:04:59,860 --> 00:05:01,690
+Interpretationen zu quantifizieren, wurden sehr
+
+113
+00:05:01,740 --> 00:05:04,110
+greifbare Kennzahlen genutzt, etwa die Rate der
+
+114
+00:05:04,160 --> 00:05:06,150
+Blutspenden oder Zeitungsverkäufe.
+
+115
+00:05:06,200 --> 00:05:09,610
+Das wirkt zusammenhanglos, ist aber ein
+
+116
+00:05:09,660 --> 00:05:13,420
+hervorragender Indikator für das soziale und bürgerschaftliche Kapital einer Gemeinschaft.
+
+117
+00:05:13,580 --> 00:05:16,710
+Und die Zahlen bestätigen leider, dass diese informellen Institutionen
+
+118
+00:05:16,760 --> 00:05:19,540
+im Süden messbar schwächer sind.
+
+119
+00:05:20,220 --> 00:05:23,120
+Aber kommen wir zur Sache und sehen uns die Haushaltsergebnisse an.
+
+120
+00:05:23,340 --> 00:05:25,520
+Wir müssen dem Geld folgen.
+
+121
+00:05:25,620 --> 00:05:29,070
+Um zu verstehen, ob diese guten Bürgermeister wirklich etwas verändern,
+
+122
+00:05:29,120 --> 00:05:31,480
+gibt es nichts Besseres, als die Buchhaltung durchzugehen.
+
+123
+00:05:31,940 --> 00:05:34,710
+Nicht alle wissen es, aber die Gemeindeverwaltungen verwalten
+
+124
+00:05:34,760 --> 00:05:38,040
+etwa ein Zehntel aller öffentlichen Ausgaben Italiens.
+
+125
+00:05:38,100 --> 00:05:41,990
+Wer auf dem Bürgermeistersessel sitzt, hat enorme Macht über den Haushalt.
+
+126
+00:05:42,040 --> 00:05:45,290
+Er kann Schlaglöcher flicken, alte Schulden tilgen
+
+127
+00:05:45,340 --> 00:05:49,060
+oder öffentliche Bauvorhaben starten, die das Gesicht einer Stadt verändern.
+
+128
+00:05:49,640 --> 00:05:51,970
+Der Umgang mit dem Haushaltsüberschuss.
+
+129
+00:05:52,020 --> 00:05:55,550
+Rund 85 % der Bürgermeister schließen mit einem Überschuss ab.
+
+130
+00:05:55,600 --> 00:05:58,560
+Bei „Überschuss“ denkt man natürlich: gute Arbeit.
+
+131
+00:05:58,900 --> 00:06:01,370
+Aber Vorsicht: In der öffentlichen Verwaltung ist
+
+132
+00:06:01,420 --> 00:06:03,810
+ein zu großer Überschuss ein Alarmsignal.
+
+133
+00:06:03,860 --> 00:06:07,470
+Er bedeutet, dass lebenswichtige Mittel eingefroren bleiben, die
+
+134
+00:06:07,520 --> 00:06:10,840
+für die Bürger ausgegeben werden sollten und im Folgejahr verloren gehen könnten.
+
+135
+00:06:10,980 --> 00:06:13,070
+Kurz: Geld anzuhäufen, ohne es auszugeben,
+
+136
+00:06:13,120 --> 00:06:16,080
+ist keine Tugend, sondern Unfähigkeit zu planen.
+
+137
+00:06:16,360 --> 00:06:18,850
+Natürlich fragt man sich: Wie kann man
+
+138
+00:06:18,900 --> 00:06:21,290
+wissenschaftlich sicher sein, dass ein gesunder Haushalt
+
+139
+00:06:21,340 --> 00:06:24,630
+das Verdienst eines fähigen Bürgermeisters ist und nicht bloß Glück,
+
+140
+00:06:24,680 --> 00:06:27,110
+etwa weil er eine bereits reiche Gemeinde geerbt hat?
+
+141
+00:06:27,160 --> 00:06:29,590
+Hier fährt die Ökonomie schwere Geschütze auf,
+
+142
+00:06:29,640 --> 00:06:31,490
+mit dem Differenz-von-Differenzen-Ansatz.
+
+143
+00:06:31,540 --> 00:06:34,590
+Praktisch vergleicht man die Gemeindehaushalte
+
+144
+00:06:34,640 --> 00:06:37,860
+vor und nach den Wahlen und misst den Unterschied.
+
+145
+00:06:37,980 --> 00:06:41,090
+Und diese Methode zeigte zweifelsfrei, dass die Städte,
+
+146
+00:06:41,140 --> 00:06:43,150
+die hochkompetente Bürgermeister wählten,
+
+147
+00:06:43,200 --> 00:06:45,260
+keineswegs mit einem Vorteil starteten.
+
+148
+00:06:45,480 --> 00:06:47,510
+Die echte Wende kam erst, nachdem sich der
+
+149
+00:06:47,560 --> 00:06:49,480
+neue Bürgermeister an den Schreibtisch gesetzt hatte.
+
+150
+00:06:49,960 --> 00:06:52,120
+Kommen wir also zum spannendsten Teil.
+
+151
+00:06:52,440 --> 00:06:54,390
+Bessere Investitionen und Leistungen.
+
+152
+00:06:54,440 --> 00:06:56,220
+Was ändert sich wirklich für die Bürger?
+
+153
+00:06:56,380 --> 00:06:57,650
+Der Befund ist eindeutig:
+
+154
+00:06:57,700 --> 00:07:00,210
+Bürgermeister mit hohen Managementfähigkeiten verwalten
+
+155
+00:07:00,260 --> 00:07:02,490
+öffentliches Geld in einer anderen Liga.
+
+156
+00:07:02,540 --> 00:07:04,610
+Sie schließen die Lücke zwischen Einnahmen und Ausgaben, ohne
+
+157
+00:07:04,660 --> 00:07:06,980
+diese nutzlosen Haushaltsüberschüsse anzuhäufen.
+
+158
+00:07:07,140 --> 00:07:09,400
+Vor allem aber wissen sie, gut auszugeben.
+
+159
+00:07:09,520 --> 00:07:11,470
+Sie verbrennen kein Geld für kleine laufende Ausgaben
+
+160
+00:07:11,520 --> 00:07:14,140
+oder Gießkannen-Boni, um billig Zustimmung zu gewinnen.
+
+161
+00:07:14,200 --> 00:07:16,430
+Sie lenken es strategisch in langfristige
+
+162
+00:07:16,480 --> 00:07:19,040
+Investitionen, die der Gemeinschaft Luft verschaffen.
+
+163
+00:07:19,540 --> 00:07:21,250
+Die Daten zeigen, dass die am besten
+
+164
+00:07:21,300 --> 00:07:23,230
+vorbereiteten Bürgermeister die Ausgaben
+
+165
+00:07:23,280 --> 00:07:25,410
+für Investitionen um etwa 66 Euro
+
+166
+00:07:25,460 --> 00:07:27,310
+pro Jahr und Einwohner steigern.
+
+167
+00:07:27,360 --> 00:07:29,930
+Sie wissen sich durchzusetzen, gegen eine oft
+
+168
+00:07:29,980 --> 00:07:31,950
+lähmende Bürokratie anzukämpfen, um
+
+169
+00:07:32,000 --> 00:07:33,930
+Baustellen zu starten, Schulgebäude
+
+170
+00:07:33,980 --> 00:07:36,570
+zu sanieren und Straßen zu asphaltieren.
+
+171
+00:07:36,620 --> 00:07:39,090
+Sie haben eine Vision, wohin sie die Stadt führen wollen,
+
+172
+00:07:39,140 --> 00:07:40,090
+vor allem aber haben sie die
+
+173
+00:07:40,140 --> 00:07:41,790
+rein operative Kompetenz, um
+
+174
+00:07:41,840 --> 00:07:43,920
+die Zahnräder zu bewegen und dorthin zu gelangen.
+
+175
+00:07:44,520 --> 00:07:47,180
+Das ist der wahre Duft der Effizienz.
+
+176
+00:07:47,480 --> 00:07:49,490
+Sie erhöhen komplexe Investitionen,
+
+177
+00:07:49,540 --> 00:07:51,230
+tilgen pünktlich die Altschulden,
+
+178
+00:07:51,280 --> 00:07:55,040
+die die Gemeinde seit Jahren mitschleppt, und heben die Qualität der Leistungen.
+
+179
+00:07:55,210 --> 00:07:57,520
+Und ein Detail macht den Unterschied.
+
+180
+00:07:57,620 --> 00:07:59,650
+Sie schaffen all das, ohne
+
+181
+00:07:59,700 --> 00:08:02,440
+die lokalen Steuern um einen einzigen Cent zu erhöhen.
+
+182
+00:08:02,720 --> 00:08:05,150
+Das ist der wissenschaftliche Beweis, dass reine
+
+183
+00:08:05,200 --> 00:08:07,730
+Managementkompetenz kein abstraktes Konzept ist,
+
+184
+00:08:07,780 --> 00:08:11,080
+sondern ein beeindruckender Generator greifbaren öffentlichen Werts.
+
+185
+00:08:11,740 --> 00:08:15,720
+Aber Achtung, denn jetzt kommen wir zu „gute Führung, schwache Institutionen“:
+
+186
+00:08:15,960 --> 00:08:18,420
+die große Wendung der ganzen Studie.
+
+187
+00:08:18,680 --> 00:08:20,290
+Bisher klingt alles fantastisch, oder?
+
+188
+00:08:20,340 --> 00:08:23,730
+Doch die Daten zeigen, dass diese außergewöhnlichen Vorteile
+
+189
+00:08:23,780 --> 00:08:26,180
+nicht überall gleich eintreten.
+
+190
+00:08:26,740 --> 00:08:28,690
+Der echte Einfluss eines herausragenden Bürgermeisters
+
+191
+00:08:28,740 --> 00:08:30,690
+prallt buchstäblich auf den sozialen
+
+192
+00:08:30,740 --> 00:08:32,270
+Kontext, in dem er arbeitet,
+
+193
+00:08:32,320 --> 00:08:35,160
+und das Ergebnis dieses Zusammenpralls ist kontraintuitiv.
+
+194
+00:08:35,960 --> 00:08:38,250
+In Gebieten mit sehr starkem Sozialkapital
+
+195
+00:08:38,300 --> 00:08:40,580
+und bereits soliden informellen Institutionen
+
+196
+00:08:40,760 --> 00:08:42,770
+ändert das Talent des einzelnen Bürgermeisters
+
+197
+00:08:42,820 --> 00:08:44,930
+in Wirklichkeit nur wenig.
+
+198
+00:08:44,980 --> 00:08:46,510
+Die Verwaltungsmaschine ist so
+
+199
+00:08:46,560 --> 00:08:48,580
+gut geölt, dass sie fast von allein läuft.
+
+200
+00:08:48,730 --> 00:08:51,310
+Gehen wir aber in Gebiete mit schwachen Institutionen,
+
+201
+00:08:51,360 --> 00:08:54,580
+wo Bürgersinn fehlt und die Bürokratie feststeckt.
+
+202
+00:08:54,860 --> 00:08:56,490
+Dort macht ein Bürgermeister mit hohen
+
+203
+00:08:56,540 --> 00:08:59,220
+Managementfähigkeiten einen gewaltigen Unterschied.
+
+204
+00:08:59,280 --> 00:09:01,930
+Er wird buchstäblich zum Lebensmotor der ganzen Stadt,
+
+205
+00:09:01,980 --> 00:09:04,360
+zum einzigen echten Rettungsanker.
+
+206
+00:09:04,420 --> 00:09:07,320
+Politiker und Institutionen wirken als Substitute.
+
+207
+00:09:07,520 --> 00:09:10,730
+Eine fähige, brillante Führungskraft ist absolut entscheidend
+
+208
+00:09:10,780 --> 00:09:13,770
+gerade dort, wo das System um sie herum zusammenbricht.
+
+209
+00:09:13,820 --> 00:09:16,290
+Wenn das Spielfeld feindlich ist und die ungeschriebenen Regeln
+
+210
+00:09:16,340 --> 00:09:19,090
+dagegen arbeiten, ist es die Kompetenz der einzelnen Person
+
+211
+00:09:19,140 --> 00:09:21,490
+an der Spitze, die den Laden zusammenhält und
+
+212
+00:09:21,540 --> 00:09:24,910
+das Leben der Bürger entscheidend und sichtbar verbessert.
+
+213
+00:09:24,960 --> 00:09:26,850
+Diese ganze Analyse hinterlässt uns einen Zweifel,
+
+214
+00:09:26,900 --> 00:09:29,860
+der unseren Blick auf die Politik auf den Kopf stellt.
+
+215
+00:09:29,940 --> 00:09:32,290
+Wenn ein hervorragender Verwalter die Finanzen
+
+216
+00:09:32,340 --> 00:09:34,830
+und Leistungen einer Gemeinde sanieren kann, gerade ausgehend
+
+217
+00:09:34,880 --> 00:09:37,260
+von den verzweifeltsten und feindlichsten Lagen,
+
+218
+00:09:37,380 --> 00:09:40,790
+konzentrieren wir uns dann vielleicht zu sehr auf das System und Bündnisse
+
+219
+00:09:40,840 --> 00:09:43,810
+und vernachlässigen den schlichten Wert derer, die wir wählen?
+
+220
+00:09:43,860 --> 00:09:46,290
+Vielleicht zählen am Ende des Tages die
+
+221
+00:09:46,340 --> 00:09:48,090
+nackten Managementfähigkeiten dessen, der
+
+222
+00:09:48,140 --> 00:09:50,350
+das Ruder in der Hand hält, unendlich
+
+223
+00:09:50,400 --> 00:09:52,600
+mehr, als wir je zugeben wollten.

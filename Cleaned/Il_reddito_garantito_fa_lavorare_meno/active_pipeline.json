@@ -1,0 +1,27 @@
+{
+  "title": "Il reddito garantito fa lavorare meno?",
+  "clean_title": "Il_reddito_garantito_fa_lavorare_meno",
+  "target_dir": "/Users/<USER>/Desktop/canale/Cleaned/Il_reddito_garantito_fa_lavorare_meno",
+  "paper": "The Employment Effects of a Guaranteed Income - Experimental Evidence from Two U.S. States.pdf",
+  "paper_path": "/Users/<USER>/Desktop/canale/Cleaned/Il_reddito_garantito_fa_lavorare_meno/The Employment Effects of a Guaranteed Income - Experimental Evidence from Two U.S. States.pdf",
+  "metadata": {
+    "real_title": "The Employment Effects of a Guaranteed Income: Experimental Evidence from Two U.S. States",
+    "authors": "Eva Vivalt, Elizabeth Rhodes, Alexander Bartik, David Broockman, Patrick Krause, Sarah Miller",
+    "journal": "The Quarterly Journal of Economics",
+    "year": "2026",
+    "doi": "10.1093/qje/qjag042",
+    "doi_url": "https://doi.org/10.1093/qje/qjag042"
+  },
+  "academic_title": "The Employment Effects of a Guaranteed Income: Experimental Evidence from Two U.S. States",
+  "approved_title": "Il reddito garantito fa lavorare meno?",
+  "status": "produzione",
+  "pipeline_id": "Il_reddito_garantito_fa_lavorare_meno",
+  "cover_paths": {
+    "cleaned": "/Users/<USER>/Desktop/canale/Cleaned/Il_reddito_garantito_fa_lavorare_meno/copertina.png",
+    "primary_aspect": "16:9"
+  },
+  "playlist_suggested": "Economia del Lavoro, Discriminazione e Disuguaglianze",
+  "metadata_approved": "2026-12-03 Europe/Rome",
+  "cover_approved": "2026-12-03 Europe/Rome v6",
+  "notebook_id": "9ae381c2-243f-41ba-b8fb-5998dddbdb47"
+}

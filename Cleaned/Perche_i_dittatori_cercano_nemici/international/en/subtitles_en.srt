@@ -1,0 +1,499 @@
+1
+00:00:00,000 --> 00:00:04,280
+Welcome to a new episode of What Economists Do. Today we explore
+
+2
+00:00:04,280 --> 00:00:10,000
+an intriguing question: why do dictators seek enemies? Let us make
+
+3
+00:00:10,000 --> 00:00:13,800
+one thing clear. We are not saying all dictators suddenly wake up
+
+4
+00:00:13,800 --> 00:00:18,620
+and irrationally invent an enemy out of nowhere. Not at all. What
+
+5
+00:00:18,620 --> 00:00:22,720
+we will explore instead is the logic of strategic incentives.
+
+6
+00:00:23,480 --> 00:00:27,360
+In short, we will try to understand what really drives decisions at the top.
+
+7
+00:00:28,700 --> 00:00:31,780
+Think about it. Our starting paradox challenges
+
+8
+00:00:31,780 --> 00:00:34,620
+common sense. The threat of foreign intervention
+
+9
+00:00:34,620 --> 00:00:38,800
+can actually end up protecting a dictator. It sounds contradictory, right?
+
+10
+00:00:39,500 --> 00:00:43,060
+Imagine a foreign power determined to bring down an autocrat.
+
+11
+00:00:43,460 --> 00:00:46,860
+Logic suggests its pressure should weaken the regime.
+
+12
+00:00:48,200 --> 00:00:52,440
+Yet we will discover that this very external threat can turn,
+
+13
+00:00:52,600 --> 00:00:55,500
+quite unintentionally, into a shield for the leader,
+
+14
+00:00:55,500 --> 00:00:59,200
+saving him from internal collapse. The rules of the game.
+
+15
+00:00:59,200 --> 00:01:04,520
+Let us see how this works. Our starting point is a study
+
+16
+00:01:04,520 --> 00:01:08,560
+published in 2020 in the American Political Science Review by Di Lonardo,
+
+17
+00:01:08,820 --> 00:01:14,380
+Sun and Tyson. One thing is crucial: this is a theoretical model based
+
+18
+00:01:14,380 --> 00:01:18,440
+on game theory. So there are no empirical causal estimates:
+
+19
+00:01:18,620 --> 00:01:22,040
+we will not list historical data or analyse a real country.
+
+20
+00:01:22,680 --> 00:01:25,940
+We will explore these mechanisms using an imaginary country.
+
+21
+00:01:26,800 --> 00:01:31,100
+This lets us isolate political incentives and understand them in their purest form,
+
+22
+00:01:31,340 --> 00:01:36,380
+without distractions. In this imaginary country, three actors follow
+
+23
+00:01:36,380 --> 00:01:40,880
+a precise sequence. First, the leader chooses how much to invest in
+
+24
+00:01:40,880 --> 00:01:44,940
+domestic security: in practice, how much repression to use. Second,
+
+25
+00:01:45,360 --> 00:01:48,780
+the domestic opposition assesses the situation and decides whether to overthrow him.
+
+26
+00:01:48,780 --> 00:01:54,700
+Third, the foreign power observes who won and decides whether to intervene.
+
+27
+00:01:55,420 --> 00:02:00,020
+Crucially, the foreign power can bring down the government,
+
+28
+00:02:00,560 --> 00:02:03,700
+but cannot fully control who takes power after intervention.
+
+29
+00:02:04,040 --> 00:02:05,240
+It is always a leap into the unknown.
+
+30
+00:02:05,920 --> 00:02:09,260
+An aligned opposition. In this case,
+
+31
+00:02:09,480 --> 00:02:12,600
+imagine the dictator's domestic rivals are, so to speak,
+
+32
+00:02:12,880 --> 00:02:17,520
+friends of the foreign power, sharing its ideas. The leader knows
+
+33
+00:02:17,520 --> 00:02:21,920
+that if this opposition attempted a coup, the foreign power would be delighted
+
+34
+00:02:21,920 --> 00:02:26,300
+and might intervene to help. So what does the dictator do? To prevent
+
+35
+00:02:26,300 --> 00:02:30,580
+foreign interference, he acts first and sharply increases
+
+36
+00:02:30,580 --> 00:02:35,640
+domestic repression to secure his position. But here
+
+37
+00:02:35,640 --> 00:02:40,060
+an unavoidable tactical trade-off arises. Expanding the repressive apparatus and
+
+38
+00:02:40,060 --> 00:02:44,160
+crushing institutions has a devastating cost. It paralyses the country's
+
+39
+00:02:44,160 --> 00:02:48,080
+economy. Paradoxically, a country with a shattered economy also loses
+
+40
+00:02:48,080 --> 00:02:51,680
+the organisational and logistical ability to seriously damage the interests of
+
+41
+00:02:51,680 --> 00:02:56,240
+the foreign power. In other words, by becoming so weak, it ceases to be
+
+42
+00:02:56,240 --> 00:03:00,060
+a credible external threat. Suddenly, for the foreign power,
+
+43
+00:03:00,060 --> 00:03:03,700
+a potentially very costly military intervention no longer
+
+44
+00:03:03,700 --> 00:03:07,740
+looks worthwhile. But there is a subtle point in the model.
+
+45
+00:03:08,260 --> 00:03:12,000
+By increasing repression to avert intervention, the dictator leaves
+
+46
+00:03:12,000 --> 00:03:16,020
+less room for his rivals and effectively improves his prospects
+
+47
+00:03:16,820 --> 00:03:21,420
+compared with a situation without external threats. But this is not
+
+48
+00:03:21,420 --> 00:03:25,640
+guaranteed in every situation. If domestic security was already
+
+49
+00:03:25,640 --> 00:03:29,140
+high enough from the start, the foreign threat might have
+
+50
+00:03:29,140 --> 00:03:32,940
+literally no additional effect. Survival, in short, can
+
+51
+00:03:32,940 --> 00:03:39,200
+increase or remain unchanged. Next: scenario two, a hostile
+
+52
+00:03:39,200 --> 00:03:45,440
+opposition. Here things become counterintuitive. Domestic rivals are sworn
+
+53
+00:03:45,440 --> 00:03:50,160
+enemies not only of the dictator but also of the foreign power. There is
+
+54
+00:03:50,160 --> 00:03:53,840
+no sympathy on either side. Compared with the
+
+55
+00:03:53,840 --> 00:03:58,280
+previous case, the difference is enormous. We saw that an
+
+56
+00:03:58,280 --> 00:04:01,740
+opposition friendly to foreign interests forces the leader to spend
+
+57
+00:04:01,740 --> 00:04:05,660
+a fortune on repression. Here, by contrast, an opposition
+
+58
+00:04:05,660 --> 00:04:09,820
+unwelcome to the outside world gives the dictator an incredibly
+
+59
+00:04:09,820 --> 00:04:13,600
+favourable equilibrium, allowing him to stay in power without draining
+
+60
+00:04:13,600 --> 00:04:17,800
+the state's coffers on domestic security. In this setting, game theory's
+
+61
+00:04:17,800 --> 00:04:22,240
+logic is clear and relentless. The hostile domestic rivals make
+
+62
+00:04:22,240 --> 00:04:26,100
+a quick calculation: suppose we use all our strength to overthrow the
+
+63
+00:04:26,100 --> 00:04:30,200
+dictator. But we know the foreign power hates us and will intervene
+
+64
+00:04:30,200 --> 00:04:34,140
+immediately against us once we take power. Anticipating
+
+65
+00:04:34,140 --> 00:04:38,140
+the loss of what they have fought to gain, what does
+
+66
+00:04:38,140 --> 00:04:43,660
+the opposition do? It gives up before starting. It deters itself from challenging.
+
+67
+00:04:44,480 --> 00:04:49,020
+The result is striking. For this invisible shield to work, the
+
+68
+00:04:49,020 --> 00:04:52,280
+dictator and foreign power need not form any secret
+
+69
+00:04:52,280 --> 00:04:55,560
+alliance. A military intervention need not even happen
+
+70
+00:04:55,560 --> 00:04:58,840
+at all. The leader survives simply by being
+
+71
+00:04:58,840 --> 00:05:03,160
+seen by the outside world as the lesser evil compared with his
+
+72
+00:05:03,160 --> 00:05:07,280
+extremist rivals. The mere shadow of potential future interference is enough
+
+73
+00:05:07,280 --> 00:05:11,460
+to paralyse the domestic opposition. Let us explore this strange
+
+74
+00:05:11,460 --> 00:05:15,980
+incentive for extremism. Looking at the broader implications,
+
+75
+00:05:15,980 --> 00:05:20,280
+a disturbing dynamic emerges. Authoritarian leaders gain an
+
+76
+00:05:20,280 --> 00:05:23,520
+enormous tactical advantage when the rivals they face are seen
+
+77
+00:05:23,520 --> 00:05:26,740
+internationally as extremists or deeply unwelcome.
+
+78
+00:05:27,520 --> 00:05:32,320
+This creates a perverse incentive. The dictator benefits from cultivating
+
+79
+00:05:32,320 --> 00:05:36,140
+such enemies, because their mere existence triggers the self-
+
+80
+00:05:36,140 --> 00:05:39,680
+deterrence that protects him, while sparing him the economic disasters of
+
+81
+00:05:39,680 --> 00:05:43,920
+repression on a huge scale. Indeed, a central passage in the
+
+82
+00:05:43,920 --> 00:05:48,160
+study states that autocrats have incentives to cultivate
+
+83
+00:05:48,160 --> 00:05:51,560
+ideological views hostile to broader interests among politically
+
+84
+00:05:51,560 --> 00:05:55,960
+influential domestic actors. But let us pause: we must
+
+85
+00:05:55,960 --> 00:05:59,240
+be extremely rigorous here. We are describing a
+
+86
+00:05:59,240 --> 00:06:03,760
+theoretical strategic incentive arising from a mathematical model. Please
+
+87
+00:06:03,760 --> 00:06:07,540
+do not treat this sentence as irrefutable empirical proof that all
+
+88
+00:06:07,540 --> 00:06:11,320
+dictators manufacture extremists in real-life laboratories. Again,
+
+89
+00:06:11,700 --> 00:06:14,020
+this is the analysis of a purely theoretical incentive.
+
+90
+00:06:14,820 --> 00:06:18,040
+Let us consider the social costs and theoretical limits of our model.
+
+91
+00:06:18,840 --> 00:06:21,360
+To bring some harsh reality into this academic
+
+92
+00:06:21,360 --> 00:06:24,640
+abstraction, we must explain the appalling human cost
+
+93
+00:06:24,640 --> 00:06:27,700
+behind these dynamics. Let us not confuse the words.
+
+94
+00:06:27,960 --> 00:06:30,860
+Here, when we say domestic security, we are not
+
+95
+00:06:30,860 --> 00:06:33,580
+referring to military defence against an external invading
+
+96
+00:06:33,580 --> 00:06:37,240
+army. It means brutal domestic repression against
+
+97
+00:06:37,240 --> 00:06:40,120
+citizens. This repression erodes collective
+
+98
+00:06:40,120 --> 00:06:43,260
+well-being, destroys prosperity and dismantles the state's
+
+99
+00:06:43,260 --> 00:06:46,420
+capacity. There is a stark contrast between the
+
+100
+00:06:46,420 --> 00:06:49,000
+dictator's personal survival and the health of the
+
+101
+00:06:49,000 --> 00:06:51,700
+nation he governs. They move in opposite directions.
+
+102
+00:06:52,400 --> 00:06:54,700
+Let us add a firm theoretical boundary.
+
+103
+00:06:55,140 --> 00:06:58,580
+This study isolates just one specific strategic
+
+104
+00:06:58,580 --> 00:07:01,100
+mechanism; it does not claim to be a universal
+
+105
+00:07:01,100 --> 00:07:03,840
+law of history. Above all,
+
+106
+00:07:04,220 --> 00:07:07,160
+we are not describing the classic patriotic mechanism.
+
+107
+00:07:07,560 --> 00:07:10,420
+This has nothing to do with the familiar effect whereby people
+
+108
+00:07:10,420 --> 00:07:12,600
+rally around the flag to defend their
+
+109
+00:07:12,600 --> 00:07:15,180
+leader against foreigners. This is simply the
+
+110
+00:07:15,180 --> 00:07:17,680
+cold, self-interested calculation of discouraged
+
+111
+00:07:17,680 --> 00:07:20,300
+opponents. More importantly,
+
+112
+00:07:20,300 --> 00:07:23,320
+none of this should ever be interpreted as
+
+113
+00:07:23,320 --> 00:07:25,860
+an invitation to tolerate or justify the existence
+
+114
+00:07:25,860 --> 00:07:29,660
+of dictatorships. The final calculation: drawing the threads together.
+
+115
+00:07:30,420 --> 00:07:32,620
+Let us return to the extraordinary paradox
+
+116
+00:07:32,620 --> 00:07:35,240
+we started with. A profound strategic question
+
+117
+00:07:35,240 --> 00:07:38,320
+remains. How often does the mere
+
+118
+00:07:38,320 --> 00:07:40,520
+threat of action end up
+
+119
+00:07:40,520 --> 00:07:43,240
+strengthening precisely the target it
+
+120
+00:07:43,240 --> 00:07:46,140
+intended to destroy? The very shadow of a foreign
+
+121
+00:07:46,140 --> 00:07:48,560
+power has the remarkable capacity to
+
+122
+00:07:48,560 --> 00:07:51,140
+rewrite the incentives and calculations
+
+123
+00:07:51,140 --> 00:07:53,440
+of palace rivals, ultimately cementing on the
+
+124
+00:07:53,440 --> 00:07:55,740
+throne the very person whom the original
+
+125
+00:07:55,740 --> 00:07:58,480
+intention was to unseat.

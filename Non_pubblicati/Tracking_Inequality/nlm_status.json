@@ -1,0 +1,26 @@
+[
+  {
+    "id": "669f76c4-7494-453c-a3fe-c13f5aaa4e09",
+    "artifact_id": "669f76c4-7494-453c-a3fe-c13f5aaa4e09",
+    "type": "video",
+    "status": "unknown",
+    "custom_instructions": "Language requirement: Generate the entire Short in it, including narration, subtitles, and all on-screen text.\n\nPer favore parla in Italiano. Formato Short verticale (9:16), max ~60 secondi. Hook immediato sul risultato del paper. **MANDATORIO: Il TITOLO in sovrimpressione DEVE essere ESATTAMENTE: 'La scuola frena i bravi?'.**",
+    "visual_style_prompt": null
+  },
+  {
+    "id": "647ccd56-8fb5-4795-8937-3f393b9d78f6",
+    "artifact_id": "647ccd56-8fb5-4795-8937-3f393b9d78f6",
+    "type": "infographic",
+    "status": "unknown",
+    "custom_instructions": null,
+    "visual_style_prompt": null
+  },
+  {
+    "id": "6bf132f0-80a0-47bb-972a-dd80f8324c97",
+    "artifact_id": "6bf132f0-80a0-47bb-972a-dd80f8324c97",
+    "type": "video",
+    "status": "unknown",
+    "custom_instructions": "Per favore parla in Italiano. Sei un host di podcast coinvolgente che spiega paper di economia. Sii energico ma accurato. Usa possibilmente le figure del paper senza ritoccarle, esprimi i numeri a parole, usa un linguaggio non roboante. **MANDATORIO: Il TITOLO in sovrimpressione nel video DEVE essere ESATTAMENTE: 'La scuola frena i bravi?'. Non riassumere o alterare il titolo.**",
+    "visual_style_prompt": null
+  }
+]

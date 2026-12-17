@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-10-21T15:02:24+02:00",
+ "generated_at": "2026-12-10T20:25:33+01:00",
  "generated_by": "Execution/enea/papers_done.py build",
  "note": "Registro paper già trattati. Generato automaticamente: non modificare a mano, usa Cleaned/papers_done_seed.json.",
- "count": 103,
+ "count": 111,
  "papers": [
   {
    "slugs": [
@@ -197,6 +197,33 @@
    ],
    "youtube_ids": [
     "sceuURXbAKU"
+   ],
+   "status": "fatto"
+  },
+  {
+   "slugs": [
+    "Chi_ha_disegnato_l_Africa"
+   ],
+   "sources": [
+    "Cleaned",
+    "video_tracking"
+   ],
+   "title_it": "Chi ha disegnato l'Africa?",
+   "academic_titles": [
+    "Artificial States"
+   ],
+   "dois": [
+    "10.1111/j.1542-4774.2010.01009.x"
+   ],
+   "ids": [],
+   "authors": "Alberto Alesina, William Easterly, Janina Matuszeski (3/3, dal frontespizio)",
+   "surnames": [
+    "alesina",
+    "easterly",
+    "dal frontespizio"
+   ],
+   "youtube_ids": [
+    "Gz_tt9Xfulw"
    ],
    "status": "fatto"
   },
@@ -630,7 +657,8 @@
   },
   {
    "slugs": [
-    "I_prof_sono_razzisti"
+    "I_prof_sono_razzisti",
+    "Stranieri_al_professionale_colpa_dei_prof"
    ],
    "sources": [
     "Cleaned",
@@ -639,21 +667,25 @@
    ],
    "title_it": "I prof sono razzisti?",
    "academic_titles": [
-    "Revealing Stereotypes: Evidence from Immigrants in Schools"
+    "Revealing Stereotypes: Evidence from Immigrants in Schools",
+    "Goals and Gaps: Educational Careers of Immigrant Children"
    ],
    "dois": [
-    "10.1257/aer.20191184"
+    "10.1257/aer.20191184",
+    "10.3982/ecta17458"
    ],
    "ids": [],
-   "authors": "Alesina; Carlana; La Ferrara; Pinotti",
+   "authors": "Michela Carlana, Eliana La Ferrara, Paolo Pinotti (3/3, dal frontespizio)",
    "surnames": [
-    "alesina",
     "carlana",
     "la ferrara",
+    "dal frontespizio",
+    "alesina",
     "pinotti"
    ],
    "youtube_ids": [
-    "mnhpTOSPmig"
+    "mnhpTOSPmig",
+    "3OuxOxLnQSw"
    ],
    "status": "fatto"
   },
@@ -955,6 +987,49 @@
    "youtube_ids": [
     "9BMxB8yDSo8"
    ],
+   "status": "fatto"
+  },
+  {
+   "slugs": [
+    "Il_reddito_garantito_fa_lavorare_meno"
+   ],
+   "sources": [
+    "Cleaned",
+    "video_tracking"
+   ],
+   "title_it": "Il reddito garantito fa lavorare meno?",
+   "academic_titles": [
+    "The Employment Effects of a Guaranteed Income: Experimental Evidence from Two U.S. States"
+   ],
+   "dois": [
+    "10.1093/qje/qjag042"
+   ],
+   "ids": [],
+   "authors": "",
+   "surnames": [],
+   "youtube_ids": [
+    "3IxNFMlHA4g"
+   ],
+   "status": "fatto"
+  },
+  {
+   "slugs": [
+    "Israele_attacca_quando_nessuno_guarda"
+   ],
+   "sources": [
+    "Cleaned"
+   ],
+   "title_it": "Israele attacca quando nessuno guarda?",
+   "academic_titles": [
+    "Attack When the World Is Not Watching? U.S. News and the Israeli-Palestinian Conflict"
+   ],
+   "dois": [
+    "10.1086/697202"
+   ],
+   "ids": [],
+   "authors": "",
+   "surnames": [],
+   "youtube_ids": [],
    "status": "fatto"
   },
   {
@@ -2137,6 +2212,29 @@
   },
   {
    "slugs": [
+    "Perche_i_dittatori_cercano_nemici"
+   ],
+   "sources": [
+    "Cleaned",
+    "video_tracking"
+   ],
+   "title_it": "Perché i dittatori cercano nemici?",
+   "academic_titles": [
+    "Autocratic Stability in the Shadow of Foreign Threats"
+   ],
+   "dois": [
+    "10.1017/s0003055420000489"
+   ],
+   "ids": [],
+   "authors": "",
+   "surnames": [],
+   "youtube_ids": [
+    "qYFZnPHnujQ"
+   ],
+   "status": "fatto"
+  },
+  {
+   "slugs": [
     "Perche_i_giornali_stanno_morendo"
    ],
    "sources": [
@@ -2159,6 +2257,33 @@
    ],
    "youtube_ids": [
     "-7p7vUYoYtE"
+   ],
+   "status": "fatto"
+  },
+  {
+   "slugs": [
+    "Perche_i_maschi_votano_le_quote_rosa"
+   ],
+   "sources": [
+    "Cleaned",
+    "video_tracking"
+   ],
+   "title_it": "Perché i maschi votano le quote rosa?",
+   "academic_titles": [
+    "Incumbents' Interests and Gender Quotas"
+   ],
+   "dois": [
+    "10.1111/j.1540-5907.2008.00349.x"
+   ],
+   "ids": [],
+   "authors": "Guillaume R. Fréchette, François Maniquet, Massimo Morelli",
+   "surnames": [
+    "frechette",
+    "maniquet",
+    "morelli"
+   ],
+   "youtube_ids": [
+    "eyIA-gFVcZk"
    ],
    "status": "fatto"
   },
@@ -2220,6 +2345,29 @@
   },
   {
    "slugs": [
+    "Perche_in_alcuni_Paesi_si_vota_di_piu"
+   ],
+   "sources": [
+    "Cleaned",
+    "video_tracking"
+   ],
+   "title_it": "Perché in alcuni Paesi si vota di più?",
+   "academic_titles": [
+    "Turnout Across Democracies"
+   ],
+   "dois": [
+    "10.1111/ajps.12215"
+   ],
+   "ids": [],
+   "authors": "",
+   "surnames": [],
+   "youtube_ids": [
+    "B3tg_1PyMKo"
+   ],
+   "status": "fatto"
+  },
+  {
+   "slugs": [
     "Perche_l_Africa_non_si_fida"
    ],
    "sources": [
@@ -2242,6 +2390,29 @@
    ],
    "youtube_ids": [
     "wFKvwckvMHI"
+   ],
+   "status": "fatto"
+  },
+  {
+   "slugs": [
+    "Perche_l_equita_ci_inganna"
+   ],
+   "sources": [
+    "Cleaned",
+    "video_tracking"
+   ],
+   "title_it": "Perché l'equità ci inganna?",
+   "academic_titles": [
+    "Equity Concerns Are Narrowly Framed"
+   ],
+   "dois": [
+    "10.1257/mic.20220266"
+   ],
+   "ids": [],
+   "authors": "",
+   "surnames": [],
+   "youtube_ids": [
+    "lg3aBRsw6c0"
    ],
    "status": "fatto"
   },
@@ -2413,7 +2584,9 @@
   },
   {
    "slugs": [
-    "Piu_petrolio_meno_democrazia"
+    "Piu_petrolio_meno_democrazia",
+    "Sindaci_bravi_comuni_migliori",
+    "Tagliare_gli_sprechi_porta_voti"
    ],
    "sources": [
     "Cleaned",
@@ -2421,19 +2594,26 @@
    ],
    "title_it": "Più petrolio, meno democrazia?",
    "academic_titles": [
-    "Do Natural Resources Influence Who Comes to Power, and How?"
+    "Do Natural Resources Influence Who Comes to Power, and How?",
+    "Can Good Politicians Compensate for Bad Institutions? Evidence from an Original Survey of Italian Mayors",
+    "Fiscal Rules, Austerity in Public Administration, and Political Accountability: Evidence from a Natural Experiment in Colombia"
    ],
    "dois": [
-    "10.1086/688443"
+    "10.1086/688443",
+    "10.1086/715062",
+    "10.1093/jeea/jvaf046"
    ],
    "ids": [],
    "authors": "Maria Carreri, Oeindrila Dube",
    "surnames": [
     "carreri",
-    "dube"
+    "dube",
+    "autrice"
    ],
    "youtube_ids": [
-    "s-c8N5gQHSs"
+    "s-c8N5gQHSs",
+    "InbYA7Dt2sM",
+    "IZdt-HnBZuE"
    ],
    "status": "fatto"
   },
@@ -2650,6 +2830,30 @@
    ],
    "youtube_ids": [
     "iovEhgf2bQI"
+   ],
+   "status": "fatto"
+  },
+  {
+   "slugs": [
+    "Si_puo_insegnare_l_empatia_a_scuola"
+   ],
+   "sources": [
+    "Cleaned",
+    "video_tracking"
+   ],
+   "title_it": "Si può insegnare l'empatia a scuola?",
+   "academic_titles": [
+    "Building Social Cohesion in Ethnically Mixed Schools: An Intervention on Perspective Taking"
+   ],
+   "dois": [
+    "10.1093/qje/qjab009",
+    "10.2139/ssrn.3748955"
+   ],
+   "ids": [],
+   "authors": "",
+   "surnames": [],
+   "youtube_ids": [
+    "zsk4QmDQTpo"
    ],
    "status": "fatto"
   },

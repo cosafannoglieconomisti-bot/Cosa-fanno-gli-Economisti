@@ -1,0 +1,60 @@
+1
+00:00:00,000 --> 00:00:06,000
+En Italia, durante décadas, más de ocho de cada diez electores hacían cola en los colegios electorales.
+
+2
+00:00:06,000 --> 00:00:10,000
+En Estados Unidos, en cambio, apenas se presenta la mitad de la población.
+
+3
+00:00:10,000 --> 00:00:16,000
+A los votantes no les interesan los escaños en sí, sino el poder de decisión real,
+
+4
+00:00:16,000 --> 00:00:18,000
+que depende de todo el sistema institucional.
+
+5
+00:00:18,000 --> 00:00:24,000
+Uno sale de casa a votar solo si su papeleta puede alterar de verdad el equilibrio del país.
+
+6
+00:00:24,000 --> 00:00:30,000
+Con la regla de que el ganador se lo lleva todo, si hay un favorito claro, la partida está decidida de antemano.
+
+7
+00:00:30,000 --> 00:00:36,000
+Quien pertenece a la minoría percibe que el esfuerzo es inútil y simplemente se queda en casa.
+
+8
+00:00:36,000 --> 00:00:42,000
+¿Llena entonces las urnas un sistema perfectamente proporcional, que da a todos una pequeña parte?
+
+9
+00:00:42,000 --> 00:00:49,000
+No exactamente. Si el poder se fragmenta demasiado, un voto más no mueve casi nada.
+
+10
+00:00:49,000 --> 00:00:52,000
+El verdadero motor de la participación es una contienda abierta.
+
+11
+00:00:52,000 --> 00:01:00,000
+La participación alcanza su máximo en los sistemas intermedios, ni del todo proporcionales ni completamente mayoritarios.
+
+12
+00:01:00,000 --> 00:01:06,000
+En estos diseños híbridos, un puñado de papeletas extra puede desencadenar un enorme salto de poder,
+
+13
+00:01:06,000 --> 00:01:09,000
+como conquistar el control de una comisión clave.
+
+14
+00:01:09,000 --> 00:01:14,000
+Eso es lo que empuja a multitudes enfrentadas a pelear hasta el último voto.
+
+15
+00:01:14,000 --> 00:01:18,400
+En definitiva, es una teoría que explica cómo comparar los países.
+

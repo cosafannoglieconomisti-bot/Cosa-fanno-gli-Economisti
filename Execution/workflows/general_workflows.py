@@ -1307,7 +1307,10 @@ def push_buffer_assets(folder: str) -> None:
 
 
 def host_short_mp4_public(mp4_path: Path) -> str:
-    """Hosta lo short cleaned su litter.catbox.moe (HTTPS video/mp4 diretto)."""
+    """Fallback Litterbox per lo short cleaned (HTTPS video/mp4 diretto).
+    Via principale Reel (2026-11-20): GitHub raw canale-buffer-assets, poi
+    cancellare il file dal repo dopo la pubblicazione. Questa helper non cambia.
+    """
     import importlib.util
 
     spec = importlib.util.spec_from_file_location(
@@ -1351,7 +1354,8 @@ def workflow_upload(args):
     b) push Buffer assets (PNG/md/srt — no mp4) su MarcoLeMoglie/canale-buffer-assets
     c) Buffer IG infografica
     d) YT Short(s) + LONG_ID in descrizione
-    e) host short mp4 pubblico (litter.catbox) → Buffer Reel
+    e) host short mp4 pubblico (via principale: GitHub raw canale-buffer-assets;
+       fallback litter.catbox) → Buffer Reel; dopo il sent, cancellare il file dal repo
     f) video_cleanup → tracking Pulito
     Facebook sospeso. Cleanup solo se YT long è riuscito (anche se IG fallisce).
     """

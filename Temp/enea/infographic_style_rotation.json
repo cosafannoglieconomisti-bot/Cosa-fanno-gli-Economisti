@@ -1,5 +1,5 @@
 {
-  "last_style": "kawaii",
+  "last_style": "bricks",
   "history": [
     {
       "clean_title": "Piu_petrolio_meno_democrazia",
@@ -12,6 +12,36 @@
     {
       "clean_title": "Quando_arriva_la_crisi_i_ricchi_scappano",
       "style": "kawaii"
+    },
+    {
+      "clean_title": "Sindaci_bravi_comuni_migliori",
+      "style": "bricks"
+    },
+    {
+      "clean_title": "Stranieri_al_professionale_colpa_dei_prof",
+      "style": "anime"
+    },
+    {
+      "clean_title": "Stranieri_al_professionale_colpa_dei_prof",
+      "style": "professional",
+      "note": "v4 rigenerata 2026-10-28 (anime bocciato)"
+    },
+    {
+      "clean_title": "Stranieri_al_professionale_colpa_dei_prof",
+      "style": "sketch_note",
+      "note": "v5 rigenerata 2026-10-28 (professional bocciato: troppo vuota/grigia)"
+    },
+    {
+      "clean_title": "Chi_ha_disegnato_l_Africa",
+      "style": "clay"
+    },
+    {
+      "clean_title": "Perche_i_maschi_votano_le_quote_rosa",
+      "style": "kawaii"
+    },
+    {
+      "clean_title": "Il_reddito_garantito_fa_lavorare_meno",
+      "style": "bricks"
     }
   ]
 }

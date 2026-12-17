@@ -1,0 +1,711 @@
+1
+00:00:00,000 --> 00:00:03,400
+Let's imagine for a moment the playground of a Turkish primary school,
+
+2
+00:00:03,400 --> 00:00:04,800
+right during recess.
+
+3
+00:00:04,800 --> 00:00:07,400
+It's chaos, total chaos.
+
+4
+00:00:07,400 --> 00:00:10,800
+In just a few years these classrooms have been flooded with
+
+5
+00:00:10,800 --> 00:00:14,400
+a huge number of children fleeing the terrible war in Syria.
+
+6
+00:00:14,400 --> 00:00:15,900
+The languages are different.
+
+7
+00:00:15,900 --> 00:00:17,500
+Understanding each other is a challenge.
+
+8
+00:00:17,500 --> 00:00:20,300
+Small closed, isolated groups form right away,
+
+9
+00:00:20,300 --> 00:00:23,800
+and it takes almost nothing, say, a contested ball, a shove,
+
+10
+00:00:23,800 --> 00:00:25,900
+to spark a furious fight.
+
+11
+00:00:25,900 --> 00:00:28,600
+Meanwhile many other children stay on the sidelines,
+
+12
+00:00:28,600 --> 00:00:31,400
+sitting in a corner, completely alone.
+
+13
+00:00:31,400 --> 00:00:34,400
+This is the human cost, raw and tangible,
+
+14
+00:00:34,400 --> 00:00:37,200
+of a huge and sudden demographic change,
+
+15
+00:00:37,200 --> 00:00:40,800
+which creates misunderstandings and friction every single day.
+
+16
+00:00:40,800 --> 00:00:43,300
+And faced with all this, a question arises,
+
+17
+00:00:43,300 --> 00:00:45,100
+a fundamental question.
+
+18
+00:00:45,100 --> 00:00:49,500
+Can you teach a child to put themselves in a classmate's shoes?
+
+19
+00:00:49,500 --> 00:00:52,600
+Well, a large experiment carried out in dozens of schools
+
+20
+00:00:52,600 --> 00:00:54,100
+clearly says yes,
+
+21
+00:00:54,100 --> 00:00:57,600
+and shows that this really changes the climate among classmates.
+
+22
+00:00:57,700 --> 00:00:59,700
+Confirming this is a highly rigorous study
+
+23
+00:00:59,700 --> 00:01:02,100
+published in the Quarterly Journal of Economics
+
+24
+00:01:02,100 --> 00:01:05,000
+and carried out by a group of economists led by Sule Alan,
+
+25
+00:01:05,000 --> 00:01:07,000
+who set out to measure, with hard data,
+
+26
+00:01:07,000 --> 00:01:10,800
+what happens when schools decide to step in actively.
+
+27
+00:01:10,800 --> 00:01:12,600
+The empathy experiment.
+
+28
+00:01:12,600 --> 00:01:15,300
+Let's step into the context of south-eastern Turkey.
+
+29
+00:01:15,300 --> 00:01:18,300
+Here the pressure on schools to make room for Syrian refugee children
+
+30
+00:01:18,300 --> 00:01:19,800
+was enormous.
+
+31
+00:01:19,800 --> 00:01:21,000
+And in a situation like this,
+
+32
+00:01:21,000 --> 00:01:23,100
+with different cultures suddenly forced
+
+33
+00:01:23,100 --> 00:01:25,500
+to share very tight spaces,
+
+34
+00:01:25,500 --> 00:01:26,700
+the risk of exclusion,
+
+35
+00:01:26,700 --> 00:01:28,000
+of classrooms split into tribes
+
+36
+00:01:28,000 --> 00:01:30,100
+and of real physical violence
+
+37
+00:01:30,100 --> 00:01:31,700
+was sky-high.
+
+38
+00:01:31,700 --> 00:01:34,300
+Precisely to defuse this ticking time bomb,
+
+39
+00:01:34,300 --> 00:01:36,900
+a program called Understanding Each Other was created.
+
+40
+00:01:36,900 --> 00:01:38,700
+For an entire school year
+
+41
+00:01:38,700 --> 00:01:40,700
+teachers introduced special activities
+
+42
+00:01:40,700 --> 00:01:42,100
+to train empathy.
+
+43
+00:01:42,100 --> 00:01:44,000
+No boring lectures, mind you.
+
+44
+00:01:44,000 --> 00:01:47,100
+They used games, animated stories, open discussions.
+
+45
+00:01:47,100 --> 00:01:49,000
+All activities in which children were constantly asked
+
+46
+00:01:49,000 --> 00:01:51,200
+to make a practical effort:
+
+47
+00:01:51,200 --> 00:01:52,900
+imagining what the other person was thinking
+
+48
+00:01:52,900 --> 00:01:56,100
+or feeling in a specific social situation.
+
+49
+00:01:56,100 --> 00:01:57,200
+To find out whether this program
+
+50
+00:01:57,200 --> 00:01:59,700
+really worked, objectively,
+
+51
+00:01:59,700 --> 00:02:01,900
+the researchers used a brilliant method
+
+52
+00:02:01,900 --> 00:02:03,700
+borrowed from medicine:
+
+53
+00:02:03,700 --> 00:02:06,700
+the randomized controlled trial.
+
+54
+00:02:06,700 --> 00:02:08,400
+In short, they took dozens of schools
+
+55
+00:02:08,400 --> 00:02:10,800
+and split them, literally, by drawing lots.
+
+56
+00:02:10,800 --> 00:02:13,400
+Half adopted this empathy training.
+
+57
+00:02:13,400 --> 00:02:15,100
+The other half, the control schools,
+
+58
+00:02:15,100 --> 00:02:16,400
+carried on as usual
+
+59
+00:02:16,400 --> 00:02:18,400
+with the regular curriculum.
+
+60
+00:02:18,400 --> 00:02:20,700
+This way you can be mathematically certain
+
+61
+00:02:20,700 --> 00:02:22,200
+that any difference at the end of the year
+
+62
+00:02:22,200 --> 00:02:24,800
+is due solely to the program.
+
+63
+00:02:24,800 --> 00:02:27,100
+The results of the trial.
+
+64
+00:02:27,100 --> 00:02:28,600
+And here are the facts.
+
+65
+00:02:28,600 --> 00:02:30,700
+After months of working side by side,
+
+66
+00:02:30,700 --> 00:02:32,500
+what were the concrete changes
+
+67
+00:02:32,500 --> 00:02:35,100
+in the lives of these very young students?
+
+68
+00:02:35,100 --> 00:02:37,300
+The strongest, clearest finding
+
+69
+00:02:37,300 --> 00:02:40,100
+comes straight from the principals' official records.
+
+70
+00:02:40,100 --> 00:02:42,600
+In the schools that had done the empathy training,
+
+71
+00:02:42,600 --> 00:02:43,800
+episodes of serious violence
+
+72
+00:02:43,800 --> 00:02:46,400
+literally dropped by more than half.
+
+73
+00:02:46,400 --> 00:02:47,700
+But that's not all.
+
+74
+00:02:47,700 --> 00:02:48,600
+By mapping friendships,
+
+75
+00:02:48,600 --> 00:02:49,700
+the researchers saw the birth
+
+76
+00:02:49,700 --> 00:02:52,300
+of a wonderful network of inter-ethnic ties.
+
+77
+00:02:52,300 --> 00:02:54,300
+There were far fewer isolated children.
+
+78
+00:02:54,300 --> 00:02:56,600
+And mutual help between Turkish and Syrian children,
+
+79
+00:02:56,600 --> 00:02:59,100
+maybe with homework or simply to comfort each other,
+
+80
+00:02:59,100 --> 00:03:01,600
+shot up remarkably.
+
+81
+00:03:01,600 --> 00:03:03,400
+To be sure, the researchers
+
+82
+00:03:03,400 --> 00:03:05,100
+dug even deeper.
+
+83
+00:03:05,100 --> 00:03:07,200
+They had the children play small behavioral games
+
+84
+00:03:07,200 --> 00:03:08,600
+with little rewards,
+
+85
+00:03:08,600 --> 00:03:10,000
+like small gifts.
+
+86
+00:03:10,000 --> 00:03:11,500
+Well, the children in the program
+
+87
+00:03:11,500 --> 00:03:13,400
+trusted others much more
+
+88
+00:03:13,400 --> 00:03:15,200
+and gladly returned favors.
+
+89
+00:03:15,200 --> 00:03:16,400
+The extraordinary thing is that
+
+90
+00:03:16,400 --> 00:03:17,900
+they were even willing to give up
+
+91
+00:03:17,900 --> 00:03:19,300
+a bit of their prize
+
+92
+00:03:19,300 --> 00:03:20,800
+to give it to an unknown
+
+93
+00:03:20,800 --> 00:03:23,200
+refugee child from another school.
+
+94
+00:03:23,200 --> 00:03:27,000
+In short, a real boom in social cohesion.
+
+95
+00:03:27,000 --> 00:03:28,900
+Caution about the data.
+
+96
+00:03:28,900 --> 00:03:30,100
+At this point, however,
+
+97
+00:03:30,100 --> 00:03:31,900
+intellectual honesty comes into play,
+
+98
+00:03:31,900 --> 00:03:33,100
+along with the scientific rigor
+
+99
+00:03:33,100 --> 00:03:35,200
+that makes these economic studies great.
+
+100
+00:03:35,200 --> 00:03:38,600
+Data must always be read with great caution.
+
+101
+00:03:38,600 --> 00:03:41,000
+Because while the drop in physical violence
+
+102
+00:03:41,000 --> 00:03:43,600
+was striking in the school records,
+
+103
+00:03:43,600 --> 00:03:45,100
+the same huge difference
+
+104
+00:03:45,100 --> 00:03:47,000
+did not show up in the anonymous questionnaires,
+
+105
+00:03:47,000 --> 00:03:48,500
+the ones where children had to say
+
+106
+00:03:48,500 --> 00:03:50,200
+whether they felt like victims of bullying,
+
+107
+00:03:50,200 --> 00:03:51,500
+nor in the conduct grades
+
+108
+00:03:51,500 --> 00:03:53,200
+given by teachers at the end of the year.
+
+109
+00:03:53,200 --> 00:03:56,100
+There was no clear change on these fronts.
+
+110
+00:03:56,100 --> 00:03:57,800
+Bullying did not vanish into thin air
+
+111
+00:03:57,800 --> 00:03:59,200
+overnight.
+
+112
+00:03:59,200 --> 00:04:00,400
+The program prevented
+
+113
+00:04:00,400 --> 00:04:01,700
+misunderstandings from exploding
+
+114
+00:04:01,700 --> 00:04:04,100
+into violent fights that ended up in the principal's office, sure.
+
+115
+00:04:04,100 --> 00:04:05,600
+But the small teasing,
+
+116
+00:04:05,600 --> 00:04:07,200
+the everyday friction,
+
+117
+00:04:07,200 --> 00:04:09,300
+those were still there.
+
+118
+00:04:09,300 --> 00:04:11,600
+The intervention dampened the highest flames,
+
+119
+00:04:11,600 --> 00:04:14,400
+but it did not erase everyday human friction.
+
+120
+00:04:14,400 --> 00:04:16,600
+The effort to understand each other.
+
+121
+00:04:16,600 --> 00:04:18,000
+Now, we may ask ourselves:
+
+122
+00:04:18,000 --> 00:04:19,400
+what is the secret mechanism
+
+123
+00:04:19,400 --> 00:04:22,300
+that made these incredible steps forward possible?
+
+124
+00:04:22,300 --> 00:04:25,200
+What psychological lever worked?
+
+125
+00:04:25,200 --> 00:04:27,000
+The study's authors sifted through
+
+126
+00:04:27,000 --> 00:04:28,900
+several alternative explanations.
+
+127
+00:04:28,900 --> 00:04:30,300
+They checked whether, in general,
+
+128
+00:04:30,300 --> 00:04:32,500
+the children had become less impulsive,
+
+129
+00:04:32,500 --> 00:04:35,500
+whether ethnic prejudice had simply dissolved,
+
+130
+00:04:35,500 --> 00:04:38,000
+or whether basic emotional intelligence had gone up.
+
+131
+00:04:38,000 --> 00:04:40,600
+There were slight improvements here and there, true,
+
+132
+00:04:40,600 --> 00:04:42,900
+but none of these hypotheses alone explained
+
+133
+00:04:42,900 --> 00:04:45,700
+the huge impact observed in the playground.
+
+134
+00:04:45,700 --> 00:04:46,800
+The real answer,
+
+135
+00:04:46,800 --> 00:04:48,300
+by far the most solid one,
+
+136
+00:04:48,300 --> 00:04:50,400
+is called cognitive effort.
+
+137
+00:04:50,400 --> 00:04:53,300
+The engine of it all was getting children used to making an effort,
+
+138
+00:04:53,300 --> 00:04:54,900
+a real mental effort,
+
+139
+00:04:54,900 --> 00:04:57,300
+to understand the other person's point of view.
+
+140
+00:04:57,300 --> 00:04:59,400
+It means stopping for a moment and asking yourself:
+
+141
+00:04:59,400 --> 00:05:01,700
+why is he or she acting like this?
+
+142
+00:05:01,700 --> 00:05:03,600
+It's not just feeling compassion,
+
+143
+00:05:03,600 --> 00:05:05,400
+it's the deliberate effort
+
+144
+00:05:05,400 --> 00:05:07,600
+to look at the situation through a classmate's eyes
+
+145
+00:05:07,600 --> 00:05:09,100
+a moment before raising your hands
+
+146
+00:05:09,100 --> 00:05:11,100
+or shutting them out of the group.
+
+147
+00:05:11,100 --> 00:05:13,000
+Beyond school subjects.
+
+148
+00:05:13,000 --> 00:05:15,000
+And all this inevitably leads us
+
+149
+00:05:15,000 --> 00:05:18,600
+to widen our view to the deeper meaning of public education,
+
+150
+00:05:18,600 --> 00:05:22,300
+especially in an era marked by such massive migration.
+
+151
+00:05:22,300 --> 00:05:23,300
+By the way,
+
+152
+00:05:23,300 --> 00:05:26,000
+there was a truly fascinating extra finding.
+
+153
+00:05:26,000 --> 00:05:26,900
+The Syrian children,
+
+154
+00:05:26,900 --> 00:05:29,200
+placed in these classrooms that had become more empathetic,
+
+155
+00:05:29,200 --> 00:05:31,100
+made a huge leap forward
+
+156
+00:05:31,100 --> 00:05:33,300
+in their Turkish language skills.
+
+157
+00:05:33,300 --> 00:05:34,000
+And mind you,
+
+158
+00:05:34,000 --> 00:05:37,100
+the program included no extra grammar lessons at all.
+
+159
+00:05:37,100 --> 00:05:38,200
+It simply,
+
+160
+00:05:38,200 --> 00:05:39,800
+by creating a welcoming,
+
+161
+00:05:39,800 --> 00:05:42,200
+tolerant environment of mutual help,
+
+162
+00:05:42,200 --> 00:05:44,100
+laid the perfect foundations
+
+163
+00:05:44,100 --> 00:05:47,400
+for learning and integration to truly flourish.
+
+164
+00:05:47,400 --> 00:05:48,100
+Ultimately,
+
+165
+00:05:48,100 --> 00:05:50,400
+this study clearly shows us
+
+166
+00:05:50,400 --> 00:05:52,800
+that school does not just transfer knowledge
+
+167
+00:05:52,800 --> 00:05:54,700
+from a book to a child's mind.
+
+168
+00:05:54,700 --> 00:05:56,000
+It has the monumental task
+
+169
+00:05:56,000 --> 00:05:57,300
+of shaping the very way
+
+170
+00:05:57,300 --> 00:06:00,300
+people will live together in society.
+
+171
+00:06:00,300 --> 00:06:01,600
+A simple
+
+172
+00:06:01,600 --> 00:06:04,200
+and truly inexpensive program to practise understanding others
+
+173
+00:06:04,200 --> 00:06:06,500
+may be exactly the key to bringing together classrooms
+
+174
+00:06:06,500 --> 00:06:09,900
+that seemed doomed to stay fragmented forever.
+
+175
+00:06:09,900 --> 00:06:11,400
+Perhaps we should seriously ask ourselves
+
+176
+00:06:11,400 --> 00:06:13,700
+whether we should put this same effort,
+
+177
+00:06:13,700 --> 00:06:15,500
+this same humanity,
+
+178
+00:06:15,500 --> 00:06:18,000
+at the heart of our classrooms every single day.

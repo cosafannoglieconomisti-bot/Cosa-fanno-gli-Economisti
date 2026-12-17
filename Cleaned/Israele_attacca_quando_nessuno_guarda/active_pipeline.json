@@ -1,0 +1,27 @@
+{
+  "title": "Israele attacca quando nessuno guarda?",
+  "clean_title": "Israele_attacca_quando_nessuno_guarda",
+  "target_dir": "/Users/<USER>/Desktop/canale/Cleaned/Israele_attacca_quando_nessuno_guarda",
+  "paper": "Attack When the World Is Not Watching - U.S. News and the Israeli-Palestinian Conflict.pdf",
+  "paper_path": "/Users/<USER>/Desktop/canale/Cleaned/Israele_attacca_quando_nessuno_guarda/Attack When the World Is Not Watching - U.S. News and the Israeli-Palestinian Conflict.pdf",
+  "metadata": {
+    "real_title": "Attack When the World Is Not Watching? U.S. News and the Israeli-Palestinian Conflict",
+    "authors": "Ruben Durante, Ekaterina Zhuravskaya",
+    "journal": "Journal of Political Economy",
+    "year": "2018",
+    "doi": "10.1086/697202",
+    "doi_url": "https://doi.org/10.1086/697202"
+  },
+  "academic_title": "Attack When the World Is Not Watching? U.S. News and the Israeli-Palestinian Conflict",
+  "approved_title": "Israele attacca quando nessuno guarda?",
+  "status": "upload",
+  "pipeline_id": "Israele_attacca_quando_nessuno_guarda",
+  "cover_paths": {
+    "cleaned": "/Users/<USER>/Desktop/canale/Cleaned/Israele_attacca_quando_nessuno_guarda/copertina.png",
+    "primary_aspect": "16:9"
+  },
+  "playlist_suggested": "Economia dei Media e dello Sport",
+  "metadata_approved": "2026-12-10 ~20:22 Europe/Rome",
+  "cover_approved": "2026-12-10 18:17 Europe/Rome v1",
+  "notebook_id": "a8dca338-c129-4dd6-9e57-c3b8daba50f6"
+}

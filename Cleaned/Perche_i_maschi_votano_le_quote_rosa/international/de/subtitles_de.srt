@@ -1,0 +1,415 @@
+1
+00:00:00,000 --> 00:00:05,560
+Beginnen wir gleich mit einem echten politischen Rätsel: Stellen wir uns ein Parlament vor, das
+
+2
+00:00:05,560 --> 00:00:10,839
+von altgedienten Politikern beherrscht wird, ganz überwiegend Männern, die plötzlich und fast
+
+3
+00:00:10,839 --> 00:00:16,320
+einstimmig beschließen, ein äußerst strenges Gesetz über Geschlechterquoten zu verabschieden, praktisch
+
+4
+00:00:16,320 --> 00:00:18,600
+ein Gesetz, das ihre eigenen Arbeitsplätze bedroht.
+
+5
+00:00:18,600 --> 00:00:20,480
+Warum um alles in der Welt sollten sie das tun?
+
+6
+00:00:20,480 --> 00:00:25,719
+Wer würde schon für eine Reform stimmen, deren erklärtes Ziel es ist, sich selbst ersetzen zu lassen?
+
+7
+00:00:26,519 --> 00:00:31,000
+Heute decken wir in unserer Analyse wirtschaftswissenschaftlicher Forschung die versteckten
+
+8
+00:00:31,000 --> 00:00:35,519
+und ausgesprochen opportunistischen Anreize hinter solchen Manövern auf.
+
+9
+00:00:35,519 --> 00:00:39,519
+Machen Sie sich bereit, denn die Antwort auf dieses Paradox stellt den Blick darauf, wie
+
+10
+00:00:39,519 --> 00:00:42,719
+Wahlrechtsreformen wirklich funktionieren, völlig auf den Kopf.
+
+11
+00:00:42,719 --> 00:00:46,280
+Um das zu verstehen, springen wir ins Jahr 2000.
+
+12
+00:00:46,280 --> 00:00:50,200
+Damals verabschiedet die französische Nationalversammlung ein Gesetz zur Geschlechterparität,
+
+13
+00:00:50,200 --> 00:00:52,799
+das in seinem Anspruch wirklich einzigartig war.
+
+14
+00:00:52,840 --> 00:00:58,160
+Die Abgeordneten stimmten fast einstimmig dafür und gaben sich als Vorkämpfer der Gleichheit.
+
+15
+00:00:58,160 --> 00:01:03,280
+Von außen sah es aus wie ein absoluter Triumph demokratischer Prinzipien, doch wenn wir
+
+16
+00:01:03,280 --> 00:01:08,560
+ein wenig unter der Oberfläche dieser historischen Entscheidung kratzen, zeigen sich politische Dynamiken, die viel,
+
+17
+00:01:08,560 --> 00:01:09,920
+viel weniger edel sind.
+
+18
+00:01:09,920 --> 00:01:15,680
+Und der erdrückende Beweis kommt gerade aus den tatsächlichen Ergebnissen dieser Reform.
+
+19
+00:01:15,680 --> 00:01:17,560
+Und hier kommt die eigentliche Wendung.
+
+20
+00:01:17,560 --> 00:01:22,200
+Bei den Parlamentswahlen 2002, den ersten, bei denen dieses revolutionäre Gesetz galt,
+
+21
+00:01:22,200 --> 00:01:25,000
+erwartete man eine Welle neuer weiblicher Abgeordneter.
+
+22
+00:01:25,000 --> 00:01:29,960
+Stattdessen blieb der Anteil der in die Nationalversammlung gewählten Frauen praktisch eingefroren,
+
+23
+00:01:29,960 --> 00:01:33,680
+er stieg von etwa 11 % auf etwa 12 %.
+
+24
+00:01:33,680 --> 00:01:38,680
+Ein so winziger Unterschied, dass er fast peinlich wirkt, besonders im Vergleich
+
+25
+00:01:38,680 --> 00:01:40,240
+mit anderen europäischen Ländern.
+
+26
+00:01:40,240 --> 00:01:45,200
+Und hier stellt sich eine unvermeidliche Frage: Wie konnte ein Gesetz, das eigens zur Sicherung
+
+27
+00:01:45,200 --> 00:01:48,560
+der Parität geschaffen wurde, so spektakulär scheitern?
+
+28
+00:01:48,560 --> 00:01:51,159
+Ein typisch französisches Paradox.
+
+29
+00:01:51,239 --> 00:01:56,079
+Die Regel des Gesetzes war einfach, aber scheinbar eisern: Sie verpflichtete die Parteien,
+
+30
+00:01:56,079 --> 00:02:01,519
+eine vollkommen gleiche Aufteilung vorzulegen, glatt 50 zu 50 zwischen männlichen und weiblichen Kandidaten.
+
+31
+00:02:01,519 --> 00:02:04,519
+Taten sie es nicht, drohten saftige Geldstrafen.
+
+32
+00:02:04,519 --> 00:02:08,759
+Wohlgemerkt: Es gab keine absolute Pflicht, die Quote zu erfüllen, um antreten zu dürfen,
+
+33
+00:02:08,759 --> 00:02:12,319
+aber eine hohe finanzielle Strafe bei der staatlichen Parteienfinanzierung.
+
+34
+00:02:12,319 --> 00:02:14,519
+Klingt nach einer sehr starken Abschreckung, oder?
+
+35
+00:02:14,519 --> 00:02:18,319
+Nun, in Wirklichkeit verbarg sich darin ein riesiges Schlupfloch.
+
+36
+00:02:18,319 --> 00:02:20,159
+Kommen wir zu den praktischen Mechanismen.
+
+37
+00:02:20,159 --> 00:02:22,159
+Das Paritätsgesetz.
+
+38
+00:02:22,159 --> 00:02:26,280
+In der Praxis machten die großen Parteien bei den Wahlen zur Nationalversammlung, die auf Mehrheitswahl
+
+39
+00:02:26,280 --> 00:02:31,599
+in kleinen Wahlkreisen beruhen, eine rein zynische Rechnung auf.
+
+40
+00:02:31,599 --> 00:02:36,680
+Männliche Politiker zu ersetzen, erfahren und fest vor Ort verankert, bedeutete
+
+41
+00:02:36,680 --> 00:02:38,960
+ein echtes Risiko, Sitze zu verlieren.
+
+42
+00:02:38,960 --> 00:02:42,960
+Also beschlossen die Parteiführungen einfach, den Schlag hinzunehmen.
+
+43
+00:02:42,960 --> 00:02:46,800
+Sie zahlten lieber Strafen in Millionenhöhe, als ihren männlichen Abgeordneten
+
+44
+00:02:46,800 --> 00:02:47,800
+den Sitz wegzunehmen.
+
+45
+00:02:48,800 --> 00:02:52,600
+Das erklärt nur, warum die Parteien keine Frauen aufstellten; es sagt uns nicht, warum
+
+46
+00:02:52,600 --> 00:02:55,800
+diese Abgeordneten anfangs so begeistert für das Gesetz gestimmt hatten.
+
+47
+00:02:55,800 --> 00:02:58,800
+Der Amtsinhaberbonus.
+
+48
+00:02:58,800 --> 00:03:03,800
+Der von der Wirtschaftsforschung aufgedeckte Mechanismus ist subtil, aber absolut tödlich.
+
+49
+00:03:03,800 --> 00:03:07,800
+Nach der Verabschiedung des Gesetzes mussten die Parteien in aller Eile sehr viele Frauen
+
+50
+00:03:07,800 --> 00:03:10,800
+rekrutieren, um die Strafen zu begrenzen.
+
+51
+00:03:10,800 --> 00:03:11,800
+Das Ergebnis?
+
+52
+00:03:11,800 --> 00:03:16,800
+Männliche Amtsinhaber mit jahrelanger Erfahrung, eisernen Netzwerken und
+
+53
+00:03:16,800 --> 00:03:21,800
+voller Unterstützung des Apparats traten plötzlich gegen völlig neue
+
+54
+00:03:21,800 --> 00:03:22,800
+Herausforderinnen an.
+
+55
+00:03:22,800 --> 00:03:25,800
+Kandidatinnen, die ohne jede Vorerfahrung in die Politik katapultiert wurden.
+
+56
+00:03:25,800 --> 00:03:30,800
+Für den männlichen Amtsinhaber war der Wettbewerb auf einmal so leicht wie nie.
+
+57
+00:03:30,800 --> 00:03:36,800
+Die Daten zeigen, dass ein männlicher Amtsinhaber gegen eine Neueinsteigerin automatisch
+
+58
+00:03:36,800 --> 00:03:41,000
+etwa ein bis zwei Prozentpunkte mehr Stimmen gewann, als wenn er gegen
+
+59
+00:03:41,000 --> 00:03:42,000
+einen anderen Mann antrat.
+
+60
+00:03:42,000 --> 00:03:45,800
+Und Achtung, das ist ein entscheidendes Detail, auf das die Forschung großen Wert legt.
+
+61
+00:03:45,800 --> 00:03:49,800
+Dieser Vorteil beruhte nicht auf Vorurteilen der Wähler oder auf irgendeiner verbreiteten
+
+62
+00:03:49,800 --> 00:03:50,800
+Frauenfeindlichkeit.
+
+63
+00:03:50,800 --> 00:03:51,800
+Ganz und gar nicht.
+
+64
+00:03:51,800 --> 00:03:53,800
+Geben wir nicht den Wählern die Schuld.
+
+65
+00:03:53,800 --> 00:03:56,800
+Sie reagierten einfach auf einen enormen Erfahrungsunterschied.
+
+66
+00:03:56,800 --> 00:04:01,800
+Im lokalen Wettbewerb schlägt der Veteran fast immer den völligen Anfänger.
+
+67
+00:04:01,800 --> 00:04:04,800
+Das ist der wahre Grund, warum die männlichen Abgeordneten für das Gesetz stimmten.
+
+68
+00:04:04,800 --> 00:04:08,800
+Sie wussten genau, dass ihre Gegnerinnen politisch schwächer sein würden.
+
+69
+00:04:08,800 --> 00:04:14,800
+Für die Probe aufs Exempel wechseln wir das Terrain: der Widerstand des Senats.
+
+70
+00:04:14,800 --> 00:04:18,800
+Die Nationalversammlung beruhte, wie gesehen, auf einem Mehrheitswahlsystem, das
+
+71
+00:04:18,800 --> 00:04:20,800
+Erfahrung in Duellen Mann gegen Mann belohnte.
+
+72
+00:04:20,800 --> 00:04:24,800
+Der Senat hingegen nutzte größtenteils ein Verhältniswahlsystem mit
+
+73
+00:04:24,800 --> 00:04:25,800
+geschlossenen Listen.
+
+74
+00:04:25,800 --> 00:04:27,800
+Und hier spielte eine ganz andere Musik.
+
+75
+00:04:27,800 --> 00:04:31,800
+In diesem System schrieb das Gesetz einen strikten Wechsel vor, ein Mann, eine Frau, oder umgekehrt,
+
+76
+00:04:31,800 --> 00:04:33,800
+die ganze Liste hinunter.
+
+77
+00:04:33,800 --> 00:04:37,800
+Das bedeutete, dass viele männliche Senatoren weit unten auf den Listen landen würden,
+
+78
+00:04:37,800 --> 00:04:38,800
+außerhalb der sicheren Plätze.
+
+79
+00:04:38,800 --> 00:04:41,800
+Kurz gesagt: Im Senat bot das Gesetz keinerlei taktischen Vorteil.
+
+80
+00:04:41,800 --> 00:04:44,800
+Es war ein echtes Fallbeil für ihre Karrieren.
+
+81
+00:04:44,800 --> 00:04:48,800
+Die Senatoren kämpften denn auch erbittert gegen diese Regel,
+
+82
+00:04:48,800 --> 00:04:53,800
+doch als die Nationalversammlung sie trotzdem durchsetzte, erfanden sie einen genialen Trick.
+
+83
+00:04:53,800 --> 00:04:54,800
+Sie spalteten sich auf.
+
+84
+00:04:54,800 --> 00:04:58,800
+Statt den Geschlechterwechsel zu akzeptieren und ausgebootet zu werden,
+
+85
+00:04:58,800 --> 00:05:03,800
+gründeten viele amtierende Senatoren kleine, völlig unabhängige Splitterlisten
+
+86
+00:05:03,800 --> 00:05:05,800
+und setzten sich geschickt selbst an die Spitze.
+
+87
+00:05:05,800 --> 00:05:09,800
+Dieser Trick, bekannt als Parteienzersplitterung,
+
+88
+00:05:09,800 --> 00:05:12,800
+erlaubte es den alten Politikern, die Quoten vollständig zu umgehen
+
+89
+00:05:12,800 --> 00:05:14,800
+und ihre Sitze fest zu behalten.
+
+90
+00:05:14,800 --> 00:05:17,800
+Ein Beweis dafür, dass das einzige wirklich unantastbare Prinzip
+
+91
+00:05:17,800 --> 00:05:19,800
+die Selbsterhaltung war.
+
+92
+00:05:19,800 --> 00:05:22,800
+Ziehen wir Bilanz: die Spielregeln.
+
+93
+00:05:22,800 --> 00:05:26,800
+Was uns diese faszinierende Studie lehrt, ist, dass die Struktur
+
+94
+00:05:26,800 --> 00:05:29,800
+des Wahlspiels selbst die Regeln des Überlebens bestimmt.
+
+95
+00:05:29,800 --> 00:05:33,800
+Politiker berechnen ihre Züge innerhalb dieser Grenzen.
+
+96
+00:05:33,800 --> 00:05:36,800
+Wenn die Regeln es erlauben, eine progressive Reform
+
+97
+00:05:36,800 --> 00:05:39,800
+zum Schutz der eigenen Interessen zu nutzen, werden sie sie lautstark unterstützen.
+
+98
+00:05:39,800 --> 00:05:41,800
+Wenn die Regeln sie dagegen gefährden,
+
+99
+00:05:41,800 --> 00:05:45,800
+werden sie alles tun, um sie zu boykottieren oder einen Ausweg zu finden.
+
+100
+00:05:45,800 --> 00:05:48,800
+Der Erfolg großer Ideale hängt am Ende ganz
+
+101
+00:05:48,800 --> 00:05:51,800
+vom Eigeninteresse derer ab, die im Parlament sitzen.
+
+102
+00:05:51,800 --> 00:05:53,800
+Letztlich gilt: Wer die Macht hat,
+
+103
+00:05:53,800 --> 00:05:57,800
+ist nur dann bereit, die Regeln zu ändern, wenn er mit absoluter Sicherheit weiß,
+
+104
+00:05:57,800 --> 00:06:00,800
+dass die neuen Regeln seine Position niemals bedrohen werden.

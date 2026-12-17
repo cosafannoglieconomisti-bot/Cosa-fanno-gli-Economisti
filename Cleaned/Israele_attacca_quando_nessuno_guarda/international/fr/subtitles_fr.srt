@@ -1,0 +1,514 @@
+1
+00:00:00,000 --> 00:00:05,260
+Imaginons une soirée d'été tranquille,
+des millions d'Américains sont collés à la
+
+2
+00:00:05,260 --> 00:00:10,060
+télévision pour un événement d'énormes proportions.
+C'est peut-être un jeu crucial de la Coupe du monde,
+
+3
+00:00:10,060 --> 00:00:14,360
+ou la convention tendue d'un grand parti
+politique. C'est le moment classique dans lequel
+
+4
+00:00:14,360 --> 00:00:18,980
+nous savons déjà que le lendemain les nouvelles
+de la télévision parleront pratiquement
+
+5
+00:00:18,980 --> 00:00:23,720
+seulement et exclusivement de
+cela. Eh bien, en même temps, de
+
+6
+00:00:23,720 --> 00:00:28,500
+l'autre côté du monde, au milieu du Moyen-Orient, le
+conflit entre Israéliens et Palestiniens reste inébranlable.
+
+7
+00:00:28,500 --> 00:00:34,440
+En comparant ces deux scènes, une question
+presque inévitable se pose. Le moment où des
+
+8
+00:00:34,440 --> 00:00:38,180
+opérations militaires se produisent
+dépend aussi de combien le reste du monde
+
+9
+00:00:38,180 --> 00:00:43,340
+regarde d'un autre côté? Les données recueillies
+en plus de dix ans donnent une réponse
+
+10
+00:00:43,340 --> 00:00:48,220
+précise. Autrement dit, les attaques israéliennes
+semblent se concentrer sur les jours où
+
+11
+00:00:48,220 --> 00:00:53,380
+l'attention des médias américains est ailleurs.
+Cette dynamique fascinante et complexe
+
+12
+00:00:53,380 --> 00:00:57,460
+émerge d'une étude d'observation rigoureuse
+publiée dans le Journal of Political Economy.
+
+13
+00:00:57,460 --> 00:01:02,860
+Les auteurs, les économistes Ruben Pendant et
+Ekaterina Zhurovskaya, ont étudié en profondeur ce lien
+
+14
+00:01:02,860 --> 00:01:08,380
+entre les conflits et les palimpsestes de la télévision.
+Et aujourd'hui, pour ce que font les économistes,
+
+15
+00:01:08,380 --> 00:01:13,060
+nous allons expliquer en détail leurs recherches.
+Le chemin que nous ferons est très clair.
+
+16
+00:01:13,060 --> 00:01:17,580
+Nous allons commencer par l'impact des médias américains
+et comprendre comment les chercheurs ont réussi à
+
+17
+00:01:17,580 --> 00:01:21,940
+mesurer la pression de la télévision et à
+isoler les événements prévisibles. Ensuite, nous
+
+18
+00:01:21,940 --> 00:01:26,420
+analyserons ce que les données suggèrent,
+explorerons les contrôles nécessaires et
+
+19
+00:01:26,420 --> 00:01:29,380
+nous terminerons par une réflexion
+sur le contrôle de l'information.
+
+20
+00:01:29,380 --> 00:01:34,660
+Commençons par l'idée de base, qui est en
+fait assez intuitive. Ceux qui dirigent
+
+21
+00:01:34,660 --> 00:01:38,620
+ou prennent des décisions difficiles, dans
+n'importe quelle partie du monde, peuvent avoir
+
+22
+00:01:38,620 --> 00:01:42,380
+un certain intérêt à faire les actions les plus
+impopulaires coïncident avec les moments où
+
+23
+00:01:42,380 --> 00:01:46,700
+l'opinion publique et la presse sont,
+pour ainsi dire, distraits. Et dans
+
+24
+00:01:46,700 --> 00:01:51,100
+le contexte spécifique du conflit israélo-palestinien,
+l'opinion publique américaine a un
+
+25
+00:01:51,100 --> 00:01:55,380
+poids fondamental pour le soutien
+international. De ce mécanisme, il
+
+26
+00:01:55,420 --> 00:01:59,660
+y a une très forte sensibilisation
+des dirigeants militaires. Il
+
+27
+00:01:59,660 --> 00:02:03,540
+y a une citation très explicative rapportée dans l'étude,
+dans laquelle une source militaire indique comment
+
+28
+00:02:03,540 --> 00:02:08,620
+une photo d'un char, transmise sur CNN,
+peut gravement nuire. Ce facteur est
+
+29
+00:02:08,620 --> 00:02:12,620
+largement pris en compte. Les images diffusées
+par les grands réseaux américains, en
+
+30
+00:02:12,620 --> 00:02:16,220
+bref, sont un coin de l'échelle
+à ne pas sous-estimer.
+
+31
+00:02:16,220 --> 00:02:20,220
+Mais comment mesurez - vous
+rigoureusement cette intuition?
+
+32
+00:02:20,220 --> 00:02:24,900
+Les chercheurs ont analysé une base de données
+impressionnante. Ils ont recueilli des données
+
+33
+00:02:24,900 --> 00:02:29,940
+quotidiennes sur les attaques et les victimes pendant plus d '
+une décennie, du début des années 2000 à 2011, en s ' appuyant sur
+
+34
+00:02:29,940 --> 00:02:33,580
+des rapports d ' organisations indépendantes
+de défense des droits de l ' homme.
+
+35
+00:02:33,580 --> 00:02:36,460
+Puis ils ont traversé ces chiffres
+avec l'espace que les nouvelles
+
+36
+00:02:36,460 --> 00:02:38,900
+américaines du soir dédiées aux nouvelles.
+
+37
+00:02:38,900 --> 00:02:43,420
+La pression médiatique. En pratique, les
+économistes ont mesuré combien de temps les
+
+38
+00:02:43,420 --> 00:02:47,900
+principales nouvelles de la télévision américaine
+consacrées aux trois heures de pointe de la journée.
+
+39
+00:02:47,900 --> 00:02:53,900
+Nouvelles, et il est essentiel de le souligner,
+complètement délié par tout ce qui concerne le Moyen-Orient.
+
+40
+00:02:54,720 --> 00:02:58,660
+La raison est bientôt dite. Les
+nouvelles de la télé du soir ont un
+
+41
+00:02:58,660 --> 00:03:03,380
+espace inflexible, ça dure ces minutes et
+c'est tout. Lorsqu'il y a des nouvelles
+
+42
+00:03:03,380 --> 00:03:07,220
+de proportions gigantesques, peut-être au
+niveau national, cela prend toute la scène de
+
+43
+00:03:07,220 --> 00:03:10,820
+manière intimidante, repoussant littéralement
+l'échelle de la couverture des esters.
+
+44
+00:03:10,820 --> 00:03:13,780
+Si l'attention du pays est
+catalysée par un événement
+
+45
+00:03:13,780 --> 00:03:16,940
+interne, l'espace pour les conflits
+internationaux est presque nul.
+
+46
+00:03:16,940 --> 00:03:20,580
+D'un point de vue analytique,
+cependant, il y a un gros problème.
+
+47
+00:03:20,580 --> 00:03:24,380
+Les nouvelles de la première page, souvent et
+volontairement, sont des éclairs pour le ciel serein.
+
+48
+00:03:24,380 --> 00:03:28,980
+Ils éclatent soudainement, sans préavis, et il
+est évident qu'aucun acteur militaire ne peut
+
+49
+00:03:28,980 --> 00:03:32,660
+planifier une opération logistique
+complexe basée sur un événement surprise.
+
+50
+00:03:32,660 --> 00:03:37,420
+Il fallait un moyen de séparer les distractions
+aléatoires des distractions prévisibles.
+
+51
+00:03:37,420 --> 00:03:41,380
+Les deux économistes ont résolu la question
+d'une manière très élégante, isolant
+
+52
+00:03:41,380 --> 00:03:44,540
+les événements prévus avec
+une très grande avance.
+
+53
+00:03:44,540 --> 00:03:48,980
+Ils ont examiné les calendriers
+politiques et sportifs, isolant des
+
+54
+00:03:48,980 --> 00:03:53,740
+nominations telles que les conventions des partis
+américains, les discours sur l'état de l'Union ou les
+
+55
+00:03:53,740 --> 00:03:59,020
+dernières étapes de la Coupe du monde. Tous les
+événements que vous connaissez des mois auparavant et
+
+56
+00:03:59,020 --> 00:04:03,860
+que les autorités savent avec certitude
+qu'ils domineront les nouvelles du lendemain.
+
+57
+00:04:03,860 --> 00:04:08,180
+Et c'est précisément en croisant ces événements
+ultra prévisibles avec des opérations sur le terrain
+
+58
+00:04:08,180 --> 00:04:12,940
+que les données commencent à suggérer un
+schéma vraiment intéressant. Les résultats,
+
+59
+00:04:12,940 --> 00:04:17,100
+en fait, montrent que lorsque
+le lendemain, les nouvelles de
+
+60
+00:04:17,100 --> 00:04:21,460
+la télévision américaine seront mathématiquement
+dominées par ces grands événements. La probabilité d'une
+
+61
+00:04:21,460 --> 00:04:25,980
+attaque israélienne avec des victimes est nettement plus
+élevée. Nous parlons d'une augmentation d'environ un tiers par
+
+62
+00:04:25,980 --> 00:04:31,020
+rapport à la fréquence d'un jour normal
+sans grandes distractions. Mais soyez
+
+63
+00:04:31,020 --> 00:04:35,220
+prudent car cette dynamique ne s'applique
+pas à tout. Les données suggèrent que ce
+
+64
+00:04:35,220 --> 00:04:39,500
+lien avec le calendrier TV émerge
+spécifiquement pour des opérations menées dans
+
+65
+00:04:39,500 --> 00:04:44,140
+des zones densément peuplées ou prévoyant l'utilisation
+d'armes lourdes. Les opérations, c'est-à-dire, risquent
+
+66
+00:04:44,140 --> 00:04:48,660
+énormément d'impliquer des civils et donc
+d'entraîner avec eux le risque de la pire publicité
+
+67
+00:04:48,660 --> 00:04:54,340
+internationale. Il y en a plus. Les
+opérations décrites ci-dessus sont souvent
+
+68
+00:04:54,340 --> 00:04:58,980
+suffisamment souples pour être renvoyées. Au contraire,
+lorsque l'étude analyse les soi-disant meurtres ciblés,
+
+69
+00:04:58,980 --> 00:05:03,820
+qui sont des actions tactiques urgentes
+où les coûts temporaires sont trop
+
+70
+00:05:03,820 --> 00:05:08,820
+élevés, les données ne montrent aucune
+association avec les nouvelles télévisées. Le
+
+71
+00:05:08,820 --> 00:05:12,980
+calendrier semble donc ne tenir compte des
+médias que lorsque l'opération peut être
+
+72
+00:05:12,980 --> 00:05:18,140
+reportée. En économie, nous ne nous arrêtons
+jamais à la première corrélation visible.
+
+73
+00:05:18,140 --> 00:05:23,060
+Ils ont besoin de contrôles robustes pour voir
+si l'hypothèse contient vraiment des preuves.
+
+74
+00:05:23,060 --> 00:05:28,740
+La première contre-preuve fondamentale concerne
+les attaques palestiniennes. Les chercheurs ont
+
+75
+00:05:28,740 --> 00:05:32,900
+analysé leur fréquence pendant la même
+période de dix ans et n'ont trouvé aucune
+
+76
+00:05:32,900 --> 00:05:37,900
+association avec le calendrier des
+nouvelles américaines. Le timing, dans ce
+
+77
+00:05:37,900 --> 00:05:42,620
+cas, est complètement délié par la
+distraction de la presse. La deuxième
+
+78
+00:05:42,620 --> 00:05:47,840
+contre-prova est encore plus frappante et concerne les
+catastrophes naturelles aux États-Unis. Un ouragan ou
+
+79
+00:05:47,840 --> 00:05:52,380
+un tremblement de terre domine totalement les
+nouvelles, élevant la pression médiatique au
+
+80
+00:05:52,380 --> 00:05:57,620
+niveau stratosphérique. Mais ils sont complètement
+imprévisibles. Eh bien, les données confirment que
+
+81
+00:05:57,620 --> 00:06:01,580
+lors de ces catastrophes il n'y a pas
+d'augmentation des attaques, pour prouver
+
+82
+00:06:01,580 --> 00:06:06,060
+que c'est précisément la prévisibilité
+de l'événement médiatique, pour faire la
+
+83
+00:06:06,060 --> 00:06:10,420
+différence. Il reste une question
+importante. Parce que les données montrent un
+
+84
+00:06:10,420 --> 00:06:14,860
+alignement avec les nouvelles du lendemain
+de l'attaque et non du jour même. Pour le
+
+85
+00:06:14,860 --> 00:06:20,340
+savoir, les auteurs ont transmis le contenu réel
+des services de télévision diffusés. Ils ont
+
+86
+00:06:20,340 --> 00:06:24,460
+constaté que le jour où l'action militaire a
+lieu, les reportages sont extrêmement secs,
+
+87
+00:06:24,460 --> 00:06:29,180
+se limitant aux faits nus et bruts. Mais le
+lendemain, la nature de l'histoire change.
+
+88
+00:06:29,180 --> 00:06:34,140
+Les services deviennent pleins d'émotions, mettent
+l'accent sur les histoires personnelles, les
+
+89
+00:06:34,140 --> 00:06:39,100
+funérailles et le deuil des communautés
+touchées. Les autorités semblent choisir le
+
+90
+00:06:39,100 --> 00:06:43,140
+moment juste pour essayer de minimiser
+cette couverture spécifique du jour qui
+
+91
+00:06:43,140 --> 00:06:48,420
+suit est profondément émotionnelle et
+très nuisible à l'image. Fonctionnant à la
+
+92
+00:06:48,420 --> 00:06:52,020
+veille d'un grand événement sportif ou politique
+déjà dans le calendrier, l'espace de télévision
+
+93
+00:06:52,020 --> 00:06:56,260
+qui accueillerait normalement le deuil et la
+douleur est absorbé par l'événement de masse.
+
+94
+00:06:56,260 --> 00:07:01,380
+Tout ce travail méticuleux sur les données
+nous conduit à une réflexion finale qui
+
+95
+00:07:01,380 --> 00:07:06,200
+va bien au-delà des frontières du Moyen-Orient et touche les
+fondements mêmes des sociétés dans lesquelles nous vivons.
+
+96
+00:07:06,260 --> 00:07:11,940
+Le journalisme et les médias existent pour une raison
+fondamentale, à savoir être une sentinelle de la démocratie.
+
+97
+00:07:11,940 --> 00:07:17,020
+Ils existent pour obliger ceux qui détiennent
+le pouvoir de rendre compte publiquement
+
+98
+00:07:17,020 --> 00:07:21,980
+de leurs actions et d'évaluer de manière
+transparente l'impact de leurs décisions. Cependant,
+
+99
+00:07:21,980 --> 00:07:25,620
+si les dirigeants semblent avoir la capacité
+de planifier leurs actions tactiques, compte
+
+100
+00:07:25,620 --> 00:07:29,940
+tenu des moments de distraction
+maximale du public, l'efficacité de ce
+
+101
+00:07:29,940 --> 00:07:34,620
+mécanisme démocratique subit un sérieux revers.
+Lorsque la presse est forcée de regarder
+
+102
+00:07:34,620 --> 00:07:39,860
+ailleurs, la responsabilité de ceux qui gouvernent
+est irréparablement affaiblie, ce qui nous
+
+103
+00:07:39,860 --> 00:07:45,460
+rappelle combien il est vital de garder une
+attention toujours constante et indépendante.
+

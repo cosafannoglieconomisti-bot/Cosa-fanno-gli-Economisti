@@ -111,7 +111,7 @@ Questa procedura utilizza lo script `Execution/enea/notebooklm_asset_downloader.
 
 ### Obiettivo
 
-Applicare cover solido sul watermark angolo; trimmare SOLO il bumper/logo outro NLM (mai la voce di chiusura).
+Watermark NotebookLM sul video LUNGO: sempre blurring (delogo) stretto sul solo watermark; mai riquadro solido, mai crop/scale. Short/Reel: crop leggero + scale a 720x1280 per avere schermo pieno senza bande e senza watermark (approvato da Marco 15/11/2026). Trimmare SOLO il bumper/logo outro NLM (mai la voce di chiusura).
 
 ### Esecuzione
 
@@ -162,11 +162,16 @@ Quando è richiesta la creazione di una miniatura per YouTube, utilizzare le seg
 
 ## SOP: Pulizia video (default approvati post-Ambiente_o_consenso)
 
-- **Watermark**: cover/fill solido, colore campionato dallo sfondo accanto al badge. Vietato delogo soft (macchie).
+- **Watermark**: Watermark NotebookLM sul video LUNGO: sempre blurring (delogo) stretto sul solo watermark; mai riquadro solido, mai crop/scale. Short/Reel: crop leggero + scale a 720x1280 per avere schermo pieno senza bande e senza watermark (approvato da Marco 15/11/2026).
 - **Trim outro (2026-10-07)**: SOLO bumper/logo NotebookLM (detect visuale); **zero** taglio sulla voce di chiusura; preferire sotto-taglio; RMS solo fallback. 3.25s+ può ancora tagliare voce se parla fino a tardi.
-- Implementazione: `video_cleaner.py` + `short_assets.delogo_box_for_resolution` (box per drawbox fill).
+- Implementazione: `video_cleaner.py` + `short_assets.delogo_box_for_resolution` (box per drawbox fill). ⚠️ Lo script attuale applica ancora il fill solido: per il lungo usare delogo (vedi sopra) finché non viene aggiornato.
 - Cleanup finale post-upload: `video_cleanup.py` cancella anche `shorts/**/*.mp4` e `*.pdf`.
 
+## SOP: Schermata finale dei lunghi (YouTube Studio)
+
+Dal 15/11/2026 la schermata finale dei video lunghi la imposta Canale in YouTube Studio (decisione di Marco). Non è più a cura di Marco.
+
+Dopo l'upload o la programmazione del lungo: aprire YouTube Studio e aggiungere la schermata finale sugli ultimi 20 secondi, con un video «il più adatto allo spettatore» e il pulsante Iscriviti al canale.
 
 ## 2026-10-15 (Standard HyperFrames long+Short)
 **Standard pipeline (vale anche per la routine Dom/Mer 11):**

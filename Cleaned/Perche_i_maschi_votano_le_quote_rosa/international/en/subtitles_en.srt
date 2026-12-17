@@ -1,0 +1,415 @@
+1
+00:00:00,000 --> 00:00:05,560
+Let's start right away with a real political mystery: picture a parliament dominated
+
+2
+00:00:05,560 --> 00:00:10,839
+by long-serving politicians, the vast majority men, who suddenly, and almost
+
+3
+00:00:10,839 --> 00:00:16,320
+unanimously, decide to pass a very strict gender quota law, practically
+
+4
+00:00:16,320 --> 00:00:18,600
+a law that threatens their own jobs.
+
+5
+00:00:18,600 --> 00:00:20,480
+Why on earth would they do that?
+
+6
+00:00:20,480 --> 00:00:25,719
+I mean, who would vote for a reform whose explicit goal is to get themselves replaced?
+
+7
+00:00:26,519 --> 00:00:31,000
+Today, in our deep dive into economic research, we uncover the hidden
+
+8
+00:00:31,000 --> 00:00:35,519
+and decidedly opportunistic incentives behind moves like this.
+
+9
+00:00:35,519 --> 00:00:39,519
+Get ready, because the answer to this paradox completely flips our view
+
+10
+00:00:39,519 --> 00:00:42,719
+of how electoral reforms really work.
+
+11
+00:00:42,719 --> 00:00:46,280
+To make sense of it, let's jump back to the year 2000.
+
+12
+00:00:46,280 --> 00:00:50,200
+At that time, the French National Assembly passes a gender parity law
+
+13
+00:00:50,200 --> 00:00:52,799
+that was truly unique in its ambition.
+
+14
+00:00:52,840 --> 00:00:58,160
+The deputies voted for it with near-unanimous consensus, posing as champions of equality.
+
+15
+00:00:58,160 --> 00:01:03,280
+From the outside it looked like an absolute triumph of democratic principles, but if we scratch
+
+16
+00:01:03,280 --> 00:01:08,560
+a little beneath the surface of this historic decision, political dynamics emerge that are much,
+
+17
+00:01:08,560 --> 00:01:09,920
+much less noble.
+
+18
+00:01:09,920 --> 00:01:15,680
+And the overwhelming proof comes precisely from the real results of that reform on the ground.
+
+19
+00:01:15,680 --> 00:01:17,560
+And here is the real twist.
+
+20
+00:01:17,560 --> 00:01:22,200
+In the 2002 legislative elections, the first in which this revolutionary law was applied,
+
+21
+00:01:22,200 --> 00:01:25,000
+a wave of new women deputies was expected.
+
+22
+00:01:25,000 --> 00:01:29,960
+Instead, the share of women elected to the Assembly stayed practically frozen,
+
+23
+00:01:29,960 --> 00:01:33,680
+it went from about 11% to about 12%.
+
+24
+00:01:33,680 --> 00:01:38,680
+A difference so tiny it is almost embarrassing, especially when compared
+
+25
+00:01:38,680 --> 00:01:40,240
+with other European countries.
+
+26
+00:01:40,240 --> 00:01:45,200
+And here an inevitable question arises: how did a law designed specifically to guarantee
+
+27
+00:01:45,200 --> 00:01:48,560
+parity fail so spectacularly?
+
+28
+00:01:48,560 --> 00:01:51,159
+A very French paradox.
+
+29
+00:01:51,239 --> 00:01:56,079
+The rule imposed by the law was simple but seemingly ironclad: it required parties
+
+30
+00:01:56,079 --> 00:02:01,519
+to present a perfectly even split, a neat 50-50 between male and female candidates.
+
+31
+00:02:01,519 --> 00:02:04,519
+If they didn't, hefty fines kicked in.
+
+32
+00:02:04,519 --> 00:02:08,759
+Mind you, there was no absolute obligation to meet the quota in order to run,
+
+33
+00:02:08,759 --> 00:02:12,319
+but there was a heavy financial penalty on public funding.
+
+34
+00:02:12,319 --> 00:02:14,519
+Sounds like a very strong deterrent, right?
+
+35
+00:02:14,519 --> 00:02:18,319
+Well, in reality it hid a gigantic loophole.
+
+36
+00:02:18,319 --> 00:02:20,159
+Let's move on to the practical mechanics.
+
+37
+00:02:20,159 --> 00:02:22,159
+The parity law.
+
+38
+00:02:22,159 --> 00:02:26,280
+In practice, for National Assembly elections, which are based on a majoritarian system
+
+39
+00:02:26,280 --> 00:02:31,599
+in small territorial districts, the big parties made a purely cynical calculation.
+
+40
+00:02:31,599 --> 00:02:36,680
+Replacing male politicians, seasoned and with a strong local grip, meant
+
+41
+00:02:36,680 --> 00:02:38,960
+a real risk of losing seats.
+
+42
+00:02:38,960 --> 00:02:42,960
+So party leaders simply decided to absorb the blow.
+
+43
+00:02:42,960 --> 00:02:46,800
+They preferred to pay millions in fines rather than take the seat away from their male
+
+44
+00:02:46,800 --> 00:02:47,800
+deputies.
+
+45
+00:02:48,800 --> 00:02:52,600
+This only explains why parties did not nominate women; it doesn't tell us why
+
+46
+00:02:52,600 --> 00:02:55,800
+those deputies had voted for the law so enthusiastically in the first place.
+
+47
+00:02:55,800 --> 00:02:58,800
+The incumbent's advantage.
+
+48
+00:02:58,800 --> 00:03:03,800
+The mechanism uncovered by economic research is subtle but absolutely lethal.
+
+49
+00:03:03,800 --> 00:03:07,800
+Once the law was passed, parties had to recruit lots of women
+
+50
+00:03:07,800 --> 00:03:10,800
+in a great hurry, to try to limit the fines.
+
+51
+00:03:10,800 --> 00:03:11,800
+The result?
+
+52
+00:03:11,800 --> 00:03:16,800
+Male incumbent deputies, with years and years of experience, iron-clad networks and
+
+53
+00:03:16,800 --> 00:03:21,800
+the full backing of the party machine, found themselves running against completely new
+
+54
+00:03:21,800 --> 00:03:22,800
+women challengers.
+
+55
+00:03:22,800 --> 00:03:25,800
+Candidates catapulted into politics without any prior experience.
+
+56
+00:03:25,800 --> 00:03:30,800
+Suddenly, for the male incumbent, competition had never been so easy.
+
+57
+00:03:30,800 --> 00:03:36,800
+The data show that a male incumbent politician, running against a first-time woman candidate, automatically gained
+
+58
+00:03:36,800 --> 00:03:41,000
+about one or two percentage points more votes than when he faced
+
+59
+00:03:41,000 --> 00:03:42,000
+another man.
+
+60
+00:03:42,000 --> 00:03:45,800
+And watch out, this is a crucial detail the research insists on.
+
+61
+00:03:45,800 --> 00:03:49,800
+This advantage did not come from voter prejudice or some kind of widespread
+
+62
+00:03:49,800 --> 00:03:50,800
+misogyny.
+
+63
+00:03:50,800 --> 00:03:51,800
+Absolutely not.
+
+64
+00:03:51,800 --> 00:03:53,800
+Let's not blame the voters.
+
+65
+00:03:53,800 --> 00:03:56,800
+They were simply responding to a huge experience gap.
+
+66
+00:03:56,800 --> 00:04:01,800
+In a local contest, the veteran almost always beats the total beginner.
+
+67
+00:04:01,800 --> 00:04:04,800
+That's the real reason why male deputies voted for the law.
+
+68
+00:04:04,800 --> 00:04:08,800
+They knew very well that their opponents would be politically weaker.
+
+69
+00:04:08,800 --> 00:04:14,800
+For the ultimate test, let's move to different ground: the Senate's opposition.
+
+70
+00:04:14,800 --> 00:04:18,800
+The Assembly, as we have seen, was based on a majoritarian system that rewarded
+
+71
+00:04:18,800 --> 00:04:20,800
+experience in one-on-one contests.
+
+72
+00:04:20,800 --> 00:04:24,800
+The Senate, however, largely used a proportional representation system with
+
+73
+00:04:24,800 --> 00:04:25,800
+closed lists.
+
+74
+00:04:25,800 --> 00:04:27,800
+And here the tune changed.
+
+75
+00:04:27,800 --> 00:04:31,800
+In this system, the law imposed strict alternation, a man, a woman, or vice versa,
+
+76
+00:04:31,800 --> 00:04:33,800
+all the way down the list.
+
+77
+00:04:33,800 --> 00:04:37,800
+This meant that many male senators would end up low on the lists, outside
+
+78
+00:04:37,800 --> 00:04:38,800
+the safe positions.
+
+79
+00:04:38,800 --> 00:04:41,800
+In short, in the Senate the law offered no tactical advantage.
+
+80
+00:04:41,800 --> 00:04:44,800
+It was a real axe falling on their careers.
+
+81
+00:04:44,800 --> 00:04:48,800
+The senators, in fact, fought hard against this rule,
+
+82
+00:04:48,800 --> 00:04:53,800
+but when the Assembly imposed it anyway, they came up with a brilliant trick.
+
+83
+00:04:53,800 --> 00:04:54,800
+They split up.
+
+84
+00:04:54,800 --> 00:04:58,800
+Rather than accept gender alternation and be cut out,
+
+85
+00:04:58,800 --> 00:05:03,800
+many incumbent senators created small, fully independent splinter lists,
+
+86
+00:05:03,800 --> 00:05:05,800
+cleverly placing themselves at the top.
+
+87
+00:05:05,800 --> 00:05:09,800
+This little trick, known as party proliferation,
+
+88
+00:05:09,800 --> 00:05:12,800
+allowed the old politicians to completely get around the quotas
+
+89
+00:05:12,800 --> 00:05:14,800
+and hold on tight to their seats.
+
+90
+00:05:14,800 --> 00:05:17,800
+Proof that the only truly untouchable principle
+
+91
+00:05:17,800 --> 00:05:19,800
+was self-preservation.
+
+92
+00:05:19,800 --> 00:05:22,800
+Let's sum up: the rules of the game.
+
+93
+00:05:22,800 --> 00:05:26,800
+What this fascinating study teaches us is that the very structure
+
+94
+00:05:26,800 --> 00:05:29,800
+of the electoral game dictates the rules of survival.
+
+95
+00:05:29,800 --> 00:05:33,800
+Politicians calculate their moves within these boundaries.
+
+96
+00:05:33,800 --> 00:05:36,800
+If the rules allow them to use a progressive reform
+
+97
+00:05:36,800 --> 00:05:39,800
+to protect their own interests, they will loudly support it.
+
+98
+00:05:39,800 --> 00:05:41,800
+If instead the rules put them at risk,
+
+99
+00:05:41,800 --> 00:05:45,800
+they will do everything to sabotage it or find a way out.
+
+100
+00:05:45,800 --> 00:05:48,800
+The success of great ideals ends up depending entirely
+
+101
+00:05:48,800 --> 00:05:51,800
+on the convenience of those who sit in Parliament.
+
+102
+00:05:51,800 --> 00:05:53,800
+Ultimately, those who hold power
+
+103
+00:05:53,800 --> 00:05:57,800
+agree to change the rules only when they know with absolute certainty
+
+104
+00:05:57,800 --> 00:06:00,800
+that the new rules will never threaten their position.

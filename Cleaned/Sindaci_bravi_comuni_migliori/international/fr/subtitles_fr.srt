@@ -1,0 +1,891 @@
+1
+00:00:00,000 --> 00:00:02,770
+Combien de fois, en regardant l'histoire ou peut-être
+
+2
+00:00:02,820 --> 00:00:05,210
+simplement notre commune, nous sommes-nous demandé :
+
+3
+00:00:05,260 --> 00:00:08,130
+un leader exceptionnel peut-il vraiment réparer
+
+4
+00:00:08,180 --> 00:00:10,460
+à lui seul un système qui prend l'eau de toutes parts ?
+
+5
+00:00:10,600 --> 00:00:14,090
+C'est un peu le grand mystère de la politique, locale comme nationale.
+
+6
+00:00:14,140 --> 00:00:17,130
+Combien compte vraiment l'habileté de la personne aux commandes
+
+7
+00:00:17,180 --> 00:00:21,100
+face à l'environnement, parfois désastreux, dans lequel elle doit agir ?
+
+8
+00:00:21,260 --> 00:00:23,510
+Pendant des décennies, politologues et économistes
+
+9
+00:00:23,560 --> 00:00:25,900
+se sont écharpés sur cette énigme.
+
+10
+00:00:26,160 --> 00:00:28,610
+Eh bien, dans cette analyse, nous plongeons dans une
+
+11
+00:00:28,660 --> 00:00:31,550
+fascinante recherche économique menée par Maria Carreri,
+
+12
+00:00:31,600 --> 00:00:33,590
+qui a décidé de chercher des réponses directement
+
+13
+00:00:33,640 --> 00:00:35,920
+sur le terrain en étudiant les maires italiens.
+
+14
+00:00:36,360 --> 00:00:38,750
+Découvrons donc si, et surtout où,
+
+15
+00:00:38,800 --> 00:00:41,200
+ceux qui administrent font vraiment la différence.
+
+16
+00:00:41,280 --> 00:00:43,740
+Bons maires, meilleures communes ? C'est parti.
+
+17
+00:00:44,320 --> 00:00:45,880
+Qui nous gouverne, est-ce que ça compte ?
+
+18
+00:00:45,980 --> 00:00:47,860
+L'impact des dirigeants politiques.
+
+19
+00:00:48,300 --> 00:00:50,510
+C'est un débat ouvert depuis des siècles, littéralement.
+
+20
+00:00:50,560 --> 00:00:53,930
+Pensons à James Madison, à la fin du XVIIIe siècle,
+
+21
+00:00:53,980 --> 00:00:55,670
+qui soutenait que le but principal
+
+22
+00:00:55,720 --> 00:00:57,650
+de toute Constitution était justement
+
+23
+00:00:57,700 --> 00:01:00,020
+de confier le pouvoir à des dirigeants sages.
+
+24
+00:01:00,540 --> 00:01:04,070
+Et pourtant, aussi incroyable que cela paraisse, on mesure rarement
+
+25
+00:01:04,120 --> 00:01:07,140
+la compétence réelle de ceux qui occupent les fauteuils qui comptent.
+
+26
+00:01:07,440 --> 00:01:09,630
+Le débat public s'enflamme sur les partis,
+
+27
+00:01:09,680 --> 00:01:12,630
+les idéologies, voire les sympathies personnelles.
+
+28
+00:01:12,680 --> 00:01:15,110
+Mais l'impact objectif, concret,
+
+29
+00:01:15,160 --> 00:01:17,630
+des capacités de gestion d'un politicien
+
+30
+00:01:17,680 --> 00:01:20,420
+reste presque toujours un territoire totalement inexploré.
+
+31
+00:01:20,740 --> 00:01:22,470
+La vraie question dont part
+
+32
+00:01:22,520 --> 00:01:24,660
+cette étude est donc exactement celle-ci.
+
+33
+00:01:24,720 --> 00:01:28,400
+Les bons politiciens peuvent-ils compenser les mauvaises institutions ?
+
+34
+00:01:28,660 --> 00:01:30,450
+En clair, si l'on place un dirigeant
+
+35
+00:01:30,500 --> 00:01:32,670
+local très habile sur un territoire plein
+
+36
+00:01:32,720 --> 00:01:34,910
+de règles non écrites qui ne fonctionnent pas,
+
+37
+00:01:34,960 --> 00:01:36,550
+réussira-t-il à faire la différence ?
+
+38
+00:01:36,600 --> 00:01:38,650
+Ou bien ses capacités finiront-elles par s'écraser
+
+39
+00:01:38,700 --> 00:01:41,240
+contre le mur en caoutchouc d'un système dysfonctionnel ?
+
+40
+00:01:41,640 --> 00:01:44,350
+C'est une question fondamentale, car elle peut bouleverser
+
+41
+00:01:44,400 --> 00:01:47,370
+complètement le poids que nous donnons à notre vote.
+
+42
+00:01:47,420 --> 00:01:50,950
+Mais un problème pratique se pose. Passons à la mesure de la
+
+43
+00:01:51,000 --> 00:01:54,720
+compétence des maires, c'est-à-dire à l'évaluation des capacités administratives.
+
+44
+00:01:55,080 --> 00:01:56,810
+Comment obtenir des données objectives
+
+45
+00:01:56,860 --> 00:01:59,220
+sur la qualité d'un politicien ?
+
+46
+00:01:59,480 --> 00:02:02,610
+Autrefois, les chercheurs s'appuyaient sur des indicateurs assez faibles,
+
+47
+00:02:02,660 --> 00:02:04,200
+comme le niveau d'études.
+
+48
+00:02:04,420 --> 00:02:08,190
+Mais avouons-le, avoir un brillant diplôme ne signifie pas du tout
+
+49
+00:02:08,240 --> 00:02:09,870
+savoir piloter cette machine complexe
+
+50
+00:02:09,920 --> 00:02:12,000
+qu'est une administration municipale.
+
+51
+00:02:12,120 --> 00:02:13,390
+Pour dépasser cette limite,
+
+52
+00:02:13,440 --> 00:02:15,910
+la recherche a fait un énorme bond qualitatif,
+
+53
+00:02:15,960 --> 00:02:17,550
+en introduisant une enquête rigoureuse,
+
+54
+00:02:17,600 --> 00:02:20,720
+conçue justement pour évaluer les vraies capacités de gestion.
+
+55
+00:02:22,160 --> 00:02:23,930
+Et pour recueillir ces données,
+
+56
+00:02:23,980 --> 00:02:26,050
+pas moins de 306
+
+57
+00:02:26,100 --> 00:02:28,030
+maires italiens ont été interrogés, tous à la tête
+
+58
+00:02:28,080 --> 00:02:30,230
+de communes moyennes et petites.
+
+59
+00:02:30,280 --> 00:02:32,500
+Mais ce n'était pas le sondage politique habituel.
+
+60
+00:02:32,600 --> 00:02:36,110
+On a utilisé une technique en double aveugle, conçue à l'origine
+
+61
+00:02:36,160 --> 00:02:39,950
+pour mesurer les pratiques de gestion dans les grandes multinationales.
+
+62
+00:02:40,000 --> 00:02:42,510
+Cette technique a été reprise et adaptée pour la toute première
+
+63
+00:02:42,560 --> 00:02:44,990
+fois au monde de la politique locale.
+
+64
+00:02:45,040 --> 00:02:48,510
+Une opération colossale pour enfin regarder dans les
+
+65
+00:02:48,560 --> 00:02:51,940
+coulisses de la chose publique avec les yeux de l'économie d'entreprise.
+
+66
+00:02:52,360 --> 00:02:55,670
+Bref, les maires n'ont pas été jugés sur leurs opinions,
+
+67
+00:02:55,720 --> 00:02:58,850
+mais sur quatre piliers de gestion très clairs.
+
+68
+00:02:58,900 --> 00:03:01,110
+Un : savoir fixer des objectifs précis
+
+69
+00:03:01,160 --> 00:03:03,350
+et les traduire en cibles concrètes.
+
+70
+00:03:03,400 --> 00:03:05,650
+Deux : suivre les résultats,
+
+71
+00:03:05,700 --> 00:03:08,840
+en s'appuyant strictement sur les données, pas sur les impressions.
+
+72
+00:03:09,280 --> 00:03:12,290
+Trois : connaître à fond les opérations quotidiennes,
+
+73
+00:03:12,340 --> 00:03:14,630
+comme se repérer dans le labyrinthe des marchés publics.
+
+74
+00:03:14,680 --> 00:03:17,490
+Et quatre : la capacité d'inciter
+
+75
+00:03:17,540 --> 00:03:19,380
+et de motiver le personnel de la commune.
+
+76
+00:03:19,860 --> 00:03:23,580
+Bref, l'ABC de la bonne gestion appliqué à nos mairies.
+
+77
+00:03:24,180 --> 00:03:25,550
+Et les résultats ?
+
+78
+00:03:25,600 --> 00:03:27,930
+Ils ont révélé une disparité énorme
+
+79
+00:03:27,980 --> 00:03:30,250
+dans les capacités administratives des maires.
+
+80
+00:03:30,300 --> 00:03:32,410
+Mais ce qui est vraiment surprenant, c'est que cette
+
+81
+00:03:32,460 --> 00:03:35,030
+différence ne suit pas du tout la carte géographique.
+
+82
+00:03:35,080 --> 00:03:37,660
+Qu'on aille au Nord, au Centre ou au Sud,
+
+83
+00:03:37,720 --> 00:03:39,170
+on trouve des administrateurs compétents
+
+84
+00:03:39,220 --> 00:03:42,850
+et des administrateurs désastreux répartis de façon pratiquement identique.
+
+85
+00:03:42,900 --> 00:03:46,650
+L'excellence de gestion et la médiocrité la plus totale existent
+
+86
+00:03:46,700 --> 00:03:50,300
+littéralement partout, dans les mêmes proportions.
+
+87
+00:03:50,440 --> 00:03:53,920
+Le rôle des institutions : pourquoi l'environnement compte, et comment !
+
+88
+00:03:53,980 --> 00:03:56,590
+Les maires compétents ont beau être partout,
+
+89
+00:03:56,640 --> 00:03:59,550
+l'environnement dans lequel ils travaillent est une tout autre histoire.
+
+90
+00:03:59,600 --> 00:04:02,070
+En Italie, les règles formelles sont les mêmes pour tous.
+
+91
+00:04:02,120 --> 00:04:05,360
+Mêmes lois, mêmes pouvoirs, mêmes contraintes budgétaires.
+
+92
+00:04:05,500 --> 00:04:08,250
+Pourtant, ce sont les règles informelles qui varient
+
+93
+00:04:08,300 --> 00:04:11,770
+radicalement d'une ville à l'autre, créant des environnements de travail qui peuvent
+
+94
+00:04:11,820 --> 00:04:14,990
+être stimulants ou, dans bien des cas, un véritable
+
+95
+00:04:15,040 --> 00:04:18,000
+parcours du combattant pour qui essaie de gouverner.
+
+96
+00:04:18,400 --> 00:04:22,310
+Mais pour bien comprendre ce que sont ces institutions informelles :
+
+97
+00:04:22,360 --> 00:04:25,480
+il s'agit de ces dynamiques invisibles mais très puissantes.
+
+98
+00:04:25,680 --> 00:04:29,080
+Le capital social, les habitudes de la bureaucratie locale,
+
+99
+00:04:29,200 --> 00:04:30,470
+le niveau de confiance mutuelle
+
+100
+00:04:30,520 --> 00:04:32,910
+entre citoyens, jusqu'à des défis immenses
+
+101
+00:04:32,960 --> 00:04:35,420
+comme la présence du crime organisé.
+
+102
+00:04:35,680 --> 00:04:37,870
+Quand ces règles non écrites sont faibles,
+
+103
+00:04:37,920 --> 00:04:41,830
+voire polluées, elles dressent des montagnes infranchissables.
+
+104
+00:04:41,880 --> 00:04:43,190
+Pensons à la difficulté d'ouvrir
+
+105
+00:04:43,240 --> 00:04:45,290
+un chantier là où il y a des infiltrations,
+
+106
+00:04:45,340 --> 00:04:47,530
+ou de lancer le tri sélectif dans un endroit
+
+107
+00:04:47,580 --> 00:04:50,100
+où le sens civique de base fait totalement défaut.
+
+108
+00:04:50,720 --> 00:04:52,570
+Dans l'étude, pour tenter de mesurer ce
+
+109
+00:04:52,620 --> 00:04:54,610
+réseau invisible de règles non écrites,
+
+110
+00:04:54,660 --> 00:04:57,560
+on a examiné le célèbre fossé historique entre Nord et Sud.
+
+111
+00:04:57,900 --> 00:04:59,810
+Pour le quantifier, sans laisser de place à
+
+112
+00:04:59,860 --> 00:05:01,690
+l'interprétation, on a utilisé des indicateurs
+
+113
+00:05:01,740 --> 00:05:04,110
+très concrets, comme le taux de dons
+
+114
+00:05:04,160 --> 00:05:06,150
+du sang ou les ventes de journaux.
+
+115
+00:05:06,200 --> 00:05:09,610
+Ces données semblent sans lien, mais ce sont en réalité des indicateurs
+
+116
+00:05:09,660 --> 00:05:13,420
+formidables du capital social et civique d'une communauté.
+
+117
+00:05:13,580 --> 00:05:16,710
+Et les chiffres, hélas, confirment que ces institutions informelles
+
+118
+00:05:16,760 --> 00:05:19,540
+tendent à être sensiblement plus faibles dans le Sud.
+
+119
+00:05:20,220 --> 00:05:23,120
+Mais venons-en au fait et regardons les résultats sur les budgets.
+
+120
+00:05:23,340 --> 00:05:25,520
+Il faut suivre l'argent.
+
+121
+00:05:25,620 --> 00:05:29,070
+Pour savoir si ces bons maires changent vraiment la réalité,
+
+122
+00:05:29,120 --> 00:05:31,480
+rien de mieux que d'éplucher les comptes.
+
+123
+00:05:31,940 --> 00:05:34,710
+Tout le monde ne le sait pas, mais les administrations communales gèrent
+
+124
+00:05:34,760 --> 00:05:38,040
+environ un dixième de toute la dépense publique italienne.
+
+125
+00:05:38,100 --> 00:05:41,990
+Celui qui occupe le fauteuil de maire a un pouvoir immense sur le budget.
+
+126
+00:05:42,040 --> 00:05:45,290
+Il peut choisir de reboucher quelques nids-de-poule, rembourser de vieilles dettes
+
+127
+00:05:45,340 --> 00:05:49,060
+ou lancer des travaux publics capables de changer le visage d'une ville.
+
+128
+00:05:49,640 --> 00:05:51,970
+La gestion de l'excédent budgétaire.
+
+129
+00:05:52,020 --> 00:05:55,550
+Environ 85 % des maires parviennent à clôturer en excédent.
+
+130
+00:05:55,600 --> 00:05:58,560
+En entendant « excédent », on pense naturellement : bon travail.
+
+131
+00:05:58,900 --> 00:06:01,370
+Mais attention : dans l'administration publique, avoir
+
+132
+00:06:01,420 --> 00:06:03,810
+un excédent trop important est un signal d'alarme.
+
+133
+00:06:03,860 --> 00:06:07,470
+Cela veut dire geler des ressources vitales qui devaient être dépensées
+
+134
+00:06:07,520 --> 00:06:10,840
+pour les citoyens et qui seront peut-être perdues l'année suivante.
+
+135
+00:06:10,980 --> 00:06:13,070
+Bref, accumuler de l'argent sans le dépenser
+
+136
+00:06:13,120 --> 00:06:16,080
+n'est pas une vertu, c'est une incapacité à planifier.
+
+137
+00:06:16,360 --> 00:06:18,850
+Évidemment, on se demande : comment être
+
+138
+00:06:18,900 --> 00:06:21,290
+scientifiquement sûr qu'un budget en bonne santé
+
+139
+00:06:21,340 --> 00:06:24,630
+est le mérite d'un maire compétent et non d'un simple coup de chance,
+
+140
+00:06:24,680 --> 00:06:27,110
+par exemple pour avoir hérité d'une commune déjà riche ?
+
+141
+00:06:27,160 --> 00:06:29,590
+Là, l'économie sort l'artillerie lourde,
+
+142
+00:06:29,640 --> 00:06:31,490
+avec la méthode des doubles différences.
+
+143
+00:06:31,540 --> 00:06:34,590
+En pratique, on compare les budgets des communes
+
+144
+00:06:34,640 --> 00:06:37,860
+avant et après les élections, en mesurant l'écart.
+
+145
+00:06:37,980 --> 00:06:41,090
+Et cette méthode a montré sans l'ombre d'un doute que les villes
+
+146
+00:06:41,140 --> 00:06:43,150
+qui ont élu des maires très compétents
+
+147
+00:06:43,200 --> 00:06:45,260
+ne partaient pas du tout avantagées.
+
+148
+00:06:45,480 --> 00:06:47,510
+Le vrai tournant n'est arrivé qu'après que le
+
+149
+00:06:47,560 --> 00:06:49,480
+nouveau maire s'est assis à son bureau.
+
+150
+00:06:49,960 --> 00:06:52,120
+Passons donc à la partie la plus intéressante.
+
+151
+00:06:52,440 --> 00:06:54,390
+Meilleurs investissements et services.
+
+152
+00:06:54,440 --> 00:06:56,220
+Qu'est-ce qui change vraiment pour les citoyens ?
+
+153
+00:06:56,380 --> 00:06:57,650
+La découverte est frappante :
+
+154
+00:06:57,700 --> 00:07:00,210
+les maires dotés de fortes compétences de gestion gèrent
+
+155
+00:07:00,260 --> 00:07:02,490
+l'argent public dans une autre catégorie.
+
+156
+00:07:02,540 --> 00:07:04,610
+Ils réduisent l'écart entre recettes et dépenses sans
+
+157
+00:07:04,660 --> 00:07:06,980
+accumuler ces excédents budgétaires inutiles.
+
+158
+00:07:07,140 --> 00:07:09,400
+Mais surtout, ils savent bien dépenser.
+
+159
+00:07:09,520 --> 00:07:11,470
+Ils ne brûlent pas les fonds en petites dépenses courantes
+
+160
+00:07:11,520 --> 00:07:14,140
+ou en primes distribuées pour gagner un soutien facile.
+
+161
+00:07:14,200 --> 00:07:16,430
+Ils les orientent de façon stratégique vers des investissements
+
+162
+00:07:16,480 --> 00:07:19,040
+à long terme qui font respirer la communauté.
+
+163
+00:07:19,540 --> 00:07:21,250
+Les données montrent que les maires les mieux
+
+164
+00:07:21,300 --> 00:07:23,230
+préparés parviennent à augmenter les dépenses
+
+165
+00:07:23,280 --> 00:07:25,410
+d'investissement d'environ 66 euros
+
+166
+00:07:25,460 --> 00:07:27,310
+par an et par habitant.
+
+167
+00:07:27,360 --> 00:07:29,930
+Ils savent manœuvrer, lutter contre une
+
+168
+00:07:29,980 --> 00:07:31,950
+bureaucratie souvent paralysante pour
+
+169
+00:07:32,000 --> 00:07:33,930
+lancer des chantiers, remettre en état
+
+170
+00:07:33,980 --> 00:07:36,570
+les bâtiments scolaires et goudronner les routes.
+
+171
+00:07:36,620 --> 00:07:39,090
+Ils ont une vision de là où ils veulent mener la ville,
+
+172
+00:07:39,140 --> 00:07:40,090
+mais surtout ils ont la compétence
+
+173
+00:07:40,140 --> 00:07:41,790
+purement opérationnelle pour faire tourner
+
+174
+00:07:41,840 --> 00:07:43,920
+les rouages et y parvenir.
+
+175
+00:07:44,520 --> 00:07:47,180
+Voilà le vrai parfum de l'efficacité.
+
+176
+00:07:47,480 --> 00:07:49,490
+Ils augmentent les investissements complexes,
+
+177
+00:07:49,540 --> 00:07:51,230
+remboursent ponctuellement les dettes historiques
+
+178
+00:07:51,280 --> 00:07:55,040
+que la commune traîne depuis des années, et améliorent la qualité des services.
+
+179
+00:07:55,210 --> 00:07:57,520
+Et il y a un détail qui fait la différence.
+
+180
+00:07:57,620 --> 00:07:59,650
+Ils parviennent à obtenir tout cela sans
+
+181
+00:07:59,700 --> 00:08:02,440
+augmenter les impôts locaux d'un seul centime.
+
+182
+00:08:02,720 --> 00:08:05,150
+C'est la preuve scientifique que la compétence
+
+183
+00:08:05,200 --> 00:08:07,730
+de gestion pure n'est pas un concept abstrait,
+
+184
+00:08:07,780 --> 00:08:11,080
+mais un générateur impressionnant de valeur publique tangible.
+
+185
+00:08:11,740 --> 00:08:15,720
+Mais attention, car nous arrivons à « bons dirigeants, institutions faibles » :
+
+186
+00:08:15,960 --> 00:08:18,420
+le grand coup de théâtre de toute la recherche.
+
+187
+00:08:18,680 --> 00:08:20,290
+Jusqu'ici tout semble formidable, n'est-ce pas ?
+
+188
+00:08:20,340 --> 00:08:23,730
+Pourtant, les données révèlent que ces bénéfices extraordinaires
+
+189
+00:08:23,780 --> 00:08:26,180
+ne se réalisent pas partout de la même manière.
+
+190
+00:08:26,740 --> 00:08:28,690
+L'impact réel d'un maire exceptionnel
+
+191
+00:08:28,740 --> 00:08:30,690
+se heurte littéralement au contexte
+
+192
+00:08:30,740 --> 00:08:32,270
+social dans lequel il agit,
+
+193
+00:08:32,320 --> 00:08:35,160
+et le résultat de ce choc est contre-intuitif.
+
+194
+00:08:35,960 --> 00:08:38,250
+Dans les zones où le capital social est très fort
+
+195
+00:08:38,300 --> 00:08:40,580
+et où les institutions informelles sont déjà solides,
+
+196
+00:08:40,760 --> 00:08:42,770
+le génie du maire individuel ne change
+
+197
+00:08:42,820 --> 00:08:44,930
+en réalité pas grand-chose à la donne.
+
+198
+00:08:44,980 --> 00:08:46,510
+La machine administrative est si
+
+199
+00:08:46,560 --> 00:08:48,580
+bien huilée qu'elle avance presque toute seule.
+
+200
+00:08:48,730 --> 00:08:51,310
+Mais passons aux zones aux institutions faibles,
+
+201
+00:08:51,360 --> 00:08:54,580
+où le sens civique manque et où la bureaucratie est enlisée.
+
+202
+00:08:54,860 --> 00:08:56,490
+Là, un maire doté de fortes capacités
+
+203
+00:08:56,540 --> 00:08:59,220
+de gestion fait une différence considérable.
+
+204
+00:08:59,280 --> 00:09:01,930
+Il devient littéralement le moteur vital de toute la ville,
+
+205
+00:09:01,980 --> 00:09:04,360
+la seule véritable bouée de sauvetage.
+
+206
+00:09:04,420 --> 00:09:07,320
+Politiciens et institutions agissent comme des substituts.
+
+207
+00:09:07,520 --> 00:09:10,730
+Un dirigeant capable et brillant est absolument essentiel
+
+208
+00:09:10,780 --> 00:09:13,770
+justement là où le système autour de lui s'effondre.
+
+209
+00:09:13,820 --> 00:09:16,290
+Quand le terrain de jeu est hostile et que les règles non écrites
+
+210
+00:09:16,340 --> 00:09:19,090
+jouent contre vous, c'est la compétence de la personne
+
+211
+00:09:19,140 --> 00:09:21,490
+aux commandes qui fait tenir la maison et améliore
+
+212
+00:09:21,540 --> 00:09:24,910
+de façon décisive et visible la vie des citoyens.
+
+213
+00:09:24,960 --> 00:09:26,850
+Toute cette analyse nous laisse avec un doute
+
+214
+00:09:26,900 --> 00:09:29,860
+qui renverse notre façon de regarder la politique.
+
+215
+00:09:29,940 --> 00:09:32,290
+Si un excellent administrateur est capable d'assainir
+
+216
+00:09:32,340 --> 00:09:34,830
+les finances et les services d'une commune en partant justement
+
+217
+00:09:34,880 --> 00:09:37,260
+des situations les plus désespérées et hostiles,
+
+218
+00:09:37,380 --> 00:09:40,790
+ne nous concentrons-nous pas trop sur le système et les alliances,
+
+219
+00:09:40,840 --> 00:09:43,810
+en négligeant la valeur pure et simple de ceux que nous élisons ?
+
+220
+00:09:43,860 --> 00:09:46,290
+Peut-être, en fin de compte, les compétences
+
+221
+00:09:46,340 --> 00:09:48,090
+de gestion brutes de celui qui tient
+
+222
+00:09:48,140 --> 00:09:50,350
+la barre comptent-elles infiniment
+
+223
+00:09:50,400 --> 00:09:52,600
+plus que nous n'avons jamais voulu l'admettre.

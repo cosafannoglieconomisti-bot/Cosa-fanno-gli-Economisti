@@ -1,0 +1,312 @@
+1
+00:00:00,000 --> 00:00:05,000
+OK, let's get straight to the heart of this explanation. Turnout at the polls has always been seen
+
+2
+00:00:05,000 --> 00:00:09,440
+as a kind of vital thermometer for measuring the health of a democracy. And yet, looking at
+
+3
+00:00:09,440 --> 00:00:13,240
+the world, we face huge differences that at first sight seem like a real
+
+4
+00:00:13,240 --> 00:00:17,480
+mystery. Why do some democracies manage to bring almost all their citizens
+
+5
+00:00:17,480 --> 00:00:21,960
+to the polls, while in others participation struggles terribly to take off? It is
+
+6
+00:00:21,960 --> 00:00:25,280
+a fascinating puzzle, which a group of economists decided to investigate by building
+
+7
+00:00:25,280 --> 00:00:31,800
+an extremely rigorous theoretical model. Think about this incredible paradox. In some nations,
+
+8
+00:00:31,800 --> 00:00:36,600
+take Italy for example, historically more than 85% of those entitled went to vote,
+
+9
+00:00:36,600 --> 00:00:40,800
+practically almost everyone. Instead, in other long-standing democracies such as the United States,
+
+10
+00:00:40,800 --> 00:00:45,080
+the average number of voters has often stopped at less than half of the population. In short,
+
+11
+00:00:45,080 --> 00:00:49,400
+a huge difference. And careful, this is not a mere statistical detail,
+
+12
+00:00:49,400 --> 00:00:52,600
+but it raises a fundamental question about how the rules of the democratic game
+
+13
+00:00:52,920 --> 00:00:58,240
+really influence human behaviour. The turnout paradox. And why do we need
+
+14
+00:00:58,240 --> 00:01:03,280
+to go beyond the electoral law alone? To try to explain these gigantic gaps,
+
+15
+00:01:03,280 --> 00:01:07,320
+people usually focus almost exclusively on electoral laws. But the authors of
+
+16
+00:01:07,320 --> 00:01:12,160
+this study had a different insight. I would even say a brilliant one. Voters,
+
+17
+00:01:12,160 --> 00:01:17,160
+deep down, are not interested in parliamentary seats as such. Those are only a means. The real
+
+18
+00:01:17,160 --> 00:01:21,320
+final prize is the actual power to change public policy. Now,
+
+19
+00:01:21,320 --> 00:01:24,600
+the really interesting thing is that the distribution of this power depends
+
+20
+00:01:24,600 --> 00:01:28,400
+on a whole institutional ecosystem. Not only on how votes are turned
+
+21
+00:01:28,400 --> 00:01:33,400
+magically into seats. It is a subtle distinction, of course, but an absolutely revolutionary one,
+
+22
+00:01:33,400 --> 00:01:36,600
+for understanding what really drives us to leave home and go to vote.
+
+23
+00:01:36,600 --> 00:01:42,320
+Second point. The real power at stake. Power sharing.
+
+24
+00:01:42,320 --> 00:01:47,640
+Let's picture how a republic actually works. Besides the election itself there
+
+25
+00:01:47,640 --> 00:01:52,200
+are countless mechanisms and gears that define who is really in charge. Think
+
+26
+00:01:52,200 --> 00:01:56,760
+of the existence of two chambers, of the degree of federalism, of the veto powers granted to
+
+27
+00:01:56,760 --> 00:02:00,720
+minorities, or of the way committee chairs are assigned.
+
+28
+00:02:00,720 --> 00:02:05,920
+Well, all these elements merge into one single key concept. The degree of
+
+29
+00:02:05,920 --> 00:02:09,960
+power sharing. It is as if the economists had identified a big
+
+30
+00:02:09,960 --> 00:02:13,880
+main switch that measures exactly how a democracy turns an electoral
+
+31
+00:02:13,880 --> 00:02:19,520
+victory into a real capacity to govern. To make it clearer, let's think of two absolute extremes.
+
+32
+00:02:19,520 --> 00:02:24,560
+On one side we have the winner-takes-all system. In this case whoever wins the
+
+33
+00:02:24,560 --> 00:02:28,920
+majority, even by a single vote, takes all of the decision-making power.
+
+34
+00:02:28,920 --> 00:02:34,560
+End of story. At the opposite extreme there is a system of total sharing. A
+
+35
+00:02:34,560 --> 00:02:38,760
+kind of pure proportional system applied to power itself, where each faction
+
+36
+00:02:38,760 --> 00:02:42,480
+receives a slice of influence exactly equal to its share of support,
+
+37
+00:02:42,480 --> 00:02:48,240
+thus diluting power among all the players involved. Chapter 3. The new contest effect,
+
+38
+00:02:48,240 --> 00:02:54,440
+in other words the sweet spot for participation. So the crucial point is to find out what
+
+39
+00:02:54,440 --> 00:02:59,040
+happens when we move from one extreme to the other. Holding political preferences constant,
+
+40
+00:02:59,040 --> 00:03:03,480
+the researchers discovered a completely new phenomenon, which they
+
+41
+00:03:03,480 --> 00:03:09,200
+called the contest effect. Turnout is not highest at the extremes but peaks
+
+42
+00:03:09,200 --> 00:03:14,480
+right in the middle. And if we think about it, the logic is compelling. In the system where the winner
+
+43
+00:03:14,480 --> 00:03:18,560
+takes all, if there is a clear favourite, minorities feel completely hopeless
+
+44
+00:03:18,560 --> 00:03:23,520
+and simply stay home. But in the system of total sharing there is another problem.
+
+45
+00:03:23,520 --> 00:03:28,280
+Each vote does shift a fragment of power, but the stake for that single additional
+
+46
+00:03:28,280 --> 00:03:34,320
+vote is so tiny that the incentive to take part drops again. The real magic happens
+
+47
+00:03:34,320 --> 00:03:39,080
+in what we could call the sweet spot, that is, intermediate systems. Let's imagine
+
+48
+00:03:39,080 --> 00:03:44,080
+a set-up where, for example, a qualified minority is needed to block certain decisions, or where
+
+49
+00:03:44,080 --> 00:03:48,960
+a tiny margin of votes can hand over the chair of a key committee. In these
+
+50
+00:03:48,960 --> 00:03:53,700
+intermediate scenarios the stake for a handful of votes is very high. A handful
+
+51
+00:03:53,700 --> 00:03:57,880
+of extra ballots can confer an immense veto power, making the vote of every
+
+52
+00:03:57,880 --> 00:04:04,880
+single individual incredibly valuable and decisive. The well-known competition effect,
+
+53
+00:04:04,880 --> 00:04:10,920
+the weight of uncertainty. Alongside this new and fascinating mechanism, the model also confirms
+
+54
+00:04:10,920 --> 00:04:15,640
+a dynamic we already know, the competition effect. In practice, uncertainty
+
+55
+00:04:15,640 --> 00:04:19,720
+about the final outcome of the race has a formidable impact, regardless of the institutions
+
+56
+00:04:19,720 --> 00:04:23,200
+in place. When an electoral contest is truly neck and neck, a race
+
+57
+00:04:23,200 --> 00:04:28,200
+at 50-50, turnout surges incredibly, and this phenomenon is even more
+
+58
+00:04:28,200 --> 00:04:32,280
+explosive precisely in those systems that find it hard to share power. If the
+
+59
+00:04:32,280 --> 00:04:36,080
+race is on a knife-edge and the winner takes the whole pot, the incentive to
+
+60
+00:04:36,080 --> 00:04:41,240
+vote reaches its absolute maximum. Chapter 5. The three types of voter. The
+
+61
+00:04:41,240 --> 00:04:46,040
+robustness of the theory. Economists, as we know, love to put their ideas to the test.
+
+62
+00:04:46,040 --> 00:04:50,520
+To be sure that these insights were rock-solid, they subjected the theory to an
+
+63
+00:04:50,520 --> 00:04:55,400
+extremely rigorous stress test, imagining different human motivations for voting. They
+
+64
+00:04:55,400 --> 00:05:00,640
+analysed three models of behaviour. The ethical voter, driven by a sense of duty. Political
+
+65
+00:05:00,640 --> 00:05:05,560
+parties, which invest resources to mobilise their base. And finally the rational voter,
+
+66
+00:05:05,560 --> 00:05:10,520
+the one who coldly weighs costs and benefits. Well, remarkably, the dynamics of
+
+67
+00:05:10,520 --> 00:05:14,800
+power sharing we have just explored remain valid and intact in all
+
+68
+00:05:14,800 --> 00:05:20,920
+three of these scenarios. In short, the theory is bulletproof. Sixth and last point. How
+
+69
+00:05:20,920 --> 00:05:26,440
+to compare democracies. A new perspective. And all this brilliantly shows why
+
+70
+00:05:26,440 --> 00:05:30,720
+a theoretical work of this scope is so relevant for us. It does not give us the exact number
+
+71
+00:05:30,720 --> 00:05:35,080
+by which turnout will rise with a single reform, but it forces us to change perspective.
+
+72
+00:05:35,080 --> 00:05:39,080
+To look at things differently. We can no longer judge the health
+
+73
+00:05:39,080 --> 00:05:43,160
+of a democracy by stopping at simple percentages and ignoring the invisible mechanisms.
+
+74
+00:05:43,160 --> 00:05:47,440
+Comparing the number of voters without taking into account how competitive the race is, and
+
+75
+00:05:47,440 --> 00:05:52,360
+above all without analysing the intricate web of institutional power sharing, risks
+
+76
+00:05:52,360 --> 00:05:56,800
+leading us completely astray. So, the next time we discuss electoral
+
+77
+00:05:56,800 --> 00:06:00,920
+participation, the real question to ask will not only be how many people went to vote,
+
+78
+00:06:00,920 --> 00:06:04,160
+but how much power they were really competing for.
+

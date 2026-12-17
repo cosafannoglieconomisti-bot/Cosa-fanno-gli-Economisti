@@ -1,0 +1,513 @@
+1
+00:00:00,000 --> 00:00:02,880
+Let's imagine for a moment that we have a map in
+front of us,
+
+2
+00:00:02,880 --> 00:00:04,987
+a huge, completely blank map.
+
+3
+00:00:04,987 --> 00:00:10,060
+And let's imagine we have to draw the lines that
+will define entire nations,
+
+4
+00:00:10,060 --> 00:00:14,295
+separating peoples and in effect deciding the
+fate of millions of people.
+
+5
+00:00:14,295 --> 00:00:19,181
+All this without ever, literally ever, setting
+foot in those places.
+
+6
+00:00:19,181 --> 00:00:23,739
+Sounds absurd, right? Yet that is exactly the
+incredible historical mystery that
+
+7
+00:00:23,739 --> 00:00:25,757
+happened in much of the modern world.
+
+8
+00:00:25,757 --> 00:00:29,048
+In this deep dive we'll explore how decisions
+made centuries ago,
+
+9
+00:00:29,048 --> 00:00:32,086
+perhaps in elegant, closed, faraway rooms,
+
+10
+00:00:32,086 --> 00:00:36,384
+still make themselves felt today on the
+economies of entire continents.
+
+11
+00:00:36,384 --> 00:00:41,504
+Let's get straight to the point with a fact that
+honestly leaves you speechless.
+
+12
+00:00:41,504 --> 00:00:46,719
+About 80%, exactly, 80% of African borders
+follow rigid parallels and meridians.
+
+13
+00:00:46,719 --> 00:00:50,767
+And mind you, these are certainly not lines born
+from centuries of human interaction or
+
+14
+00:00:50,767 --> 00:00:53,963
+shaped by impassable mountains or raging rivers.
+
+15
+00:00:53,963 --> 00:00:58,550
+Absolutely not. They are lines drawn practically
+with a ruler by outside powers
+
+16
+00:00:58,550 --> 00:01:01,400
+that had no idea what was really on the lands
+they were
+
+17
+00:01:01,400 --> 00:01:03,719
+dividing. The problem of borders.
+
+18
+00:01:03,719 --> 00:01:07,327
+This brings us to a crucial historical question.
+
+19
+00:01:07,327 --> 00:01:10,605
+The way these lines were drawn literally laid
+the
+
+20
+00:01:10,605 --> 00:01:14,225
+foundations for many of the most complex
+geopolitical and economic challenges the
+
+21
+00:01:14,225 --> 00:01:17,411
+world faces today. In short, it's not just a
+banal matter of geography.
+
+22
+00:01:17,411 --> 00:01:21,345
+It's about how flesh-and-blood human beings were
+forced to
+
+23
+00:01:21,345 --> 00:01:24,029
+group together. Let's think for a moment about
+the colonial era.
+
+24
+00:01:24,029 --> 00:01:27,355
+The colonizers, often comfortably seated around
+a table thousands of
+
+25
+00:01:27,355 --> 00:01:30,448
+kilometers away, carved up entire territories.
+
+26
+00:01:30,448 --> 00:01:32,314
+A bit like cutting a cake.
+
+27
+00:01:32,314 --> 00:01:35,880
+In the process they forcibly joined ethnic or
+religious groups that had nothing
+
+28
+00:01:35,880 --> 00:01:39,914
+to do with one another. Or, on the contrary,
+they split identical communities
+
+29
+00:01:39,914 --> 00:01:43,990
+in half. All this without the slightest regard
+for the reality on the ground.
+
+30
+00:01:43,990 --> 00:01:48,028
+And on this point a concept emerges that is
+simply brilliant.
+
+31
+00:01:48,028 --> 00:01:52,958
+The writer George Bernard Shaw said that a
+healthy nation does not think about its own
+
+32
+00:01:52,958 --> 00:01:56,340
+nationality. Just as a healthy person does not
+spend their days thinking about their
+
+33
+00:01:56,340 --> 00:01:59,822
+own health. But if that identity is broken,
+well,
+
+34
+00:01:59,822 --> 00:02:02,762
+the nation will think of nothing but rebuilding
+it.
+
+35
+00:02:02,762 --> 00:02:05,598
+It's a formidable psychological and political
+insight.
+
+36
+00:02:05,598 --> 00:02:08,448
+When a people's identity is shattered in that
+way,
+
+37
+00:02:08,448 --> 00:02:12,617
+all the collective energy gets sucked into the
+attempt to mend that
+
+38
+00:02:12,617 --> 00:02:16,614
+tear. And the result? All of this comes at a
+terrible cost to economic
+
+39
+00:02:16,614 --> 00:02:20,518
+and social development. What exactly is an
+artificial state?
+
+40
+00:02:20,518 --> 00:02:24,917
+The truly fascinating thing about economic
+research is how it has tried to
+
+41
+00:02:24,917 --> 00:02:27,259
+quantify this historical anomaly.
+
+42
+00:02:27,259 --> 00:02:31,898
+How do you measure, in a cold and objective way,
+something as visceral as a
+
+43
+00:02:31,898 --> 00:02:35,420
+wrong border? To do this, a specific concept was
+coined,
+
+44
+00:02:35,420 --> 00:02:37,460
+the artificial state. Put simply,
+
+45
+00:02:37,460 --> 00:02:41,244
+we are talking about a nation whose political
+borders on paper do not
+
+46
+00:02:41,244 --> 00:02:45,315
+match at all the natural divisions or what the
+people who live there want.
+
+47
+00:02:45,315 --> 00:02:49,445
+The emphasis is all on this external imposition
+that clashes head-on with
+
+48
+00:02:49,445 --> 00:02:53,512
+natural borders, which instead form over time
+through centuries of
+
+49
+00:02:53,512 --> 00:02:58,528
+coexistence and migration. So the big
+methodological problem is: how do we measure
+
+50
+00:02:58,528 --> 00:03:03,620
+this mismatch? The researchers developed two
+very distinct metrics,
+
+51
+00:03:03,620 --> 00:03:07,841
+two different approaches to detect the signs of
+a border imposed from above.
+
+52
+00:03:07,841 --> 00:03:09,488
+The measure of partitioned peoples.
+
+53
+00:03:09,488 --> 00:03:14,018
+Let's explore this first measure, which, I'll
+say up front, is by far the most solid and
+
+54
+00:03:14,018 --> 00:03:17,359
+significant. The mechanism here is simple but
+devastating.
+
+55
+00:03:17,359 --> 00:03:21,045
+Basically, you calculate the share of a
+country's population that belongs
+
+56
+00:03:21,045 --> 00:03:24,616
+to an ethnic group that was literally cut in
+half by the border of a
+
+57
+00:03:24,616 --> 00:03:28,890
+neighboring nation. When a group is split so
+abruptly, a huge
+
+58
+00:03:28,890 --> 00:03:33,110
+conflict of loyalty arises. People end up
+feeling much more attached to their own
+
+59
+00:03:33,110 --> 00:03:36,785
+community across the border than to the central
+government of their own state, and
+
+60
+00:03:36,785 --> 00:03:40,679
+this makes it almost impossible to unite a
+nation and agree on funding
+
+61
+00:03:40,679 --> 00:03:45,241
+public goods. In short, agreeing to build
+schools, roads, hospitals,
+
+62
+00:03:45,241 --> 00:03:47,156
+becomes a titanic undertaking.
+
+63
+00:03:47,156 --> 00:03:48,959
+The measure of straight borders.
+
+64
+00:03:48,959 --> 00:03:51,871
+If the first metric shows us the immense human
+cost,
+
+65
+00:03:51,871 --> 00:03:56,312
+there is also a purely geometric way to measure
+how artificial a country is.
+
+66
+00:03:56,312 --> 00:03:58,320
+Let's do a thought experiment.
+
+67
+00:03:58,320 --> 00:04:00,240
+Let's picture the borders of France.
+
+68
+00:04:00,240 --> 00:04:02,660
+They are borders that wind and curve,
+
+69
+00:04:02,660 --> 00:04:05,480
+that hug mountain ranges and follow the course
+of rivers,
+
+70
+00:04:05,480 --> 00:04:08,126
+adapting organically to the landscape.
+
+71
+00:04:08,126 --> 00:04:12,687
+Now let's move in our minds to Africa and think
+of a nation like Sudan.
+
+72
+00:04:12,687 --> 00:04:15,181
+Its borders look as if they were drawn with a
+ruler.
+
+73
+00:04:15,181 --> 00:04:16,815
+Dead-straight, ruthless segments
+
+74
+00:04:16,815 --> 00:04:20,867
+that cross kilometers of territory without
+following any local geographic
+
+75
+00:04:20,867 --> 00:04:24,060
+logic. They are clearly lines drawn by a distant
+hand.
+
+76
+00:04:24,620 --> 00:04:27,376
+To quantify this difference in shape
+mathematically,
+
+77
+00:04:27,376 --> 00:04:32,058
+the research uses a super fascinating concept
+called fractal dimension.
+
+78
+00:04:32,058 --> 00:04:35,550
+In practice, you calculate how wiggly a border
+is.
+
+79
+00:04:35,550 --> 00:04:40,277
+No need to get into complicated technicalities;
+the basic idea is intuitive.
+
+80
+00:04:40,277 --> 00:04:44,445
+If a border comes very close to a perfectly
+straight line,
+
+81
+00:04:44,445 --> 00:04:46,644
+it is almost certainly a colonial artifact.
+
+82
+00:04:46,644 --> 00:04:49,730
+On the contrary, if borders are very winding and
+jagged,
+
+83
+00:04:49,730 --> 00:04:54,149
+there is a very high probability that they are
+the result of a slow, natural evolution
+
+84
+00:04:54,149 --> 00:04:56,526
+on the ground. The economic consequences.
+
+85
+00:04:56,526 --> 00:05:01,469
+Do these old lines drawn at a desk have a
+measurable impact on the economy
+
+86
+00:05:01,469 --> 00:05:05,635
+of today? The answer is yes. The data tell us
+that countries with a high share of
+
+87
+00:05:05,635 --> 00:05:08,384
+partitioned populations are, on average,
+considerably poorer.
+
+88
+00:05:08,384 --> 00:05:12,180
+And note: this is by far the most solid result
+of the research.
+
+89
+00:05:12,180 --> 00:05:14,847
+The other metric too, the one on straight
+borders,
+
+90
+00:05:14,847 --> 00:05:19,141
+points in exactly the same direction, indicating
+a negative economic impact,
+
+91
+00:05:19,141 --> 00:05:23,049
+although somewhat less robustly than the problem
+of partitioned peoples.
+
+92
+00:05:23,049 --> 00:05:25,944
+One crucial detail to keep firmly in mind,
+though,
+
+93
+00:05:25,944 --> 00:05:28,500
+is that we are talking about correlations, okay?
+
+94
+00:05:28,500 --> 00:05:31,054
+This is not a rigorous cause-and-effect
+experiment.
+
+95
+00:05:31,054 --> 00:05:34,120
+Borders by themselves do not automatically
+create poverty,
+
+96
+00:05:34,120 --> 00:05:38,275
+but there is undeniably a very clear link
+between the artificiality imposed in
+
+97
+00:05:38,275 --> 00:05:41,040
+the past and the economic obstacles we see in
+the present.
+
+98
+00:05:41,960 --> 00:05:44,835
+And all this leaves us with a truly powerful
+reflection.
+
+99
+00:05:44,835 --> 00:05:47,802
+It's striking to see how completely arbitrary
+decisions,
+
+100
+00:05:47,802 --> 00:05:50,554
+made centuries ago in who knows which distant
+capital,
+
+101
+00:05:50,554 --> 00:05:54,534
+continue silently but relentlessly to shape the
+wealth,
+
+102
+00:05:54,534 --> 00:05:57,062
+the stability and the health of today's nations.
+
+103
+00:05:57,062 --> 00:06:00,629
+It reminds us that history never stays confined
+to the books of the past,
+
+104
+00:06:00,629 --> 00:06:05,226
+but is deeply etched into the land we live on
+and the economy we live in every
+
+105
+00:06:05,226 --> 00:06:08,653
+day. So an open and fascinating question
+remains.
+
+106
+00:06:08,653 --> 00:06:12,796
+How much of our present world is still guided,
+without our knowing it,
+
+107
+00:06:12,796 --> 00:06:15,360
+by the pencils of those who once drew the map of
+the globe?
+

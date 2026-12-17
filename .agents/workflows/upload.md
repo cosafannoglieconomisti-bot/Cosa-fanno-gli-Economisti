@@ -12,8 +12,8 @@ Il workflow `/upload` pubblica in ordine **deterministico** su YouTube + Instagr
 2. **Push Buffer assets** — `git add Cleaned/{folder}` (png/md/srt/vtt/txt; **mp4 esclusi** da gitignore) + `Cleaned/video_tracking.json` → commit `Buffer assets: {folder}` → `git push origin HEAD:main` (**no force**). Serve a `raw.githubusercontent.com` per l’infografica IG.
 3. **Buffer IG infografica** — `buffer_post_single.py --platform instagram` con PNG pubblico.
 4. **YT Short** (se esiste `*_short*_cleaned.mp4`, default **1 short/paper**) — `upload_short.py` con `Video completo qui: https://youtu.be/[LONG_ID]`; aggiorna placeholder in `shorts/international/short1_metadata.md`.
-5. **Host short mp4 pubblico** — `litter.catbox.moe` (HTTPS diretto `video/mp4`). **NON** usare `youtube.com/shorts` come media (Buffer rifiuta).
-6. **Buffer Reel** — `buffer_post_single.py --content-type reel --video-url <litter-url>`; tag **solo specifici** da metadata.
+5. **Host short mp4 pubblico** — via principale: GitHub raw `https://raw.githubusercontent.com/MarcoLeMoglie/canale-buffer-assets/main/Cleaned/{folder}/shorts/short1_cleaned.mp4` (repo di nuovo pubblico). Fallback: `litter.catbox.moe`. **NON** usare `youtube.com/shorts` né `files.catbox.moe` (Buffer rifiuta).
+6. **Buffer Reel** — `buffer_post_single.py --content-type reel --video-url <github-raw-url>`; tag **solo specifici** da metadata. Subito dopo la pubblicazione, cancellare dal repo ogni file caricato.
 7. **Cleanup** — `video_cleanup.py {folder}`: cancella `*.mp4` (anche `shorts/**`), `*.pdf`, `infografica_raw`, opz. `_old_*`; tiene copertina/infografica cleaned/metadata/`international/`/`shorts/international/`; tracking → **Pulito**.
 8. **Facebook** — resta `Sospeso`.
 

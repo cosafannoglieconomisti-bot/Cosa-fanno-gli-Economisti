@@ -24,9 +24,15 @@ USAGE:
   python3 buffer_post_single.py --hour 10
   python3 buffer_post_single.py --platform facebook --force-facebook  # solo deroga esplicita
 
-REEL: i .mp4 sono esclusi da GitHub. Buffer rifiuta youtube.com/shorts come media.
-Hosta il file locale su litter.catbox.moe (HTTPS video/mp4 diretto) e passa --video-url.
-Helper: upload_short_mp4_public() / --upload-local PATH.
+REEL: Buffer rifiuta youtube.com/shorts come media.
+Via principale (decisione 2026-11-20): hosta il file su GitHub raw
+https://raw.githubusercontent.com/MarcoLeMoglie/canale-buffer-assets/main/...
+(repo MarcoLeMoglie/canale-buffer-assets, di nuovo pubblico) e passa --video-url.
+Subito dopo la pubblicazione del Reel, cancella dal repo ogni file caricato
+(non lasciare media vecchi su GitHub).
+Fallback: litter.catbox.moe (HTTPS video/mp4 diretto) se GitHub raw non è usabile.
+Buffer non legge files.catbox.moe.
+Helper: upload_short_mp4_public() / --upload-local PATH (litterbox, solo fallback).
 Tag: usa SOLO quelli specifici da metadata (no generici di canale/journal).
 GraphQL reel e' best-effort / dry-run friendly.
 """
@@ -60,6 +66,9 @@ IG_PROFILE_ID       = os.getenv("IG_PROFILE_ID")
 BUFFER_ORG_ID       = os.getenv("BUFFER_ORG_ID")
 
 BUFFER_GRAPHQL_URL  = "https://api.buffer.com/graphql"
+# Via principale media Reel (2026-11-20): GitHub raw di questo repo pubblico.
+# Dopo la pubblicazione del Reel cancellare dal repo ogni file caricato.
+# Litterbox = fallback; Buffer non legge files.catbox.moe.
 REPO_BASE_URL       = "https://raw.githubusercontent.com/MarcoLeMoglie/canale-buffer-assets/main"
 HISTORY_DIR         = str(REPO_ROOT / 'Temp' / 'marcello')
 CLEANED_DIR         = str(REPO_ROOT / 'Cleaned')
@@ -158,9 +167,13 @@ def filter_content_tags(tags: str) -> str:
 
 
 def upload_short_mp4_public(local_path: str, expire: str = "72h") -> str:
-    """Carica un mp4 locale su litter.catbox.moe e restituisce URL HTTPS diretto.
+    """Fallback: carica un mp4 locale su litter.catbox.moe e restituisce URL HTTPS diretto.
 
-    Preferire litter.catbox.moe (funziona con Buffer). files.catbox.moe ha fallito in test.
+    Via principale Reel (decisione 2026-11-20): GitHub raw
+    https://raw.githubusercontent.com/MarcoLeMoglie/canale-buffer-assets/main/...
+    e, dopo la pubblicazione, cancellare il file dal repo.
+    Questa helper resta solo il fallback Litterbox se GitHub raw non è usabile.
+    Buffer non legge files.catbox.moe.
     NON usare youtube.com/shorts come media URL: Buffer lo rifiuta.
     """
     path = Path(local_path)

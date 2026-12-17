@@ -1,0 +1,711 @@
+1
+00:00:00,000 --> 00:00:03,400
+Imaginemos por un momento el patio de una escuela primaria turca,
+
+2
+00:00:03,400 --> 00:00:04,800
+justo durante el recreo.
+
+3
+00:00:04,800 --> 00:00:07,400
+Es el caos, un caos total.
+
+4
+00:00:07,400 --> 00:00:10,800
+En muy pocos años estas aulas se han visto inundadas por
+
+5
+00:00:10,800 --> 00:00:14,400
+muchísimos niños que huyen de la terrible guerra de Siria.
+
+6
+00:00:14,400 --> 00:00:15,900
+Las lenguas son distintas.
+
+7
+00:00:15,900 --> 00:00:17,500
+Entenderse es toda una hazaña.
+
+8
+00:00:17,500 --> 00:00:20,300
+Enseguida se forman grupitos cerrados, aislados,
+
+9
+00:00:20,300 --> 00:00:23,800
+y basta cualquier cosa, no sé, un balón disputado, un empujón,
+
+10
+00:00:23,800 --> 00:00:25,900
+para que estalle una pelea furiosa.
+
+11
+00:00:25,900 --> 00:00:28,600
+Mientras tanto, muchos otros niños se quedan apartados,
+
+12
+00:00:28,600 --> 00:00:31,400
+sentados en un rincón, completamente solos.
+
+13
+00:00:31,400 --> 00:00:34,400
+Este es el coste humano, áspero y tangible,
+
+14
+00:00:34,400 --> 00:00:37,200
+de un cambio demográfico enorme y repentino,
+
+15
+00:00:37,200 --> 00:00:40,800
+que crea malentendidos y roces cada día.
+
+16
+00:00:40,800 --> 00:00:43,300
+Y ante todo esto surge una pregunta,
+
+17
+00:00:43,300 --> 00:00:45,100
+una pregunta fundamental.
+
+18
+00:00:45,100 --> 00:00:49,500
+¿Se puede enseñar a un niño a ponerse en el lugar de un compañero?
+
+19
+00:00:49,500 --> 00:00:52,600
+Pues bien, un gran experimento realizado en decenas de escuelas
+
+20
+00:00:52,600 --> 00:00:54,100
+dice claramente que sí
+
+21
+00:00:54,100 --> 00:00:57,600
+y demuestra que esto cambia de verdad el clima entre compañeros.
+
+22
+00:00:57,700 --> 00:00:59,700
+Lo confirma un estudio muy riguroso
+
+23
+00:00:59,700 --> 00:01:02,100
+publicado en el Quarterly Journal of Economics
+
+24
+00:01:02,100 --> 00:01:05,000
+y realizado por un grupo de economistas dirigidos por Sule Alan,
+
+25
+00:01:05,000 --> 00:01:07,000
+que quisieron medir, con datos en la mano,
+
+26
+00:01:07,000 --> 00:01:10,800
+qué ocurre cuando la escuela decide intervenir activamente.
+
+27
+00:01:10,800 --> 00:01:12,600
+El experimento sobre la empatía.
+
+28
+00:01:12,600 --> 00:01:15,300
+Situémonos en el sureste de Turquía.
+
+29
+00:01:15,300 --> 00:01:18,300
+Aquí la presión sobre las escuelas para hacer sitio a los niños refugiados sirios
+
+30
+00:01:18,300 --> 00:01:19,800
+fue enorme.
+
+31
+00:01:19,800 --> 00:01:21,000
+Y en una situación así,
+
+32
+00:01:21,000 --> 00:01:23,100
+con culturas distintas obligadas de repente
+
+33
+00:01:23,100 --> 00:01:25,500
+a compartir espacios muy reducidos,
+
+34
+00:01:25,500 --> 00:01:26,700
+el riesgo de exclusión,
+
+35
+00:01:26,700 --> 00:01:28,000
+de aulas divididas en tribus
+
+36
+00:01:28,000 --> 00:01:30,100
+y de auténtica violencia física
+
+37
+00:01:30,100 --> 00:01:31,700
+estaba por las nubes.
+
+38
+00:01:31,700 --> 00:01:34,300
+Precisamente para desactivar esta bomba de relojería
+
+39
+00:01:34,300 --> 00:01:36,900
+nació un programa llamado Entendernos mutuamente.
+
+40
+00:01:36,900 --> 00:01:38,700
+Durante todo un curso escolar
+
+41
+00:01:38,700 --> 00:01:40,700
+los maestros introdujeron actividades especiales
+
+42
+00:01:40,700 --> 00:01:42,100
+para entrenar la empatía.
+
+43
+00:01:42,100 --> 00:01:44,000
+Nada de aburridas clases magistrales, ¿eh?
+
+44
+00:01:44,000 --> 00:01:47,100
+Usaban juegos, cuentos animados, debates abiertos.
+
+45
+00:01:47,100 --> 00:01:49,000
+Todas actividades en las que se pedía a los niños
+
+46
+00:01:49,000 --> 00:01:51,200
+continuamente un esfuerzo práctico:
+
+47
+00:01:51,200 --> 00:01:52,900
+imaginar lo que el otro estaba pensando
+
+48
+00:01:52,900 --> 00:01:56,100
+o sintiendo en una situación social concreta.
+
+49
+00:01:56,100 --> 00:01:57,200
+Para saber si este programa
+
+50
+00:01:57,200 --> 00:01:59,700
+funcionaba de verdad, de forma objetiva,
+
+51
+00:01:59,700 --> 00:02:01,900
+los investigadores usaron un método fantástico
+
+52
+00:02:01,900 --> 00:02:03,700
+tomado prestado de la medicina:
+
+53
+00:02:03,700 --> 00:02:06,700
+el ensayo controlado aleatorio.
+
+54
+00:02:06,700 --> 00:02:08,400
+En resumen, tomaron decenas de escuelas
+
+55
+00:02:08,400 --> 00:02:10,800
+y las dividieron literalmente por sorteo.
+
+56
+00:02:10,800 --> 00:02:13,400
+La mitad adoptó este entrenamiento en empatía.
+
+57
+00:02:13,400 --> 00:02:15,100
+La otra mitad, las escuelas de control,
+
+58
+00:02:15,100 --> 00:02:16,400
+siguió como siempre
+
+59
+00:02:16,400 --> 00:02:18,400
+con el programa habitual.
+
+60
+00:02:18,400 --> 00:02:20,700
+Así se tiene la certeza matemática
+
+61
+00:02:20,700 --> 00:02:22,200
+de que cualquier diferencia a final de curso
+
+62
+00:02:22,200 --> 00:02:24,800
+se debe exclusivamente al programa.
+
+63
+00:02:24,800 --> 00:02:27,100
+Los resultados del ensayo.
+
+64
+00:02:27,100 --> 00:02:28,600
+Y aquí están los hechos.
+
+65
+00:02:28,600 --> 00:02:30,700
+Después de meses de trabajo codo con codo,
+
+66
+00:02:30,700 --> 00:02:32,500
+¿cuáles fueron los cambios concretos
+
+67
+00:02:32,500 --> 00:02:35,100
+en la vida de estos jovencísimos alumnos?
+
+68
+00:02:35,100 --> 00:02:37,300
+El dato más fuerte y claro
+
+69
+00:02:37,300 --> 00:02:40,100
+sale directamente de los registros oficiales de los directores.
+
+70
+00:02:40,100 --> 00:02:42,600
+En las escuelas que habían hecho el entrenamiento en empatía,
+
+71
+00:02:42,600 --> 00:02:43,800
+los episodios de violencia grave
+
+72
+00:02:43,800 --> 00:02:46,400
+se desplomaron literalmente en más de la mitad.
+
+73
+00:02:46,400 --> 00:02:47,700
+Pero eso no es todo.
+
+74
+00:02:47,700 --> 00:02:48,600
+Al mapear las amistades,
+
+75
+00:02:48,600 --> 00:02:49,700
+los investigadores vieron nacer
+
+76
+00:02:49,700 --> 00:02:52,300
+una preciosa red de lazos interétnicos.
+
+77
+00:02:52,300 --> 00:02:54,300
+Había muchos menos niños aislados.
+
+78
+00:02:54,300 --> 00:02:56,600
+Y la ayuda mutua entre turcos y sirios,
+
+79
+00:02:56,600 --> 00:02:59,100
+quizá con los deberes o simplemente para consolarse,
+
+80
+00:02:59,100 --> 00:03:01,600
+se disparó de forma fantástica.
+
+81
+00:03:01,600 --> 00:03:03,400
+Para estar seguros, los investigadores
+
+82
+00:03:03,400 --> 00:03:05,100
+fueron aún más a fondo.
+
+83
+00:03:05,100 --> 00:03:07,200
+Hicieron que los niños jugaran a pequeños juegos de comportamiento
+
+84
+00:03:07,200 --> 00:03:08,600
+con pequeñas recompensas,
+
+85
+00:03:08,600 --> 00:03:10,000
+como regalitos.
+
+86
+00:03:10,000 --> 00:03:11,500
+Pues bien, los niños del programa
+
+87
+00:03:11,500 --> 00:03:13,400
+confiaban mucho más en los demás
+
+88
+00:03:13,400 --> 00:03:15,200
+y devolvían los favores con gusto.
+
+89
+00:03:15,200 --> 00:03:16,400
+Lo extraordinario es que
+
+90
+00:03:16,400 --> 00:03:17,900
+incluso estaban dispuestos a renunciar
+
+91
+00:03:17,900 --> 00:03:19,300
+a un trocito de su premio
+
+92
+00:03:19,300 --> 00:03:20,800
+para dárselo a un niño
+
+93
+00:03:20,800 --> 00:03:23,200
+refugiado desconocido de otra escuela.
+
+94
+00:03:23,200 --> 00:03:27,000
+En resumen, un auténtico boom de cohesión social.
+
+95
+00:03:27,000 --> 00:03:28,900
+Prudencia con los datos.
+
+96
+00:03:28,900 --> 00:03:30,100
+Llegados a este punto, sin embargo,
+
+97
+00:03:30,100 --> 00:03:31,900
+entra en juego la honestidad intelectual
+
+98
+00:03:31,900 --> 00:03:33,100
+y el rigor científico
+
+99
+00:03:33,100 --> 00:03:35,200
+que hacen grandes estos estudios económicos.
+
+100
+00:03:35,200 --> 00:03:38,600
+Los datos siempre deben leerse con mucha prudencia.
+
+101
+00:03:38,600 --> 00:03:41,000
+Porque, si por un lado la caída de la violencia física
+
+102
+00:03:41,000 --> 00:03:43,600
+era evidente en los registros escolares,
+
+103
+00:03:43,600 --> 00:03:45,100
+la misma enorme diferencia
+
+104
+00:03:45,100 --> 00:03:47,000
+no se veía en los cuestionarios anónimos,
+
+105
+00:03:47,000 --> 00:03:48,500
+aquellos en los que los niños debían decir
+
+106
+00:03:48,500 --> 00:03:50,200
+si se sentían víctimas de acoso escolar,
+
+107
+00:03:50,200 --> 00:03:51,500
+ni en las notas de conducta
+
+108
+00:03:51,500 --> 00:03:53,200
+que ponían los maestros a final de curso.
+
+109
+00:03:53,200 --> 00:03:56,100
+No hubo un cambio claro en estos frentes.
+
+110
+00:03:56,100 --> 00:03:57,800
+El acoso escolar no desapareció sin más
+
+111
+00:03:57,800 --> 00:03:59,200
+de la noche a la mañana.
+
+112
+00:03:59,200 --> 00:04:00,400
+El programa evitó
+
+113
+00:04:00,400 --> 00:04:01,700
+que los malentendidos estallaran
+
+114
+00:04:01,700 --> 00:04:04,100
+en peleas violentas que acababan en dirección, desde luego.
+
+115
+00:04:04,100 --> 00:04:05,600
+Pero las pequeñas burlas,
+
+116
+00:04:05,600 --> 00:04:07,200
+los roces de cada día,
+
+117
+00:04:07,200 --> 00:04:09,300
+esos seguían ahí.
+
+118
+00:04:09,300 --> 00:04:11,600
+La intervención apagó las llamas más altas,
+
+119
+00:04:11,600 --> 00:04:14,400
+pero no eliminó el roce humano cotidiano.
+
+120
+00:04:14,400 --> 00:04:16,600
+El esfuerzo de entenderse.
+
+121
+00:04:16,600 --> 00:04:18,000
+Ahora podemos preguntarnos:
+
+122
+00:04:18,000 --> 00:04:19,400
+¿cuál es el engranaje secreto
+
+123
+00:04:19,400 --> 00:04:22,300
+que hizo posibles estos increíbles avances?
+
+124
+00:04:22,300 --> 00:04:25,200
+¿Qué palanca psicológica funcionó?
+
+125
+00:04:25,200 --> 00:04:27,000
+Los autores del estudio examinaron a fondo
+
+126
+00:04:27,000 --> 00:04:28,900
+varias explicaciones alternativas.
+
+127
+00:04:28,900 --> 00:04:30,300
+Comprobaron si, en general,
+
+128
+00:04:30,300 --> 00:04:32,500
+los niños se habían vuelto menos impulsivos,
+
+129
+00:04:32,500 --> 00:04:35,500
+si los prejuicios étnicos simplemente se habían disuelto,
+
+130
+00:04:35,500 --> 00:04:38,000
+o si había aumentado la inteligencia emocional básica.
+
+131
+00:04:38,000 --> 00:04:40,600
+Hubo ligeras mejoras aquí y allá, es cierto,
+
+132
+00:04:40,600 --> 00:04:42,900
+pero ninguna de estas hipótesis explicaba por sí sola
+
+133
+00:04:42,900 --> 00:04:45,700
+el enorme impacto observado en el patio.
+
+134
+00:04:45,700 --> 00:04:46,800
+La verdadera respuesta,
+
+135
+00:04:46,800 --> 00:04:48,300
+con diferencia la más sólida,
+
+136
+00:04:48,300 --> 00:04:50,400
+se llama esfuerzo cognitivo.
+
+137
+00:04:50,400 --> 00:04:53,300
+El motor de todo fue acostumbrar a los niños a esforzarse,
+
+138
+00:04:53,300 --> 00:04:54,900
+un auténtico esfuerzo mental
+
+139
+00:04:54,900 --> 00:04:57,300
+para entender el punto de vista del otro.
+
+140
+00:04:57,300 --> 00:04:59,400
+Se trata de pararse un momento y preguntarse:
+
+141
+00:04:59,400 --> 00:05:01,700
+¿por qué él o ella actúa así?
+
+142
+00:05:01,700 --> 00:05:03,600
+No es solo sentir compasión,
+
+143
+00:05:03,600 --> 00:05:05,400
+es el esfuerzo racional
+
+144
+00:05:05,400 --> 00:05:07,600
+de analizar la situación con los ojos del compañero
+
+145
+00:05:07,600 --> 00:05:09,100
+un instante antes de levantar las manos
+
+146
+00:05:09,100 --> 00:05:11,100
+o de dejarlo fuera del grupo.
+
+147
+00:05:11,100 --> 00:05:13,000
+Más allá de las asignaturas.
+
+148
+00:05:13,000 --> 00:05:15,000
+Y todo esto nos lleva inevitablemente
+
+149
+00:05:15,000 --> 00:05:18,600
+a ampliar la mirada sobre el sentido profundo de la educación pública,
+
+150
+00:05:18,600 --> 00:05:22,300
+sobre todo en una época marcada por migraciones tan masivas.
+
+151
+00:05:22,300 --> 00:05:23,300
+Por cierto,
+
+152
+00:05:23,300 --> 00:05:26,000
+hubo un hallazgo extra realmente fascinante.
+
+153
+00:05:26,000 --> 00:05:26,900
+Los niños sirios,
+
+154
+00:05:26,900 --> 00:05:29,200
+integrados en estas aulas que se habían vuelto más empáticas,
+
+155
+00:05:29,200 --> 00:05:31,100
+dieron un enorme salto de calidad
+
+156
+00:05:31,100 --> 00:05:33,300
+en sus competencias en lengua turca.
+
+157
+00:05:33,300 --> 00:05:34,000
+Y atención,
+
+158
+00:05:34,000 --> 00:05:37,100
+el programa no incluía en absoluto clases extra de gramática.
+
+159
+00:05:37,100 --> 00:05:38,200
+Simplemente,
+
+160
+00:05:38,200 --> 00:05:39,800
+al crear un ambiente acogedor,
+
+161
+00:05:39,800 --> 00:05:42,200
+tolerante y de ayuda mutua,
+
+162
+00:05:42,200 --> 00:05:44,100
+se sentaron las bases perfectas
+
+163
+00:05:44,100 --> 00:05:47,400
+para que el aprendizaje y la integración florecieran de verdad.
+
+164
+00:05:47,400 --> 00:05:48,100
+En definitiva,
+
+165
+00:05:48,100 --> 00:05:50,400
+este estudio nos demuestra con claridad
+
+166
+00:05:50,400 --> 00:05:52,800
+que la escuela no se limita a transmitir conocimientos
+
+167
+00:05:52,800 --> 00:05:54,700
+de un libro a la mente de un niño.
+
+168
+00:05:54,700 --> 00:05:56,000
+Tiene la tarea monumental
+
+169
+00:05:56,000 --> 00:05:57,300
+de construir la manera misma
+
+170
+00:05:57,300 --> 00:06:00,300
+en que las personas convivirán en la sociedad.
+
+171
+00:06:00,300 --> 00:06:01,600
+Un programa sencillo
+
+172
+00:06:01,600 --> 00:06:04,200
+y realmente barato para entrenarse a entender a los demás
+
+173
+00:06:04,200 --> 00:06:06,500
+puede ser justo la clave para unir aulas
+
+174
+00:06:06,500 --> 00:06:09,900
+que parecían destinadas a quedarse fragmentadas para siempre.
+
+175
+00:06:09,900 --> 00:06:11,400
+Quizá deberíamos preguntarnos en serio
+
+176
+00:06:11,400 --> 00:06:13,700
+si no convendría poner este mismo esfuerzo,
+
+177
+00:06:13,700 --> 00:06:15,500
+esta misma humanidad,
+
+178
+00:06:15,500 --> 00:06:18,000
+en el centro de nuestras aulas cada día.

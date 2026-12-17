@@ -1,0 +1,891 @@
+1
+00:00:00,000 --> 00:00:02,770
+How many times, looking at history or maybe
+
+2
+00:00:02,820 --> 00:00:05,210
+simply at our own town, have we asked ourselves:
+
+3
+00:00:05,260 --> 00:00:08,130
+can an exceptional leader really fix
+
+4
+00:00:08,180 --> 00:00:10,460
+on their own a system that is leaking everywhere?
+
+5
+00:00:10,600 --> 00:00:14,090
+It is a bit of the great mystery of politics, both local and national.
+
+6
+00:00:14,140 --> 00:00:17,130
+How much does the skill of the single person in charge really matter
+
+7
+00:00:17,180 --> 00:00:21,100
+compared to the environment, sometimes disastrous, in which they operate?
+
+8
+00:00:21,260 --> 00:00:23,510
+For decades, political scientists and economists
+
+9
+00:00:23,560 --> 00:00:25,900
+have argued fiercely over this puzzle.
+
+10
+00:00:26,160 --> 00:00:28,610
+Well, in this analysis we dive into a
+
+11
+00:00:28,660 --> 00:00:31,550
+fascinating economic study by Maria Carreri,
+
+12
+00:00:31,600 --> 00:00:33,590
+who decided to look for answers directly
+
+13
+00:00:33,640 --> 00:00:35,920
+in the field by studying Italian mayors.
+
+14
+00:00:36,360 --> 00:00:38,750
+So let's find out whether, and above all where,
+
+15
+00:00:38,800 --> 00:00:41,200
+those who govern really make a difference.
+
+16
+00:00:41,280 --> 00:00:43,740
+Good mayors, better towns? Let's begin.
+
+17
+00:00:44,320 --> 00:00:45,880
+Does it matter who governs us?
+
+18
+00:00:45,980 --> 00:00:47,860
+The impact of political leaders.
+
+19
+00:00:48,300 --> 00:00:50,510
+It is a debate that has been open for centuries, literally.
+
+20
+00:00:50,560 --> 00:00:53,930
+Just think of James Madison, at the end of the eighteenth century,
+
+21
+00:00:53,980 --> 00:00:55,670
+who argued that the main purpose
+
+22
+00:00:55,720 --> 00:00:57,650
+of any Constitution was precisely
+
+23
+00:00:57,700 --> 00:01:00,020
+to hand power to wise leaders.
+
+24
+00:01:00,540 --> 00:01:04,070
+And yet, incredible as it may seem, today we rarely measure
+
+25
+00:01:04,120 --> 00:01:07,140
+the real competence of those who sit in the seats that matter.
+
+26
+00:01:07,440 --> 00:01:09,630
+Public debate heats up over parties,
+
+27
+00:01:09,680 --> 00:01:12,630
+ideologies, maybe personal likes and dislikes.
+
+28
+00:01:12,680 --> 00:01:15,110
+But the objective, practical impact
+
+29
+00:01:15,160 --> 00:01:17,630
+of a politician's management skills
+
+30
+00:01:17,680 --> 00:01:20,420
+almost always remains completely uncharted territory.
+
+31
+00:01:20,740 --> 00:01:22,470
+So the real question this study
+
+32
+00:01:22,520 --> 00:01:24,660
+starts from is exactly this one.
+
+33
+00:01:24,720 --> 00:01:28,400
+Can good politicians compensate for bad institutions?
+
+34
+00:01:28,660 --> 00:01:30,450
+In plain words, if we put a highly skilled local
+
+35
+00:01:30,500 --> 00:01:32,670
+leader in an area full
+
+36
+00:01:32,720 --> 00:01:34,910
+of unwritten rules that don't work,
+
+37
+00:01:34,960 --> 00:01:36,550
+will they manage to make a difference?
+
+38
+00:01:36,600 --> 00:01:38,650
+Or will their skills end up crashing
+
+39
+00:01:38,700 --> 00:01:41,240
+against the rubber wall of a dysfunctional system?
+
+40
+00:01:41,640 --> 00:01:44,350
+It is a fundamental question, because it can completely
+
+41
+00:01:44,400 --> 00:01:47,370
+overturn the weight we give to our vote.
+
+42
+00:01:47,420 --> 00:01:50,950
+But here a practical problem arises. And we move on to measuring
+
+43
+00:01:51,000 --> 00:01:54,720
+mayors' competence, that is, assessing administrative skills.
+
+44
+00:01:55,080 --> 00:01:56,810
+How do we get objective data
+
+45
+00:01:56,860 --> 00:01:59,220
+on how good a politician is?
+
+46
+00:01:59,480 --> 00:02:02,610
+In the past, scholars relied on rather weak metrics,
+
+47
+00:02:02,660 --> 00:02:04,200
+such as level of education.
+
+48
+00:02:04,420 --> 00:02:08,190
+But let's admit it, having a brilliant degree does not mean at all
+
+49
+00:02:08,240 --> 00:02:09,870
+knowing how to run that complex machine
+
+50
+00:02:09,920 --> 00:02:12,000
+that is a municipal administration.
+
+51
+00:02:12,120 --> 00:02:13,390
+To overcome this limit,
+
+52
+00:02:13,440 --> 00:02:15,910
+the research made a huge leap in quality,
+
+53
+00:02:15,960 --> 00:02:17,550
+introducing a rigorous survey
+
+54
+00:02:17,600 --> 00:02:20,720
+designed precisely to assess real managerial skills.
+
+55
+00:02:22,160 --> 00:02:23,930
+And to collect this data,
+
+56
+00:02:23,980 --> 00:02:26,050
+no fewer than 306
+
+57
+00:02:26,100 --> 00:02:28,030
+Italian mayors were interviewed, all of them leading
+
+58
+00:02:28,080 --> 00:02:30,230
+medium-sized and small municipalities.
+
+59
+00:02:30,280 --> 00:02:32,500
+But it was not the usual political survey.
+
+60
+00:02:32,600 --> 00:02:36,110
+A double-blind technique was used, originally designed
+
+61
+00:02:36,160 --> 00:02:39,950
+to measure management practices in large multinationals.
+
+62
+00:02:40,000 --> 00:02:42,510
+This technique was taken and adapted for the very first
+
+63
+00:02:42,560 --> 00:02:44,990
+time to the world of local politics.
+
+64
+00:02:45,040 --> 00:02:48,510
+A massive operation to finally look behind the
+
+65
+00:02:48,560 --> 00:02:51,940
+scenes of public affairs through the eyes of business economics.
+
+66
+00:02:52,360 --> 00:02:55,670
+In short, mayors were not judged on their opinions,
+
+67
+00:02:55,720 --> 00:02:58,850
+but on four very clear management pillars.
+
+68
+00:02:58,900 --> 00:03:01,110
+First: being able to set precise objectives
+
+69
+00:03:01,160 --> 00:03:03,350
+and turn them into concrete targets.
+
+70
+00:03:03,400 --> 00:03:05,650
+Second: monitoring results,
+
+71
+00:03:05,700 --> 00:03:08,840
+relying strictly on data, not on gut feelings.
+
+72
+00:03:09,280 --> 00:03:12,290
+Third: knowing day-to-day operations inside out,
+
+73
+00:03:12,340 --> 00:03:14,630
+such as finding one's way through the maze of public procurement.
+
+74
+00:03:14,680 --> 00:03:17,490
+And fourth: the ability to give incentives to
+
+75
+00:03:17,540 --> 00:03:19,380
+and motivate the town's staff.
+
+76
+00:03:19,860 --> 00:03:23,580
+In short, the ABC of good management applied to our town halls.
+
+77
+00:03:24,180 --> 00:03:25,550
+And the results?
+
+78
+00:03:25,600 --> 00:03:27,930
+They revealed a huge disparity
+
+79
+00:03:27,980 --> 00:03:30,250
+in mayors' administrative skills.
+
+80
+00:03:30,300 --> 00:03:32,410
+But the truly surprising thing is that this
+
+81
+00:03:32,460 --> 00:03:35,030
+difference does not follow the geographic map at all.
+
+82
+00:03:35,080 --> 00:03:37,660
+Whether you go North, Centre or South,
+
+83
+00:03:37,720 --> 00:03:39,170
+we find capable administrators
+
+84
+00:03:39,220 --> 00:03:42,850
+and disastrous administrators distributed in practically the same way.
+
+85
+00:03:42,900 --> 00:03:46,650
+Management excellence and utter mediocrity exist
+
+86
+00:03:46,700 --> 00:03:50,300
+literally everywhere, in exactly the same proportions.
+
+87
+00:03:50,440 --> 00:03:53,920
+The role of institutions: why the environment matters, and how!
+
+88
+00:03:53,980 --> 00:03:56,590
+Competent mayors may well be spread everywhere,
+
+89
+00:03:56,640 --> 00:03:59,550
+but the environment they work in is a whole other story.
+
+90
+00:03:59,600 --> 00:04:02,070
+Formal rules in Italy are the same for everyone.
+
+91
+00:04:02,120 --> 00:04:05,360
+Same laws, same powers, same budget constraints.
+
+92
+00:04:05,500 --> 00:04:08,250
+However, it is the informal rules that vary
+
+93
+00:04:08,300 --> 00:04:11,770
+drastically from one town to another, creating working environments that can
+
+94
+00:04:11,820 --> 00:04:14,990
+be stimulating, or in many cases a real
+
+95
+00:04:15,040 --> 00:04:18,000
+obstacle course for anyone trying to govern.
+
+96
+00:04:18,400 --> 00:04:22,310
+But to properly understand what these informal institutions are:
+
+97
+00:04:22,360 --> 00:04:25,480
+we are talking about those invisible but very powerful dynamics.
+
+98
+00:04:25,680 --> 00:04:29,080
+Social capital, the habits of the local bureaucracy,
+
+99
+00:04:29,200 --> 00:04:30,470
+the level of mutual trust
+
+100
+00:04:30,520 --> 00:04:32,910
+among citizens, all the way to huge challenges
+
+101
+00:04:32,960 --> 00:04:35,420
+such as the presence of organized crime.
+
+102
+00:04:35,680 --> 00:04:37,870
+When these unwritten rules are weak,
+
+103
+00:04:37,920 --> 00:04:41,830
+or even polluted, they create insurmountable mountains.
+
+104
+00:04:41,880 --> 00:04:43,190
+Think how hard it is to open
+
+105
+00:04:43,240 --> 00:04:45,290
+a building site where there are criminal infiltrations,
+
+106
+00:04:45,340 --> 00:04:47,530
+or to launch recycling in a place
+
+107
+00:04:47,580 --> 00:04:50,100
+where basic civic sense is completely missing.
+
+108
+00:04:50,720 --> 00:04:52,570
+In the study, to try to measure this
+
+109
+00:04:52,620 --> 00:04:54,610
+invisible web of unwritten rules,
+
+110
+00:04:54,660 --> 00:04:57,560
+the well-known historical gap between North and South was examined.
+
+111
+00:04:57,900 --> 00:04:59,810
+To quantify it, leaving no room for
+
+112
+00:04:59,860 --> 00:05:01,690
+interpretation, very tangible metrics
+
+113
+00:05:01,740 --> 00:05:04,110
+were used, such as the rate of blood
+
+114
+00:05:04,160 --> 00:05:06,150
+donations or newspaper sales.
+
+115
+00:05:06,200 --> 00:05:09,610
+They look like unrelated data, but they are actually
+
+116
+00:05:09,660 --> 00:05:13,420
+excellent indicators of a community's social and civic capital.
+
+117
+00:05:13,580 --> 00:05:16,710
+And the numbers, unfortunately, confirm that these informal institutions
+
+118
+00:05:16,760 --> 00:05:19,540
+tend to be measurably weaker in the South.
+
+119
+00:05:20,220 --> 00:05:23,120
+But let's get to the point and look at the results on budgets.
+
+120
+00:05:23,340 --> 00:05:25,520
+We have to follow the money.
+
+121
+00:05:25,620 --> 00:05:29,070
+To understand whether these good mayors really change things,
+
+122
+00:05:29,120 --> 00:05:31,480
+there is nothing better than combing through the accounts.
+
+123
+00:05:31,940 --> 00:05:34,710
+Not everyone may know it, but municipal administrations manage
+
+124
+00:05:34,760 --> 00:05:38,040
+roughly one tenth of all Italian public spending.
+
+125
+00:05:38,100 --> 00:05:41,990
+Whoever sits in the mayor's chair has immense power over the budget.
+
+126
+00:05:42,040 --> 00:05:45,290
+They can choose whether to patch a few potholes, pay off old debts
+
+127
+00:05:45,340 --> 00:05:49,060
+or launch public works capable of changing the face of a town.
+
+128
+00:05:49,640 --> 00:05:51,970
+Managing the budget surplus.
+
+129
+00:05:52,020 --> 00:05:55,550
+About 85% of mayors manage to close the year in surplus.
+
+130
+00:05:55,600 --> 00:05:58,560
+Hearing "surplus", it is natural to think: great job.
+
+131
+00:05:58,900 --> 00:06:01,370
+But careful: in public administration, having
+
+132
+00:06:01,420 --> 00:06:03,810
+too large a surplus is a warning sign.
+
+133
+00:06:03,860 --> 00:06:07,470
+It means leaving frozen vital resources that should have been spent
+
+134
+00:06:07,520 --> 00:06:10,840
+on citizens and that may be lost the following year.
+
+135
+00:06:10,980 --> 00:06:13,070
+In short, piling up money without spending it
+
+136
+00:06:13,120 --> 00:06:16,080
+is not a virtue, it is an inability to plan.
+
+137
+00:06:16,360 --> 00:06:18,850
+Of course, one wonders: how can we be
+
+138
+00:06:18,900 --> 00:06:21,290
+scientifically sure that a healthy budget
+
+139
+00:06:21,340 --> 00:06:24,630
+is thanks to a capable mayor and not simple luck,
+
+140
+00:06:24,680 --> 00:06:27,110
+maybe from having inherited an already rich town?
+
+141
+00:06:27,160 --> 00:06:29,590
+Here economics brings out the heavy artillery,
+
+142
+00:06:29,640 --> 00:06:31,490
+using the difference-in-differences approach.
+
+143
+00:06:31,540 --> 00:06:34,590
+In practice, municipal budgets are compared
+
+144
+00:06:34,640 --> 00:06:37,860
+before and after the elections, measuring the gap.
+
+145
+00:06:37,980 --> 00:06:41,090
+And this method showed beyond any doubt that the towns
+
+146
+00:06:41,140 --> 00:06:43,150
+that elected highly competent mayors
+
+147
+00:06:43,200 --> 00:06:45,260
+did not start out with any advantage at all.
+
+148
+00:06:45,480 --> 00:06:47,510
+The real turning point came only after the
+
+149
+00:06:47,560 --> 00:06:49,480
+new mayor sat down at the desk.
+
+150
+00:06:49,960 --> 00:06:52,120
+And so we move on to the most interesting part.
+
+151
+00:06:52,440 --> 00:06:54,390
+Better investment and services.
+
+152
+00:06:54,440 --> 00:06:56,220
+What really changes for citizens?
+
+153
+00:06:56,380 --> 00:06:57,650
+The finding is striking:
+
+154
+00:06:57,700 --> 00:07:00,210
+mayors with strong managerial skills manage
+
+155
+00:07:00,260 --> 00:07:02,490
+public money in a different league.
+
+156
+00:07:02,540 --> 00:07:04,610
+They close the gap between revenue and spending without
+
+157
+00:07:04,660 --> 00:07:06,980
+piling up those useless budget surpluses.
+
+158
+00:07:07,140 --> 00:07:09,400
+But above all, they know how to spend well.
+
+159
+00:07:09,520 --> 00:07:11,470
+They don't burn funds on small current expenses
+
+160
+00:07:11,520 --> 00:07:14,140
+or handouts to win easy consensus.
+
+161
+00:07:14,200 --> 00:07:16,430
+They channel them strategically into long-term
+
+162
+00:07:16,480 --> 00:07:19,040
+investments that let the community breathe.
+
+163
+00:07:19,540 --> 00:07:21,250
+The data show that the best-prepared
+
+164
+00:07:21,300 --> 00:07:23,230
+mayors manage to increase capital
+
+165
+00:07:23,280 --> 00:07:25,410
+spending by about 66 euros
+
+166
+00:07:25,460 --> 00:07:27,310
+a year for every single citizen.
+
+167
+00:07:27,360 --> 00:07:29,930
+They know how to manoeuvre, to fight against a
+
+168
+00:07:29,980 --> 00:07:31,950
+bureaucracy that is often paralysing, in order to
+
+169
+00:07:32,000 --> 00:07:33,930
+get building sites started, restore
+
+170
+00:07:33,980 --> 00:07:36,570
+school buildings and resurface roads.
+
+171
+00:07:36,620 --> 00:07:39,090
+They have a vision of where they want to take the town,
+
+172
+00:07:39,140 --> 00:07:40,090
+but above all they have the purely
+
+173
+00:07:40,140 --> 00:07:41,790
+operational competence to make
+
+174
+00:07:41,840 --> 00:07:43,920
+the gears turn and get there.
+
+175
+00:07:44,520 --> 00:07:47,180
+This is the real scent of efficiency.
+
+176
+00:07:47,480 --> 00:07:49,490
+They increase complex investments,
+
+177
+00:07:49,540 --> 00:07:51,230
+pay off on time the long-standing debts
+
+178
+00:07:51,280 --> 00:07:55,040
+the town has been dragging along for years, and raise the quality of services.
+
+179
+00:07:55,210 --> 00:07:57,520
+And there is one detail that makes the difference.
+
+180
+00:07:57,620 --> 00:07:59,650
+They manage to achieve all this without
+
+181
+00:07:59,700 --> 00:08:02,440
+raising local taxes by a single cent.
+
+182
+00:08:02,720 --> 00:08:05,150
+It is scientific proof that pure managerial
+
+183
+00:08:05,200 --> 00:08:07,730
+competence is not an abstract concept,
+
+184
+00:08:07,780 --> 00:08:11,080
+but an impressive generator of tangible public value.
+
+185
+00:08:11,740 --> 00:08:15,720
+But careful, because now we get to "good leaders, weak institutions":
+
+186
+00:08:15,960 --> 00:08:18,420
+the big twist of the whole study.
+
+187
+00:08:18,680 --> 00:08:20,290
+So far it all sounds great, right?
+
+188
+00:08:20,340 --> 00:08:23,730
+And yet the data reveal that these extraordinary benefits
+
+189
+00:08:23,780 --> 00:08:26,180
+do not happen everywhere in the same way.
+
+190
+00:08:26,740 --> 00:08:28,690
+The real impact of an outstanding mayor
+
+191
+00:08:28,740 --> 00:08:30,690
+literally crashes into the social
+
+192
+00:08:30,740 --> 00:08:32,270
+context in which they operate,
+
+193
+00:08:32,320 --> 00:08:35,160
+and the result of this clash is counterintuitive.
+
+194
+00:08:35,960 --> 00:08:38,250
+In areas where social capital is very strong
+
+195
+00:08:38,300 --> 00:08:40,580
+and informal institutions are already solid,
+
+196
+00:08:40,760 --> 00:08:42,770
+the brilliance of the individual mayor actually
+
+197
+00:08:42,820 --> 00:08:44,930
+changes the picture very little.
+
+198
+00:08:44,980 --> 00:08:46,510
+The administrative machine is so
+
+199
+00:08:46,560 --> 00:08:48,580
+well oiled that it runs almost by itself.
+
+200
+00:08:48,730 --> 00:08:51,310
+But let's move to areas with weak institutions,
+
+201
+00:08:51,360 --> 00:08:54,580
+where civic sense is lacking and the bureaucracy is bogged down.
+
+202
+00:08:54,860 --> 00:08:56,490
+There, a mayor with strong
+
+203
+00:08:56,540 --> 00:08:59,220
+managerial skills makes a huge difference.
+
+204
+00:08:59,280 --> 00:09:01,930
+They literally become the vital engine of the whole town,
+
+205
+00:09:01,980 --> 00:09:04,360
+the only real lifeline.
+
+206
+00:09:04,420 --> 00:09:07,320
+Politicians and institutions act as substitutes.
+
+207
+00:09:07,520 --> 00:09:10,730
+A capable and brilliant leader is absolutely essential
+
+208
+00:09:10,780 --> 00:09:13,770
+precisely where the system around them is collapsing.
+
+209
+00:09:13,820 --> 00:09:16,290
+When the playing field is hostile and the unwritten rules
+
+210
+00:09:16,340 --> 00:09:19,090
+row against you, it is the competence of the single person
+
+211
+00:09:19,140 --> 00:09:21,490
+in charge that keeps things standing and improves
+
+212
+00:09:21,540 --> 00:09:24,910
+citizens' lives decisively and visibly.
+
+213
+00:09:24,960 --> 00:09:26,850
+This whole analysis leaves us with a doubt
+
+214
+00:09:26,900 --> 00:09:29,860
+that turns the way we look at politics upside down.
+
+215
+00:09:29,940 --> 00:09:32,290
+If an excellent administrator can restore
+
+216
+00:09:32,340 --> 00:09:34,830
+a town's finances and services, starting precisely
+
+217
+00:09:34,880 --> 00:09:37,260
+from the most desperate and hostile situations,
+
+218
+00:09:37,380 --> 00:09:40,790
+are we perhaps focusing too much on the system and on alliances,
+
+219
+00:09:40,840 --> 00:09:43,810
+neglecting the pure and simple value of the people we elect?
+
+220
+00:09:43,860 --> 00:09:46,290
+Perhaps, when all is said and done, the bare
+
+221
+00:09:46,340 --> 00:09:48,090
+management skills of whoever holds
+
+222
+00:09:48,140 --> 00:09:50,350
+the helm matter infinitely
+
+223
+00:09:50,400 --> 00:09:52,600
+more than we have ever been willing to admit.

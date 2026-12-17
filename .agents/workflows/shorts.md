@@ -6,7 +6,7 @@ description: Distingue SEO Shorts legacy vs produzione Short NotebookLM
 
 ### A) Produzione Short NLM (nuovo contenuto, 1/paper default)
 Pipeline principale: `/produzione --with-short` → `/pulizia --short` → dentro `/upload` (dopo YT long).
-- Script: `notebooklm_orchestrator.py`, `short_assets.py`, `upload_short.py`, Buffer Reel via litter.catbox.
+- Script: `notebooklm_orchestrator.py`, `short_assets.py`, `upload_short.py`, Buffer Reel via GitHub raw (`canale-buffer-assets`); dopo il Reel cancellare il file dal repo. Litterbox solo fallback.
 - Descrizione: `Video completo qui: https://youtu.be/[LONG_ID]`.
 - Tracking: `shorts[]` **nested** sotto la riga long (mai top-level).
 

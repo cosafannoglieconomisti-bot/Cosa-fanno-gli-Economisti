@@ -1,0 +1,514 @@
+1
+00:00:00,000 --> 00:00:05,260
+Let's imagine a quiet summer evening,
+millions of Americans are glued to television
+
+2
+00:00:05,260 --> 00:00:10,060
+for an event of huge proportions. Maybe
+it's a crucial game of the World Cup, or the
+
+3
+00:00:10,060 --> 00:00:14,360
+tense convention of a big political party.
+It is the classic moment in which we
+
+4
+00:00:14,360 --> 00:00:18,980
+already know that the next day TV news
+will speak practically only and exclusively
+
+5
+00:00:18,980 --> 00:00:23,720
+of that. Well, at the same
+time, on the other side of
+
+6
+00:00:23,720 --> 00:00:28,500
+the world, in the middle of the Middle East, the conflict
+between Israelis and Palestinians goes unrelenting.
+
+7
+00:00:28,500 --> 00:00:34,440
+By comparing these two scenes, an almost inevitable
+question arises. The moment military operations
+
+8
+00:00:34,440 --> 00:00:38,180
+happen also depends on how much
+the rest of the world is looking
+
+9
+00:00:38,180 --> 00:00:43,340
+on another side? The data collected in
+more than ten years suggest a precise
+
+10
+00:00:43,340 --> 00:00:48,220
+answer. That is, Israeli attacks
+seem to focus on the days when
+
+11
+00:00:48,220 --> 00:00:53,380
+American media attention is elsewhere. This
+fascinating and complex dynamic emerges from
+
+12
+00:00:53,380 --> 00:00:57,460
+a rigorous observational study published
+in the Journal of Political Economy.
+
+13
+00:00:57,460 --> 00:01:02,860
+The authors, economists Ruben During and Ekaterina
+Zhuravskaya, have thoroughly explored this
+
+14
+00:01:02,860 --> 00:01:08,380
+link between conflicts and TV palimpsests. And
+today, for what economists do, we will explain
+
+15
+00:01:08,380 --> 00:01:13,060
+in detail their research. The
+path we will make is very clear.
+
+16
+00:01:13,060 --> 00:01:17,580
+We will start from the impact of American
+media and understand how researchers have
+
+17
+00:01:17,580 --> 00:01:21,940
+managed to measure TV pressure and
+isolate predictable events. Then we will
+
+18
+00:01:21,940 --> 00:01:26,420
+analyze what the data suggests,
+explore the necessary control
+
+19
+00:01:26,420 --> 00:01:29,380
+checks and close with a
+reflection on information control.
+
+20
+00:01:29,380 --> 00:01:34,660
+Let's start with the basic idea, which is
+actually quite intuitive. Those who rule
+
+21
+00:01:34,660 --> 00:01:38,620
+or make difficult decisions, in any part
+of the world, may have some interest
+
+22
+00:01:38,620 --> 00:01:42,380
+in making the most unpopular actions coincide
+with the moments when public opinion and press
+
+23
+00:01:42,380 --> 00:01:46,700
+are, so to speak, distracted. And
+in the specific context of the
+
+24
+00:01:46,700 --> 00:01:51,100
+Israeli-Palestinian conflict, American public
+opinion has a fundamental weight for international
+
+25
+00:01:51,100 --> 00:01:55,380
+support. Of this mechanism there
+is a very strong awareness of
+
+26
+00:01:55,420 --> 00:01:59,660
+the military leadership. There is
+a very explanatory quote reported
+
+27
+00:01:59,660 --> 00:02:03,540
+in the study, in which a military
+source points out how a photo of a tank,
+
+28
+00:02:03,540 --> 00:02:08,620
+transmitted on CNN, can seriously
+harm. Adding that is a factor that is
+
+29
+00:02:08,620 --> 00:02:12,620
+widely taken into account. The images
+broadcast by the big US networks, in short,
+
+30
+00:02:12,620 --> 00:02:16,220
+are a corner of the scale
+not to be underestimated.
+
+31
+00:02:16,220 --> 00:02:20,220
+But how do you measure
+such intuition rigorously?
+
+32
+00:02:20,220 --> 00:02:24,900
+The researchers analyzed an impressive
+database. They collected daily
+
+33
+00:02:24,900 --> 00:02:29,940
+data on attacks and victims for over
+a decade, from the early 2000s to
+
+34
+00:02:29,940 --> 00:02:33,580
+2011, relying on reports from
+independent human rights organizations.
+
+35
+00:02:33,580 --> 00:02:36,460
+Then they crossed these
+numbers with the space that
+
+36
+00:02:36,460 --> 00:02:38,900
+American evening news dedicated to news.
+
+37
+00:02:38,900 --> 00:02:43,420
+The media pressure. In practice
+economists measured how much time the
+
+38
+00:02:43,420 --> 00:02:47,900
+main US TV news dedicated to
+the three peak news of the day.
+
+39
+00:02:47,900 --> 00:02:53,900
+News, and it is essential to underline it,
+completely untied by anything about the Middle East.
+
+40
+00:02:54,720 --> 00:02:58,660
+The reason is soon said. Evening
+TV news has an inflexible space, it
+
+41
+00:02:58,660 --> 00:03:03,380
+lasts those tot minutes and that's
+all. When there is news of gigantic
+
+42
+00:03:03,380 --> 00:03:07,220
+proportions, perhaps at national level, this
+takes the whole scene bullyingly, literally
+
+43
+00:03:07,220 --> 00:03:10,820
+pushing out the ladder the
+coverage of the esters.
+
+44
+00:03:10,820 --> 00:03:13,780
+If the country's attention
+is catalyzed by an internal
+
+45
+00:03:13,780 --> 00:03:16,940
+event, the space for international
+conflicts is almost zero.
+
+46
+00:03:16,940 --> 00:03:20,580
+From an analytical point of view,
+however, there is a big problem.
+
+47
+00:03:20,580 --> 00:03:24,380
+The news from the front page, often and
+willingly, are lightning bolts to serene ciel.
+
+48
+00:03:24,380 --> 00:03:28,980
+They burst suddenly, without notice, and
+it is obvious that no military actor can
+
+49
+00:03:28,980 --> 00:03:32,660
+plan a complex logistics operation
+based on a surprise event.
+
+50
+00:03:32,660 --> 00:03:37,420
+It needed a way to separate random
+distractions from predictable distractions.
+
+51
+00:03:37,420 --> 00:03:41,380
+The two economists solved the issue
+in a very elegant way, isolating
+
+52
+00:03:41,380 --> 00:03:44,540
+the planned events with
+very large advance.
+
+53
+00:03:44,540 --> 00:03:48,980
+They looked at political and sports
+calendars, isolating appointments such
+
+54
+00:03:48,980 --> 00:03:53,740
+as American party conventions, speech on
+the state of the Union or the final stages
+
+55
+00:03:53,740 --> 00:03:59,020
+of the World Cup. All events that you know
+months before and that the authorities know for
+
+56
+00:03:59,020 --> 00:04:03,860
+certain that they will dominate
+the TV news of the next day. And
+
+57
+00:04:03,860 --> 00:04:08,180
+it is precisely by crossing these ultra
+predictable events with field operations that data
+
+58
+00:04:08,180 --> 00:04:12,940
+begin to suggest a really interesting
+scheme. The results, in fact, show
+
+59
+00:04:12,940 --> 00:04:17,100
+that when the next day
+American TV news will be
+
+60
+00:04:17,100 --> 00:04:21,460
+mathematically dominated by these great
+events. The probability of an Israeli attack
+
+61
+00:04:21,460 --> 00:04:25,980
+with victims is significantly higher. We talk
+about an increase of about a third compared to what
+
+62
+00:04:25,980 --> 00:04:31,020
+is the frequency of a normal day
+without great distractions. But be
+
+63
+00:04:31,020 --> 00:04:35,220
+careful because this dynamic does not apply
+to everything. The data suggest that this
+
+64
+00:04:35,220 --> 00:04:39,500
+link with the TV calendar emerges specifically
+for operations conducted in densely
+
+65
+00:04:39,500 --> 00:04:44,140
+populated areas or providing for the
+use of heavy weapons. Operations, that
+
+66
+00:04:44,140 --> 00:04:48,660
+is, risk enormously involving civilians and
+therefore bringing with them the risk of the worst
+
+67
+00:04:48,660 --> 00:04:54,340
+international advertising. There's more. The
+operations described above are often flexible enough
+
+68
+00:04:54,340 --> 00:04:58,980
+to be sent back. On the contrary,
+when the study analyzes the so-called
+
+69
+00:04:58,980 --> 00:05:03,820
+targeted murders, which are urgent tactical
+actions where temporary costs too much, the
+
+70
+00:05:03,820 --> 00:05:08,820
+data show no association with television
+news. The timing, therefore, seems to
+
+71
+00:05:08,820 --> 00:05:12,980
+take account of the media only and
+exclusively when the operation can
+
+72
+00:05:12,980 --> 00:05:18,140
+be postponed. In economy, clearly, we never
+stop at the first visible correlation.
+
+73
+00:05:18,140 --> 00:05:23,060
+They need robust control checks to see
+if the hypothesis really holds evidence.
+
+74
+00:05:23,060 --> 00:05:28,740
+The first fundamental counter-proof concerns
+Palestinian attacks. Scholars analyzed their frequency
+
+75
+00:05:28,740 --> 00:05:32,900
+during the same ten-year span and found
+absolutely no association with the American
+
+76
+00:05:32,900 --> 00:05:37,900
+news calendar. The timing, in
+that case, is completely untied by
+
+77
+00:05:37,900 --> 00:05:42,620
+the distraction of the press. The second
+counterprova is even more striking
+
+78
+00:05:42,620 --> 00:05:47,840
+and concerns natural disasters in the United
+States. A hurricane or an earthquake totally
+
+79
+00:05:47,840 --> 00:05:52,380
+dominates news, raising media pressure at stratospheric
+levels. But they are completely unpredictable. Well,
+
+80
+00:05:52,380 --> 00:05:57,620
+the data confirm that during those
+disasters there is no increase in
+
+81
+00:05:57,620 --> 00:06:01,580
+attacks, to prove that it is precisely
+the predictability of the media event,
+
+82
+00:06:01,580 --> 00:06:06,060
+to make the difference. There remains
+an important question. Because the
+
+83
+00:06:06,060 --> 00:06:10,420
+data shows an alignment with
+the news of the day after
+
+84
+00:06:10,420 --> 00:06:14,860
+the attack and not of the day itself.
+To find out, the authors have passed
+
+85
+00:06:14,860 --> 00:06:20,340
+the actual content of TV services aired.
+They found that the day when military
+
+86
+00:06:20,340 --> 00:06:24,460
+action takes place, the news reports are
+extremely dry, limiting itself to the naked
+
+87
+00:06:24,460 --> 00:06:29,180
+and raw facts. But the next day that
+the nature of the story changes.
+
+88
+00:06:29,180 --> 00:06:34,140
+Services become full of emotions, focus on
+personal stories, industrious about funerals and
+
+89
+00:06:34,140 --> 00:06:39,100
+mourning of affected communities.
+Authorities seem to choose timing just to try
+
+90
+00:06:39,100 --> 00:06:43,140
+to minimize this specific
+coverage of the day after it is
+
+91
+00:06:43,140 --> 00:06:48,420
+deeply emotional and highly harmful
+to the image. Operating on the eve
+
+92
+00:06:48,420 --> 00:06:52,020
+of a great sporting or political event
+already in the calendar, the television
+
+93
+00:06:52,020 --> 00:06:56,260
+space that would normally host mourning
+and pain is absorbed by the mass event.
+
+94
+00:06:56,260 --> 00:07:01,380
+All this meticulous work on data leads
+us to a final reflection that goes far
+
+95
+00:07:01,380 --> 00:07:06,200
+beyond the borders of the Middle East and touches the
+very foundations of the societies in which we live.
+
+96
+00:07:06,260 --> 00:07:11,940
+Journalism and media exist for a fundamental
+reason, i.e. to be a sentinel of democracy.
+
+97
+00:07:11,940 --> 00:07:17,020
+They exist to oblige those who hold
+power to publicly account their actions
+
+98
+00:07:17,020 --> 00:07:21,980
+and to transparently assess the impact of
+their decisions. However, if leaders seem
+
+99
+00:07:21,980 --> 00:07:25,620
+to have the ability to plan their
+tactical actions, taking into account the
+
+100
+00:07:25,620 --> 00:07:29,940
+moments of maximum distraction of
+the public, the effectiveness of this
+
+101
+00:07:29,940 --> 00:07:34,620
+democratic mechanism undergoes a serious
+setback. When the press is forced to look
+
+102
+00:07:34,620 --> 00:07:39,860
+elsewhere, the responsibility of those who
+rule is irreparably weakened, and this reminds
+
+103
+00:07:39,860 --> 00:07:45,460
+us how vital it is to keep an always
+constant and independent attention.
+

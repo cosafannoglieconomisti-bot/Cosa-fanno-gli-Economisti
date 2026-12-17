@@ -1,0 +1,415 @@
+1
+00:00:00,000 --> 00:00:05,560
+Empecemos enseguida con un verdadero misterio político: imaginemos un parlamento dominado
+
+2
+00:00:05,560 --> 00:00:10,839
+por políticos veteranos, en su inmensa mayoría hombres, que de repente, y casi
+
+3
+00:00:10,839 --> 00:00:16,320
+por unanimidad, deciden aprobar una ley rigurosísima de cuotas de género, prácticamente
+
+4
+00:00:16,320 --> 00:00:18,600
+una ley que amenaza sus propios puestos de trabajo.
+
+5
+00:00:18,600 --> 00:00:20,480
+¿Por qué iban a hacerlo?
+
+6
+00:00:20,480 --> 00:00:25,719
+En fin, ¿quién votaría una reforma cuyo objetivo explícito es hacerse sustituir?
+
+7
+00:00:26,519 --> 00:00:31,000
+Hoy, en este análisis sobre investigación económica, desvelamos los incentivos
+
+8
+00:00:31,000 --> 00:00:35,519
+ocultos y decididamente oportunistas detrás de maniobras así.
+
+9
+00:00:35,519 --> 00:00:39,519
+Preparémonos, porque la respuesta a esta paradoja da un vuelco total a la perspectiva
+
+10
+00:00:39,519 --> 00:00:42,719
+sobre cómo funcionan realmente las reformas electorales.
+
+11
+00:00:42,719 --> 00:00:46,280
+Para entender algo, demos un salto al año 2000.
+
+12
+00:00:46,280 --> 00:00:50,200
+En esa época, la Asamblea Nacional francesa aprueba una ley de paridad de género
+
+13
+00:00:50,200 --> 00:00:52,799
+que era realmente única por su ambición.
+
+14
+00:00:52,840 --> 00:00:58,160
+Los diputados la votaron con un consenso casi unánime, erigiéndose en paladines de la igualdad.
+
+15
+00:00:58,160 --> 00:01:03,280
+Desde fuera parecía un triunfo absoluto de los principios democráticos, pero si rascamos
+
+16
+00:01:03,280 --> 00:01:08,560
+un poco bajo la superficie de esta decisión histórica, emergen dinámicas políticas mucho,
+
+17
+00:01:08,560 --> 00:01:09,920
+mucho menos nobles.
+
+18
+00:01:09,920 --> 00:01:15,680
+Y la prueba contundente llega precisamente de los resultados reales de aquella reforma.
+
+19
+00:01:15,680 --> 00:01:17,560
+Y aquí está el verdadero giro.
+
+20
+00:01:17,560 --> 00:01:22,200
+En las elecciones legislativas de 2002, las primeras en que se aplicó esta ley revolucionaria,
+
+21
+00:01:22,200 --> 00:01:25,000
+se esperaba una oleada de nuevas diputadas.
+
+22
+00:01:25,000 --> 00:01:29,960
+Y en cambio, el porcentaje de mujeres elegidas en la Asamblea se quedó prácticamente congelado,
+
+23
+00:01:29,960 --> 00:01:33,680
+pasó de alrededor del 11% a alrededor del 12%.
+
+24
+00:01:33,680 --> 00:01:38,680
+Una diferencia tan minúscula que resulta casi vergonzosa, sobre todo si se compara
+
+25
+00:01:38,680 --> 00:01:40,240
+con otros países europeos.
+
+26
+00:01:40,240 --> 00:01:45,200
+Y aquí surge una pregunta inevitable: ¿cómo pudo una ley pensada expresamente para garantizar
+
+27
+00:01:45,200 --> 00:01:48,560
+la paridad fracasar de un modo tan clamoroso?
+
+28
+00:01:48,560 --> 00:01:51,159
+Una paradoja muy francesa.
+
+29
+00:01:51,239 --> 00:01:56,079
+La regla impuesta por la ley era sencilla pero aparentemente férrea: obligaba a los partidos
+
+30
+00:01:56,079 --> 00:02:01,519
+a presentar un reparto perfectamente equitativo, un 50-50 entre candidatos hombres y mujeres.
+
+31
+00:02:01,519 --> 00:02:04,519
+Si no lo hacían, se aplicaban multas elevadísimas.
+
+32
+00:02:04,519 --> 00:02:08,759
+Ojo, no había obligación absoluta de cumplir la cuota para presentarse,
+
+33
+00:02:08,759 --> 00:02:12,319
+pero sí una fuerte penalización económica sobre la financiación pública.
+
+34
+00:02:12,319 --> 00:02:14,519
+Parece un elemento disuasorio fortísimo, ¿verdad?
+
+35
+00:02:14,519 --> 00:02:18,319
+Pues en realidad escondía una escapatoria gigantesca.
+
+36
+00:02:18,319 --> 00:02:20,159
+Pasemos a los mecanismos prácticos.
+
+37
+00:02:20,159 --> 00:02:22,159
+La ley de paridad.
+
+38
+00:02:22,159 --> 00:02:26,280
+En la práctica, en las elecciones a la Asamblea Nacional, basadas en un sistema mayoritario
+
+39
+00:02:26,280 --> 00:02:31,599
+en pequeños distritos territoriales, los grandes partidos hicieron un cálculo puramente cínico.
+
+40
+00:02:31,599 --> 00:02:36,680
+Sustituir a políticos hombres, curtidos y con fuerte arraigo en el territorio, significaba
+
+41
+00:02:36,680 --> 00:02:38,960
+arriesgarse de verdad a perder escaños.
+
+42
+00:02:38,960 --> 00:02:42,960
+Así que los líderes de los partidos decidieron simplemente encajar el golpe.
+
+43
+00:02:42,960 --> 00:02:46,800
+Prefirieron pagar multas millonarias con tal de no quitar el escaño a sus diputados
+
+44
+00:02:46,800 --> 00:02:47,800
+varones.
+
+45
+00:02:48,800 --> 00:02:52,600
+Esto solo explica por qué los partidos no presentaron mujeres; no nos dice por qué
+
+46
+00:02:52,600 --> 00:02:55,800
+esos diputados habían votado la ley con tanto entusiasmo al principio.
+
+47
+00:02:55,800 --> 00:02:58,800
+La ventaja del saliente.
+
+48
+00:02:58,800 --> 00:03:03,800
+El mecanismo que revela la investigación económica es sutil pero absolutamente letal.
+
+49
+00:03:03,800 --> 00:03:07,800
+Una vez aprobada la ley, los partidos tuvieron que reclutar a muchísimas mujeres
+
+50
+00:03:07,800 --> 00:03:10,800
+a toda prisa, para intentar contener las multas.
+
+51
+00:03:10,800 --> 00:03:11,800
+¿El resultado?
+
+52
+00:03:11,800 --> 00:03:16,800
+Diputados hombres salientes, con años y años de experiencia, redes de contactos sólidas y
+
+53
+00:03:16,800 --> 00:03:21,800
+el apoyo total del aparato, se encontraron compitiendo contra rivales mujeres completamente
+
+54
+00:03:21,800 --> 00:03:22,800
+nuevas.
+
+55
+00:03:22,800 --> 00:03:25,800
+Candidatas catapultadas a la política sin ninguna experiencia previa.
+
+56
+00:03:25,800 --> 00:03:30,800
+De golpe, para el saliente varón, la competición nunca había sido tan fácil.
+
+57
+00:03:30,800 --> 00:03:36,800
+Los datos revelan que un político varón saliente, compitiendo contra una mujer debutante, ganaba
+
+58
+00:03:36,800 --> 00:03:41,000
+automáticamente uno o dos puntos porcentuales de votos más que cuando se enfrentaba
+
+59
+00:03:41,000 --> 00:03:42,000
+a otro hombre.
+
+60
+00:03:42,000 --> 00:03:45,800
+Y atención, este es un detalle crucial en el que la investigación insiste mucho.
+
+61
+00:03:45,800 --> 00:03:49,800
+Esta ventaja no se debía a un prejuicio de los votantes ni a una misoginia
+
+62
+00:03:49,800 --> 00:03:50,800
+generalizada.
+
+63
+00:03:50,800 --> 00:03:51,800
+En absoluto.
+
+64
+00:03:51,800 --> 00:03:53,800
+No culpemos a los votantes.
+
+65
+00:03:53,800 --> 00:03:56,800
+Simplemente respondían a una enorme diferencia de experiencia.
+
+66
+00:03:56,800 --> 00:04:01,800
+En una competición local, el veterano casi siempre gana al principiante total.
+
+67
+00:04:01,800 --> 00:04:04,800
+Este es el verdadero motivo por el que los diputados varones votaron la ley.
+
+68
+00:04:04,800 --> 00:04:08,800
+Sabían perfectamente que sus rivales serían políticamente más débiles.
+
+69
+00:04:08,800 --> 00:04:14,800
+Para la prueba definitiva, pasemos a otro terreno: la oposición del Senado.
+
+70
+00:04:14,800 --> 00:04:18,800
+La Asamblea, como hemos visto, se basaba en un sistema mayoritario que premiaba
+
+71
+00:04:18,800 --> 00:04:20,800
+la experiencia en duelos uno contra uno.
+
+72
+00:04:20,800 --> 00:04:24,800
+El Senado, en cambio, usaba en gran parte un sistema de representación proporcional con
+
+73
+00:04:24,800 --> 00:04:25,800
+listas cerradas.
+
+74
+00:04:25,800 --> 00:04:27,800
+Y aquí la música cambiaba.
+
+75
+00:04:27,800 --> 00:04:31,800
+En este sistema, la ley imponía una alternancia rígida, un hombre, una mujer, o viceversa,
+
+76
+00:04:31,800 --> 00:04:33,800
+a lo largo de toda la lista.
+
+77
+00:04:33,800 --> 00:04:37,800
+Esto significaba que muchos senadores varones acabarían abajo en las listas, fuera
+
+78
+00:04:37,800 --> 00:04:38,800
+de los puestos seguros.
+
+79
+00:04:38,800 --> 00:04:41,800
+En resumen, en el Senado la ley no ofrecía ninguna ventaja táctica.
+
+80
+00:04:41,800 --> 00:04:44,800
+Era un auténtico hachazo a sus carreras.
+
+81
+00:04:44,800 --> 00:04:48,800
+De hecho, los senadores lucharon duramente contra esta regla,
+
+82
+00:04:48,800 --> 00:04:53,800
+pero cuando la Asamblea la impuso igualmente, se inventaron un truco genial.
+
+83
+00:04:53,800 --> 00:04:54,800
+Se dividieron.
+
+84
+00:04:54,800 --> 00:04:58,800
+En lugar de aceptar la alternancia de género y quedar fuera,
+
+85
+00:04:58,800 --> 00:05:03,800
+muchos senadores salientes crearon pequeñas listas escindidas totalmente independientes,
+
+86
+00:05:03,800 --> 00:05:05,800
+colocándose astutamente como cabezas de lista.
+
+87
+00:05:05,800 --> 00:05:09,800
+Este truco, conocido como proliferación de partidos,
+
+88
+00:05:09,800 --> 00:05:12,800
+permitió a los viejos políticos esquivar por completo las cuotas
+
+89
+00:05:12,800 --> 00:05:14,800
+y aferrarse a sus escaños.
+
+90
+00:05:14,800 --> 00:05:17,800
+Prueba de que el único principio realmente intocable
+
+91
+00:05:17,800 --> 00:05:19,800
+era la autopreservación.
+
+92
+00:05:19,800 --> 00:05:22,800
+Hagamos balance: las reglas del juego.
+
+93
+00:05:22,800 --> 00:05:26,800
+Lo que nos enseña este fascinante estudio es que la propia estructura
+
+94
+00:05:26,800 --> 00:05:29,800
+del juego electoral dicta las reglas de la supervivencia.
+
+95
+00:05:29,800 --> 00:05:33,800
+Los políticos calculan sus movimientos dentro de estos límites.
+
+96
+00:05:33,800 --> 00:05:36,800
+Si las reglas permiten usar una reforma progresista
+
+97
+00:05:36,800 --> 00:05:39,800
+para proteger sus intereses, la apoyarán a voz en grito.
+
+98
+00:05:39,800 --> 00:05:41,800
+Si en cambio las reglas los ponen en riesgo,
+
+99
+00:05:41,800 --> 00:05:45,800
+harán de todo para boicotearla o encontrar una vía de escape.
+
+100
+00:05:45,800 --> 00:05:48,800
+El éxito de los grandes ideales acaba dependiendo totalmente
+
+101
+00:05:48,800 --> 00:05:51,800
+de la conveniencia de quienes se sientan en el Parlamento.
+
+102
+00:05:51,800 --> 00:05:53,800
+En definitiva, quien tiene el poder
+
+103
+00:05:53,800 --> 00:05:57,800
+acepta cambiar las reglas solo cuando sabe con absoluta certeza
+
+104
+00:05:57,800 --> 00:06:00,800
+que esas nuevas reglas nunca amenazarán su posición.

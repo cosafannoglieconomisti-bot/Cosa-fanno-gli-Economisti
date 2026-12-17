@@ -1,0 +1,499 @@
+1
+00:00:00,000 --> 00:00:04,280
+Bienvenue dans un nouvel épisode de Ce Que Font les Économistes. Aujourd’hui, nous abordons
+
+2
+00:00:04,280 --> 00:00:10,000
+une question intrigante : pourquoi les dictateurs cherchent-ils des ennemis ? Précisons
+
+3
+00:00:10,000 --> 00:00:13,800
+une chose : nous ne disons pas que tous les dictateurs se réveillent soudain
+
+4
+00:00:13,800 --> 00:00:18,620
+et inventent irrationnellement un ennemi de toutes pièces. Absolument pas. Nous
+
+5
+00:00:18,620 --> 00:00:22,720
+allons plutôt explorer la logique des incitations stratégiques.
+
+6
+00:00:23,480 --> 00:00:27,360
+Bref, nous chercherons à comprendre ce qui guide les décisions au sommet du pouvoir.
+
+7
+00:00:28,700 --> 00:00:31,780
+Réfléchissons. Notre paradoxe de départ défie
+
+8
+00:00:31,780 --> 00:00:34,620
+le sens commun. La menace d’une intervention étrangère
+
+9
+00:00:34,620 --> 00:00:38,800
+peut finalement protéger un dictateur. Cela paraît contradictoire, non ?
+
+10
+00:00:39,500 --> 00:00:43,060
+Imaginons une puissance étrangère déterminée à renverser un autocrate.
+
+11
+00:00:43,460 --> 00:00:46,860
+La logique voudrait que sa pression finisse par affaiblir le régime.
+
+12
+00:00:48,200 --> 00:00:52,440
+Pourtant, nous verrons que cette menace extérieure peut précisément se transformer,
+
+13
+00:00:52,600 --> 00:00:55,500
+bien involontairement, en bouclier pour le dirigeant,
+
+14
+00:00:55,500 --> 00:00:59,200
+le sauvant d’un effondrement intérieur. Les règles du jeu.
+
+15
+00:00:59,200 --> 00:01:04,520
+Voyons comment cela fonctionne. Notre point de départ est une étude
+
+16
+00:01:04,520 --> 00:01:08,560
+de 2020 publiée dans l’American Political Science Review, signée Di Lonardo,
+
+17
+00:01:08,820 --> 00:01:14,380
+Sun et Tyson. Précision essentielle : il s’agit d’un modèle théorique fondé
+
+18
+00:01:14,380 --> 00:01:18,440
+sur la théorie des jeux. Il n’y a donc pas d’estimations causales empiriques :
+
+19
+00:01:18,620 --> 00:01:22,040
+nous ne présenterons pas de données historiques ni n’analyserons un pays réel.
+
+20
+00:01:22,680 --> 00:01:25,940
+Nous explorerons ces mécanismes à partir d’un pays imaginaire.
+
+21
+00:01:26,800 --> 00:01:31,100
+Cela permet d’isoler les incitations politiques et de les comprendre à l’état pur,
+
+22
+00:01:31,340 --> 00:01:36,380
+sans distractions. Dans ce pays imaginaire, trois acteurs suivent
+
+23
+00:01:36,380 --> 00:01:40,880
+une séquence précise. D’abord, le dirigeant choisit combien investir dans
+
+24
+00:01:40,880 --> 00:01:44,940
+la sécurité intérieure, donc quelle répression exercer. Ensuite,
+
+25
+00:01:45,360 --> 00:01:48,780
+l’opposition intérieure évalue la situation et décide de tenter ou non de le renverser.
+
+26
+00:01:48,780 --> 00:01:54,700
+Enfin, la puissance étrangère observe qui l’a emporté et décide d’intervenir ou non.
+
+27
+00:01:55,420 --> 00:02:00,020
+Point crucial : la puissance étrangère peut faire tomber le gouvernement,
+
+28
+00:02:00,560 --> 00:02:03,700
+mais ne contrôle pas parfaitement qui prendra le pouvoir après l’intervention.
+
+29
+00:02:04,040 --> 00:02:05,240
+C’est toujours un saut dans l’inconnu.
+
+30
+00:02:05,920 --> 00:02:09,260
+L’opposition alignée. Dans ce cas,
+
+31
+00:02:09,480 --> 00:02:12,600
+imaginons que les rivaux intérieurs du dictateur soient, pour ainsi dire,
+
+32
+00:02:12,880 --> 00:02:17,520
+amis de la puissance étrangère, dont ils partagent les idées. Le dirigeant sait
+
+33
+00:02:17,520 --> 00:02:21,920
+que, si cette opposition tentait un coup d’État, la puissance étrangère s’en réjouirait
+
+34
+00:02:21,920 --> 00:02:26,300
+et pourrait l’aider. Que fait alors le dictateur ? Pour éviter
+
+35
+00:02:26,300 --> 00:02:30,580
+l’ingérence étrangère, il anticipe et augmente fortement
+
+36
+00:02:30,580 --> 00:02:35,640
+la répression intérieure pour verrouiller sa position. Mais ici
+
+37
+00:02:35,640 --> 00:02:40,060
+un arbitrage tactique s’impose. Renforcer l’appareil répressif et
+
+38
+00:02:40,060 --> 00:02:44,160
+écraser les institutions a un coût dévastateur. Cela paralyse l’économie
+
+39
+00:02:44,160 --> 00:02:48,080
+du pays. Paradoxalement, un pays dont l’économie est ruinée perd aussi
+
+40
+00:02:48,080 --> 00:02:51,680
+la capacité organisationnelle et logistique de nuire sérieusement aux intérêts de
+
+41
+00:02:51,680 --> 00:02:56,240
+la puissance étrangère. Autrement dit, en s’affaiblissant ainsi, il cesse d’être
+
+42
+00:02:56,240 --> 00:03:00,060
+une menace extérieure crédible. Soudain, pour la puissance étrangère,
+
+43
+00:03:00,060 --> 00:03:03,700
+une éventuelle intervention militaire très coûteuse perd tout
+
+44
+00:03:03,700 --> 00:03:07,740
+intérêt. Mais il ne faut pas manquer une nuance du modèle.
+
+45
+00:03:08,260 --> 00:03:12,000
+En renforçant la répression pour éviter l’intervention, le dictateur réduit
+
+46
+00:03:12,000 --> 00:03:16,020
+la marge de ses rivaux et améliore ses chances
+
+47
+00:03:16,820 --> 00:03:21,420
+par rapport à une situation sans menace extérieure. Mais ce n’est pas une
+
+48
+00:03:21,420 --> 00:03:25,640
+garantie dans chaque situation. Si la sécurité intérieure était déjà
+
+49
+00:03:25,640 --> 00:03:29,140
+assez élevée dès le départ, la menace étrangère pourrait n’avoir
+
+50
+00:03:29,140 --> 00:03:32,940
+aucun effet supplémentaire. La survie peut donc
+
+51
+00:03:32,940 --> 00:03:39,200
+augmenter ou rester inchangée. Passons au deuxième scénario : l’opposition
+
+52
+00:03:39,200 --> 00:03:45,440
+hostile. Ici, la logique surprend. Les rivaux intérieurs sont des ennemis
+
+53
+00:03:45,440 --> 00:03:50,160
+jurés du dictateur comme de la puissance étrangère. Il n’existe
+
+54
+00:03:50,160 --> 00:03:53,840
+aucune sympathie de part et d’autre. Par rapport au
+
+55
+00:03:53,840 --> 00:03:58,280
+cas précédent, la différence est immense. Nous avons vu qu’une
+
+56
+00:03:58,280 --> 00:04:01,740
+opposition amie de l’étranger oblige le dirigeant à dépenser
+
+57
+00:04:01,740 --> 00:04:05,660
+une fortune en répression. Ici, au contraire, une opposition
+
+58
+00:04:05,660 --> 00:04:09,820
+indésirable à l’extérieur offre au dictateur un équilibre incroyablement
+
+59
+00:04:09,820 --> 00:04:13,600
+avantageux : il reste en place sans vider les caisses
+
+60
+00:04:13,600 --> 00:04:17,800
+de l’État pour la sécurité intérieure. La logique de la théorie des jeux est ici
+
+61
+00:04:17,800 --> 00:04:22,240
+limpide et implacable. Les rivaux intérieurs hostiles font
+
+62
+00:04:22,240 --> 00:04:26,100
+un calcul rapide : engageons toutes nos forces pour renverser le
+
+63
+00:04:26,100 --> 00:04:30,200
+dictateur. Mais nous savons que la puissance étrangère nous déteste et interviendra
+
+64
+00:04:30,200 --> 00:04:34,140
+immédiatement contre nous dès notre prise de pouvoir. Anticipant
+
+65
+00:04:34,140 --> 00:04:38,140
+la perte immédiate de ce qu’elle aura durement conquis, que fait
+
+66
+00:04:38,140 --> 00:04:43,660
+l’opposition ? Elle renonce avant même de commencer. Elle se dissuade de défier le dirigeant.
+
+67
+00:04:44,480 --> 00:04:49,020
+Le résultat est frappant. Pour que ce bouclier invisible fonctionne, le
+
+68
+00:04:49,020 --> 00:04:52,280
+dictateur et la puissance étrangère n’ont besoin d’aucune alliance
+
+69
+00:04:52,280 --> 00:04:55,560
+secrète. Il n’est même pas nécessaire qu’une intervention militaire se produise
+
+70
+00:04:55,560 --> 00:04:58,840
+réellement. Le dirigeant survit simplement parce qu’il est
+
+71
+00:04:58,840 --> 00:05:03,160
+considéré à l’extérieur comme un moindre mal par rapport à ses rivaux
+
+72
+00:05:03,160 --> 00:05:07,280
+extrémistes. La seule ombre d’une éventuelle ingérence future suffit
+
+73
+00:05:07,280 --> 00:05:11,460
+à paralyser l’opposition intérieure. Explorons cette étrange
+
+74
+00:05:11,460 --> 00:05:15,980
+incitation à l’extrémisme. En examinant les implications générales,
+
+75
+00:05:15,980 --> 00:05:20,280
+une dynamique inquiétante apparaît. Les dirigeants autoritaires obtiennent un
+
+76
+00:05:20,280 --> 00:05:23,520
+énorme avantage tactique lorsque leurs rivaux sont considérés
+
+77
+00:05:23,520 --> 00:05:26,740
+à l’international comme extrémistes ou profondément indésirables.
+
+78
+00:05:27,520 --> 00:05:32,320
+Cela crée une incitation perverse. Le dictateur a intérêt à cultiver
+
+79
+00:05:32,320 --> 00:05:36,140
+de tels ennemis, car leur simple existence déclenche l’auto-
+
+80
+00:05:36,140 --> 00:05:39,680
+dissuasion qui le protège et lui évite les désastres économiques d’une
+
+81
+00:05:39,680 --> 00:05:43,920
+répression à très grande échelle. Un passage central de la
+
+82
+00:05:43,920 --> 00:05:48,160
+recherche affirme ainsi que les autocrates ont intérêt à cultiver
+
+83
+00:05:48,160 --> 00:05:51,560
+des conceptions idéologiques hostiles aux intérêts plus larges parmi les acteurs
+
+84
+00:05:51,560 --> 00:05:55,960
+intérieurs politiquement influents. Mais arrêtons-nous : il faut
+
+85
+00:05:55,960 --> 00:05:59,240
+être extrêmement rigoureux. Nous décrivons une
+
+86
+00:05:59,240 --> 00:06:03,760
+incitation stratégique théorique issue d’un modèle mathématique. Surtout,
+
+87
+00:06:03,760 --> 00:06:07,540
+ne prenez pas cette phrase pour une preuve empirique irréfutable que tous les
+
+88
+00:06:07,540 --> 00:06:11,320
+dictateurs fabriquent des extrémistes en laboratoire dans la réalité. Répétons-le :
+
+89
+00:06:11,700 --> 00:06:14,020
+il s’agit de l’analyse d’une incitation purement théorique.
+
+90
+00:06:14,820 --> 00:06:18,040
+Voyons les coûts sociaux et les limites théoriques du modèle.
+
+91
+00:06:18,840 --> 00:06:21,360
+Pour introduire un peu de dure réalité dans cette abstraction
+
+92
+00:06:21,360 --> 00:06:24,640
+universitaire, nous devons préciser l’effroyable coût humain
+
+93
+00:06:24,640 --> 00:06:27,700
+de ces dynamiques. Ne confondons pas les mots.
+
+94
+00:06:27,960 --> 00:06:30,860
+Ici, quand nous parlons de sécurité intérieure, nous ne
+
+95
+00:06:30,860 --> 00:06:33,580
+parlons pas de défense militaire extérieure contre une armée
+
+96
+00:06:33,580 --> 00:06:37,240
+d’invasion. Il s’agit d’une répression intérieure brutale contre les
+
+97
+00:06:37,240 --> 00:06:40,120
+citoyens. Cette répression détruit le bien-être
+
+98
+00:06:40,120 --> 00:06:43,260
+collectif, la prospérité et les capacités
+
+99
+00:06:43,260 --> 00:06:46,420
+de l’État. Il y a donc une opposition totale entre la
+
+100
+00:06:46,420 --> 00:06:49,000
+survie personnelle du dictateur et la santé de la
+
+101
+00:06:49,000 --> 00:06:51,700
+nation qu’il gouverne. Leurs trajectoires sont opposées.
+
+102
+00:06:52,400 --> 00:06:54,700
+Ajoutons une limite théorique très claire.
+
+103
+00:06:55,140 --> 00:06:58,580
+Cette étude isole un seul mécanisme stratégique
+
+104
+00:06:58,580 --> 00:07:01,100
+précis ; elle ne prétend pas être une loi
+
+105
+00:07:01,100 --> 00:07:03,840
+universelle de l’histoire. Et surtout,
+
+106
+00:07:04,220 --> 00:07:07,160
+nous ne parlons pas du mécanisme patriotique classique.
+
+107
+00:07:07,560 --> 00:07:10,420
+Cela n’a rien à voir avec l’effet bien connu où le peuple
+
+108
+00:07:10,420 --> 00:07:12,600
+se rassemble autour du drapeau pour défendre son
+
+109
+00:07:12,600 --> 00:07:15,180
+dirigeant contre l’étranger. Il s’agit uniquement du
+
+110
+00:07:15,180 --> 00:07:17,680
+calcul froid et utilitaire d’opposants
+
+111
+00:07:17,680 --> 00:07:20,300
+dissuadés. Plus important encore,
+
+112
+00:07:20,300 --> 00:07:23,320
+rien de tout cela ne doit jamais être interprété comme
+
+113
+00:07:23,320 --> 00:07:25,860
+une invitation à tolérer ou à justifier l’existence
+
+114
+00:07:25,860 --> 00:07:29,660
+des dictatures. Le calcul final : rassemblons les fils.
+
+115
+00:07:30,420 --> 00:07:32,620
+Revenons donc à l’incroyable paradoxe
+
+116
+00:07:32,620 --> 00:07:35,240
+de départ. Une profonde question
+
+117
+00:07:35,240 --> 00:07:38,320
+stratégique demeure : à quelle
+
+118
+00:07:38,320 --> 00:07:40,520
+fréquence la simple menace d’une action finit-elle par
+
+119
+00:07:40,520 --> 00:07:43,240
+renforcer précisément la cible qu’elle
+
+120
+00:07:43,240 --> 00:07:46,140
+entendait détruire ? L’ombre même d’une puissance
+
+121
+00:07:46,140 --> 00:07:48,560
+étrangère a l’étonnante capacité de
+
+122
+00:07:48,560 --> 00:07:51,140
+réécrire complètement les intérêts et les calculs
+
+123
+00:07:51,140 --> 00:07:53,440
+des rivaux du palais, finissant par consolider sur le
+
+124
+00:07:53,440 --> 00:07:55,740
+trône la personne même que l’intention
+
+125
+00:07:55,740 --> 00:07:58,480
+initiale était de renverser.

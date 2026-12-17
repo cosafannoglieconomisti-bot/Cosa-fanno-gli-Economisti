@@ -177,13 +177,14 @@ La riga 1 della caption deve essere estratta dal campo `description` del metadat
 ## SOP: Instagram Reel (Buffer)
 
 Ordine nel closeout `/upload`:
-1. YT long ok → push GitHub assets → Buffer IG post
+1. YT long ok → push GitHub assets → Buffer IG post (se previsto)
 2. YT Short upload
-3. Host `*_short*_cleaned.mp4` su **litter.catbox.moe** (HTTPS `video/mp4` diretto; `files.catbox.moe` ha fallito una volta)
-4. `buffer_post_single.py --platform instagram --content-type reel --video-url <litter-url>`
-5. **NON** usare `youtube.com/shorts` come media URL (Buffer rifiuta)
-6. Tag: solo quelli specifici da `video_metadata.md` (vietati generici canale/journal)
-7. Facebook resta sospeso
-8. Tracking: `shorts[].ig_reel_url` nested
+3. Host `*_short*_cleaned.mp4` su **GitHub raw** (via principale, decisione 2026-11-20): repo pubblico `MarcoLeMoglie/canale-buffer-assets`, URL `https://raw.githubusercontent.com/MarcoLeMoglie/canale-buffer-assets/main/Cleaned/{folder}/shorts/short1_cleaned.mp4`
+4. `buffer_post_single.py --platform instagram --content-type reel --video-url <github-raw-url>` (procedura Mac, non plugin dell'app)
+5. **NON** usare `youtube.com/shorts` come media URL (Buffer rifiuta). Buffer non legge `files.catbox.moe`. Litterbox (`litter.catbox.moe`) resta solo un fallback se GitHub raw non è usabile.
+6. Subito dopo la pubblicazione del Reel, **cancella dal repo** ogni file caricato (non lasciare media vecchi su GitHub).
+7. Tag: solo quelli specifici da `video_metadata.md` (vietati generici canale/journal)
+8. Facebook resta sospeso
+9. Tracking: `shorts[].ig_reel_url` nested, più `instagram_url` / `buffer_reel_sentAt`
 
-Helper: `upload_short_mp4_public()` / `--upload-local PATH` in `buffer_post_single.py`.
+Helper fallback: `upload_short_mp4_public()` / `--upload-local PATH` in `buffer_post_single.py` (litterbox).
